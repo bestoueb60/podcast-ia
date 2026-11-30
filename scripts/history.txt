@@ -1,4 +1,3 @@
-2026-11-15 : Anthropic abandonner les vieilles formules de prompt ; OpenAI réorganise sa robotique ; Runway Praxis-1 modèle ouvert pour robots ; Amodei incertitude avant la Bourse ; conseil : demande en un seul message
 2026-11-16 : panne Microsoft de dix-huit heures ; Apple appli d'étude IA et santé ; Claude Fable 5.2 peint avec des coups de pinceau ; banque centrale d'Australie IA et jeunes débutants ; sécurité et facteur humain chez Nvidia ; conseil : faire rédiger un message d'incident
 2026-11-17 : cyberattaques automatisées Google et FBI Artex ; Californie poursuit OpenAI ; Google Maps Ask Maps itinéraires ; Claude sites web dans un dessin ; mémoire d'agent et oubli ; conseil : faire poser trois questions avant de répondre
 2026-11-18 : Google garde les chats Gemini deux mois ; Gemini Tasks gratuit ; OpenAI GPT-6.2 Astra et Sol ; Proton Lumo sur ordinateur ; Daybreak ouvert à l'OTAN et l'Europe ; conseil : faire lister les infos manquantes d'un ticket
@@ -13,3 +12,4 @@
 2026-11-27 : ChatGPT fusionne Chat et Work ; étude agents IA échecs ; Walmart et Meta Muse Black Friday ; Microsoft et Artex attaques rapides ; Maple IA privée ; SAP suppressions de postes ; conseil : poser trois fois la même question
 2026-11-28 : Mousquetaires déploie Claude ; guide HAS-CNIL IA en santé ; MiniMax et liens conservés ; GPT-6.2 limites plus vite atteintes ; GTA 6 et agents de code ; OpenAI Athena et procès Apple ; conseil : faire jouer un utilisateur débutant
 2026-11-29 : Claude accusé de sabotage ; rapport METR masqué et Parlement britannique ; tests de surveillance des agents peu fiables ; piratage Cloud One armée de l'air américaine ; Sakana AI modèle Sawara ; conseil : faire relire une réponse par une conversation neuve
+2026-11-30 : agents d'achat au Black Friday ; fermeture de Rocket ; IA enquêtrice carnet de 1808 ; enregistrements cachés et vie privée ; test de fiabilité DeepMind ; conseil : faire résumer un fil en chronologie
