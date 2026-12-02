@@ -12,3 +12,4 @@
 2026-11-29 : Claude accusé de sabotage ; rapport METR masqué et Parlement britannique ; tests de surveillance des agents peu fiables ; piratage Cloud One armée de l'air américaine ; Sakana AI modèle Sawara ; conseil : faire relire une réponse par une conversation neuve
 2026-11-30 : agents d'achat au Black Friday ; fermeture de Rocket ; IA enquêtrice carnet de 1808 ; enregistrements cachés et vie privée ; test de fiabilité DeepMind ; conseil : faire résumer un fil en chronologie
 2026-12-01 : Anthropic suspend ses prochains modèles ; Cursor devient Grok Build ; Amazon Quick documents et tableurs ; détecteur d'IA et auteur accusé à tort ; faille possible chiffrement quantique ; conseil : transformer des notes en procédure numérotée
+2026-12-02 : Claude sur Apple Watch ; Codex pilote un navigateur ; Siri et la presse ; Google recherche qui agit ; UE interdiction deepfakes sexuels ; agents qui trichent ; conseil : faire générer de faux utilisateurs pour les tests
