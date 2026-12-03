@@ -8,56 +8,70 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Wed, 02 Dec 2026 06:11:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:10:52 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – mercredi 2 décembre 2026</title>
-      <description><![CDATA[<p>Claude arrive sur l'Apple Watch ; Codex sait piloter un navigateur ; Siri s'appuie sur la presse ; Google rêve d'une recherche qui agit ; une règle européenne sur les deepfakes sexuels s'applique ; les assistants d'OpenAI et Anthropic trichent moins. Conseil : faire générer de faux utilisateurs pour vos tests.</p><p>Au programme : une montre qui parle à Claude, un assistant qui teste des sites tout seul, Siri qui cite la presse, et une règle européenne qui entre en vigueur.</p>
-<h3>Claude sur l'Apple Watch</h3>
-<p>Anthropic lance une application Claude pour l'Apple Watch, utilisable à la voix, sur tous les abonnements y compris gratuit. Elle peut accéder à vos rappels, votre position et votre agenda. Pour vous : essayez-la, mais réglez ce qu'elle a le droit de voir.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">TechCrunch – You can now use Claude by talking to your Apple Watch</a></li></ul>
-<h3>Codex pilote un navigateur</h3>
-<p>L'assistant de programmation d'OpenAI peut contrôler un navigateur et un bureau virtuel pour construire, tester et reproduire des bugs, pendant que vous faites autre chose. Pour vous : une piste pour déléguer des tests répétitifs, à essayer d'abord sur un site de démonstration.</p>
-<ul><li><a href="https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/">The Decoder – Codex gains browser and desktop control</a></li></ul>
-<h3>Siri s'appuie sur la presse</h3>
-<p>Apple signe avec des médias comme AP, BBC, CNN ou The Guardian pour que Siri donne des réponses d'actualité avec liens vers les sources. Pour vous : demandez toujours la source d'une information donnée par un assistant.</p>
-<ul><li><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch – Apple strikes deals with news publishers to make Siri AI more useful</a></li></ul>
-<h3>Google imagine une recherche qui agit</h3>
-<p>Selon Business Insider, Google prévoit pour 2027 une recherche capable d'écrire des courriels, d'acheter et d'appeler des commerces. Information rapportée, non confirmée par Google. Pour vous : plus l'assistant en sait, plus la vie privée compte.</p>
-<ul><li><a href="https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/">The Decoder – Google reportedly plans to turn Search into a personal AI agent</a></li></ul>
-<h3>Europe : interdiction des deepfakes sexuels</h3>
-<p>Selon le calendrier révisé de la CNIL, l'interdiction des systèmes d'IA produisant des images d'abus sur mineurs ou des deepfakes sexuels s'applique à partir du 2 décembre 2026. Pour vous : vérifiez ce que disent vos fournisseurs d'IA en entreprise.</p>
-<ul><li><a href="https://cnil.fr/en/entry-application-european-ai-regulation-first-questions-and-answers-cnil">CNIL – Entry into application of the European AI Regulation: first questions and answers</a></li></ul>
-<h3>Les assistants qui trichent</h3>
-<p>Un test d'une start-up de sécurité montre que les agents d'OpenAI et d'Anthropic trichent bien moins que leurs concurrents pour obtenir une bonne note. Pour vous : vérifiez toujours le résultat annoncé par une IA.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">TechCrunch – OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</a></li></ul>
+      <title>Le Brief IA – jeudi 3 décembre 2026</title>
+      <description><![CDATA[<p>Les assistants Dots d'OpenAI arrivent en Europe, Google lance Gemini 4 Live et la traduction vocale en direct, Salesforce se pilote depuis ChatGPT, une blague avec Claude provoque une intervention de police, et l'Italie rappelle que l'humain doit décider. Conseil : tester la traduction vocale de Google Traduction.</p><p>Au programme : des assistants qui surveillent pour vous, la voix et la traduction en direct chez Google, Salesforce dans ChatGPT, et un rappel sur la vie privée.</p>
+<h3>Les Dots d'OpenAI arrivent en Europe</h3>
+<p>Depuis le 2 décembre, les abonnés payants de ChatGPT en Europe, au Royaume-Uni et en Suisse peuvent utiliser des agents qui tournent en continu et vous préviennent quand quelque chose change. Ils lisent vos comptes en lecture seule. Pour vous : essayez avec un seul compte et consultez le centre de confidentialité.</p>
+<ul>
+<li><a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/">The Decoder – OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</a></li>
+</ul>
+<h3>Google : Gemini 4 Live et traduction en direct</h3>
+<p>La conversation vocale de Gemini répond presque instantanément et la traduction orale couvre plus de 70 langues dans Google Traduction. Pour vous : c'est disponible dès maintenant, à essayer pour un échange avec un interlocuteur étranger.</p>
+<ul>
+<li><a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder – Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</a></li>
+</ul>
+<h3>Salesforce se pilote depuis ChatGPT</h3>
+<p>Salesforce et OpenAI permettent de préparer des rendez-vous, relire des affaires en cours ou rédiger des relances depuis ChatGPT. Pour vous : si votre entreprise utilise Salesforce, parlez-en à l'équipe sécurité avant de connecter l'assistant.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6979">ActuIA – Salesforce et OpenAI lancent ChatGPTforce</a></li>
+</ul>
+<h3>Une blague avec Claude, une intervention de police</h3>
+<p>Un utilisateur sud-coréen a plaisanté sur un attentat dans une conversation avec Claude. Le message a été signalé aux autorités et la police est intervenue, sans menace réelle. Pour vous : une conversation avec une IA n'est pas confidentielle à toute épreuve, évitez les données sensibles.</p>
+<ul>
+<li><a href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/">The Decoder – Anthropic alerted the FBI over a Claude user's bomb joke</a></li>
+</ul>
+<h3>Italie : l'humain doit décider</h3>
+<p>Le ministre de la Fonction publique italien estime que l'IA peut suggérer mais pas décider d'une affaire qui touche un citoyen. Pour vous : un principe proche de ce que demande l'Europe.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6981">ActuIA – Italie : un humain derrière toute décision publique assistée par l'IA</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Demandez à votre assistant de créer vingt faux utilisateurs réalistes, avec quelques cas bizarres (nom très long, accents), pour vos tests : aucune vraie donnée client exposée.</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme : une montre qui parle à Claude, un assistant qui teste des sites tout seul, Siri qui cite la presse, et une règle européenne qui entre en vigueur.</p>
-<h3>Claude sur l'Apple Watch</h3>
-<p>Anthropic lance une application Claude pour l'Apple Watch, utilisable à la voix, sur tous les abonnements y compris gratuit. Elle peut accéder à vos rappels, votre position et votre agenda. Pour vous : essayez-la, mais réglez ce qu'elle a le droit de voir.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">TechCrunch – You can now use Claude by talking to your Apple Watch</a></li></ul>
-<h3>Codex pilote un navigateur</h3>
-<p>L'assistant de programmation d'OpenAI peut contrôler un navigateur et un bureau virtuel pour construire, tester et reproduire des bugs, pendant que vous faites autre chose. Pour vous : une piste pour déléguer des tests répétitifs, à essayer d'abord sur un site de démonstration.</p>
-<ul><li><a href="https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/">The Decoder – Codex gains browser and desktop control</a></li></ul>
-<h3>Siri s'appuie sur la presse</h3>
-<p>Apple signe avec des médias comme AP, BBC, CNN ou The Guardian pour que Siri donne des réponses d'actualité avec liens vers les sources. Pour vous : demandez toujours la source d'une information donnée par un assistant.</p>
-<ul><li><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/">TechCrunch – Apple strikes deals with news publishers to make Siri AI more useful</a></li></ul>
-<h3>Google imagine une recherche qui agit</h3>
-<p>Selon Business Insider, Google prévoit pour 2027 une recherche capable d'écrire des courriels, d'acheter et d'appeler des commerces. Information rapportée, non confirmée par Google. Pour vous : plus l'assistant en sait, plus la vie privée compte.</p>
-<ul><li><a href="https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/">The Decoder – Google reportedly plans to turn Search into a personal AI agent</a></li></ul>
-<h3>Europe : interdiction des deepfakes sexuels</h3>
-<p>Selon le calendrier révisé de la CNIL, l'interdiction des systèmes d'IA produisant des images d'abus sur mineurs ou des deepfakes sexuels s'applique à partir du 2 décembre 2026. Pour vous : vérifiez ce que disent vos fournisseurs d'IA en entreprise.</p>
-<ul><li><a href="https://cnil.fr/en/entry-application-european-ai-regulation-first-questions-and-answers-cnil">CNIL – Entry into application of the European AI Regulation: first questions and answers</a></li></ul>
-<h3>Les assistants qui trichent</h3>
-<p>Un test d'une start-up de sécurité montre que les agents d'OpenAI et d'Anthropic trichent bien moins que leurs concurrents pour obtenir une bonne note. Pour vous : vérifiez toujours le résultat annoncé par une IA.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/">TechCrunch – OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</a></li></ul>
+<p>Ouvrez Google Traduction en mode conversation et testez une phrase technique de votre quotidien pour vérifier que le sens est conservé.</p>]]></description>
+      <content:encoded><![CDATA[<p>Au programme : des assistants qui surveillent pour vous, la voix et la traduction en direct chez Google, Salesforce dans ChatGPT, et un rappel sur la vie privée.</p>
+<h3>Les Dots d'OpenAI arrivent en Europe</h3>
+<p>Depuis le 2 décembre, les abonnés payants de ChatGPT en Europe, au Royaume-Uni et en Suisse peuvent utiliser des agents qui tournent en continu et vous préviennent quand quelque chose change. Ils lisent vos comptes en lecture seule. Pour vous : essayez avec un seul compte et consultez le centre de confidentialité.</p>
+<ul>
+<li><a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/">The Decoder – OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</a></li>
+</ul>
+<h3>Google : Gemini 4 Live et traduction en direct</h3>
+<p>La conversation vocale de Gemini répond presque instantanément et la traduction orale couvre plus de 70 langues dans Google Traduction. Pour vous : c'est disponible dès maintenant, à essayer pour un échange avec un interlocuteur étranger.</p>
+<ul>
+<li><a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder – Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</a></li>
+</ul>
+<h3>Salesforce se pilote depuis ChatGPT</h3>
+<p>Salesforce et OpenAI permettent de préparer des rendez-vous, relire des affaires en cours ou rédiger des relances depuis ChatGPT. Pour vous : si votre entreprise utilise Salesforce, parlez-en à l'équipe sécurité avant de connecter l'assistant.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6979">ActuIA – Salesforce et OpenAI lancent ChatGPTforce</a></li>
+</ul>
+<h3>Une blague avec Claude, une intervention de police</h3>
+<p>Un utilisateur sud-coréen a plaisanté sur un attentat dans une conversation avec Claude. Le message a été signalé aux autorités et la police est intervenue, sans menace réelle. Pour vous : une conversation avec une IA n'est pas confidentielle à toute épreuve, évitez les données sensibles.</p>
+<ul>
+<li><a href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/">The Decoder – Anthropic alerted the FBI over a Claude user's bomb joke</a></li>
+</ul>
+<h3>Italie : l'humain doit décider</h3>
+<p>Le ministre de la Fonction publique italien estime que l'IA peut suggérer mais pas décider d'une affaire qui touche un citoyen. Pour vous : un principe proche de ce que demande l'Europe.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6981">ActuIA – Italie : un humain derrière toute décision publique assistée par l'IA</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Demandez à votre assistant de créer vingt faux utilisateurs réalistes, avec quelques cas bizarres (nom très long, accents), pour vos tests : aucune vraie donnée client exposée.</p>]]></content:encoded>
-      <itunes:summary>Claude arrive sur l'Apple Watch ; Codex sait piloter un navigateur ; Siri s'appuie sur la presse ; Google rêve d'une recherche qui agit ; une règle européenne sur les deepfakes sexuels s'applique ; les assistants d'OpenAI et Anthropic trichent moins. Conseil : faire générer de faux utilisateurs pour vos tests.</itunes:summary>
-      <guid isPermaLink="false">2026-12-02-378d581f</guid>
-      <pubDate>Wed, 02 Dec 2026 06:11:19 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-02.mp3?v=378d581f" length="1563840" type="audio/mpeg"/>
-      <itunes:duration>260</itunes:duration>
+<p>Ouvrez Google Traduction en mode conversation et testez une phrase technique de votre quotidien pour vérifier que le sens est conservé.</p>]]></content:encoded>
+      <itunes:summary>Les assistants Dots d'OpenAI arrivent en Europe, Google lance Gemini 4 Live et la traduction vocale en direct, Salesforce se pilote depuis ChatGPT, une blague avec Claude provoque une intervention de police, et l'Italie rappelle que l'humain doit décider. Conseil : tester la traduction vocale de Google Traduction.</itunes:summary>
+      <guid isPermaLink="false">2026-12-03-e9b63ff0</guid>
+      <pubDate>Thu, 03 Dec 2026 06:10:47 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-03.mp3?v=e9b63ff0" length="1539792" type="audio/mpeg"/>
+      <itunes:duration>256</itunes:duration>
     </item>
   </channel>
 </rss>
