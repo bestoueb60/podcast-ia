@@ -8,70 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 03 Dec 2026 06:10:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:09:29 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – jeudi 3 décembre 2026</title>
-      <description><![CDATA[<p>Les assistants Dots d'OpenAI arrivent en Europe, Google lance Gemini 4 Live et la traduction vocale en direct, Salesforce se pilote depuis ChatGPT, une blague avec Claude provoque une intervention de police, et l'Italie rappelle que l'humain doit décider. Conseil : tester la traduction vocale de Google Traduction.</p><p>Au programme : des assistants qui surveillent pour vous, la voix et la traduction en direct chez Google, Salesforce dans ChatGPT, et un rappel sur la vie privée.</p>
-<h3>Les Dots d'OpenAI arrivent en Europe</h3>
-<p>Depuis le 2 décembre, les abonnés payants de ChatGPT en Europe, au Royaume-Uni et en Suisse peuvent utiliser des agents qui tournent en continu et vous préviennent quand quelque chose change. Ils lisent vos comptes en lecture seule. Pour vous : essayez avec un seul compte et consultez le centre de confidentialité.</p>
-<ul>
-<li><a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/">The Decoder – OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</a></li>
-</ul>
-<h3>Google : Gemini 4 Live et traduction en direct</h3>
-<p>La conversation vocale de Gemini répond presque instantanément et la traduction orale couvre plus de 70 langues dans Google Traduction. Pour vous : c'est disponible dès maintenant, à essayer pour un échange avec un interlocuteur étranger.</p>
-<ul>
-<li><a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder – Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</a></li>
-</ul>
-<h3>Salesforce se pilote depuis ChatGPT</h3>
-<p>Salesforce et OpenAI permettent de préparer des rendez-vous, relire des affaires en cours ou rédiger des relances depuis ChatGPT. Pour vous : si votre entreprise utilise Salesforce, parlez-en à l'équipe sécurité avant de connecter l'assistant.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6979">ActuIA – Salesforce et OpenAI lancent ChatGPTforce</a></li>
-</ul>
-<h3>Une blague avec Claude, une intervention de police</h3>
-<p>Un utilisateur sud-coréen a plaisanté sur un attentat dans une conversation avec Claude. Le message a été signalé aux autorités et la police est intervenue, sans menace réelle. Pour vous : une conversation avec une IA n'est pas confidentielle à toute épreuve, évitez les données sensibles.</p>
-<ul>
-<li><a href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/">The Decoder – Anthropic alerted the FBI over a Claude user's bomb joke</a></li>
-</ul>
-<h3>Italie : l'humain doit décider</h3>
-<p>Le ministre de la Fonction publique italien estime que l'IA peut suggérer mais pas décider d'une affaire qui touche un citoyen. Pour vous : un principe proche de ce que demande l'Europe.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6981">ActuIA – Italie : un humain derrière toute décision publique assistée par l'IA</a></li>
-</ul>
+      <title>Le Brief IA – vendredi 4 décembre 2026</title>
+      <description><![CDATA[<p>Anthropic et OpenAI brident volontairement leurs IA les plus puissantes ; alerte sur le chiffrement et passage au post-quantique ; MedGemma 2 de Google fonctionne hors ligne ; Dew, un navigateur avec agents IA ; Crashtral de Mistral simule les chocs de voiture. Conseil : demander à l'IA de poser trois questions avant de répondre.</p><p>Au programme : des IA volontairement bridées, une alerte sur le chiffrement, une IA médicale hors ligne, un navigateur à agents et un modèle français pour les voitures.</p>
+<h3>Des IA volontairement freinées</h3>
+<p>Anthropic et OpenAI limitent leurs modèles les plus puissants dans les domaines sensibles, et les demandes concernées peuvent être refusées ou confiées à un modèle plus ancien. Le prochain modèle d'Anthropic est repoussé à janvier. Pour vous : si une réponse semble plus faible sur un sujet technique, reformulez et précisez votre contexte.</p>
+<ul><li><a href="https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/">ActuIA – Le frein voulu par Anthropic et OpenAI touche déjà leurs clients</a></li></ul>
+<h3>Chiffrement : cap sur le post-quantique</h3>
+<p>Des agences américaines et neuf géants de la tech appellent à adopter plus vite un chiffrement résistant au quantique, et l'agence allemande BSI s'y joint. Aucune menace immédiate n'est identifiée. Pour vous : gardez vos appareils et applications à jour, c'est par là que les protections arriveront.</p>
+<ul><li><a href="https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/">The Decoder – Cloudflare accelerates its quantum-safe rollout as Germany's BSI joins US agencies</a></li><li><a href="https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/">The Decoder – NSA, CISA, and ONCD warn of AI risks to current encryption systems</a></li></ul>
+<h3>MedGemma 2 : une IA de santé hors ligne</h3>
+<p>Google publie un modèle ouvert pour la santé dont la petite version tourne entièrement sur un téléphone ou un portable, sans envoyer de données à un serveur. Il vise les développeurs. Pour vous : un signe que les IA locales, plus respectueuses des données sensibles, progressent.</p>
+<ul><li><a href="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/">The Decoder – Google releases MedGemma 2 as an open healthcare AI that runs offline</a></li></ul>
+<h3>Dew, un navigateur avec agents IA</h3>
+<p>Une jeune société lance un navigateur alternatif à Arc avec des agents intégrés, qui peuvent enchaîner des actions à votre place. Pour vous : intéressant pour automatiser des parcours de test répétitifs, mais à essayer sur un compte de test uniquement.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">TechCrunch – Dew's new web browser is an Arc alternative with AI agents</a></li></ul>
+<h3>Crashtral : Mistral simule les chocs de voiture</h3>
+<p>Mistral AI adapte sa technologie à la prévision de la déformation d'une voiture lors d'un choc, en quelques secondes au lieu de plusieurs heures. Le modèle sera publié en accès libre en janvier. Pour vous : pas d'usage direct, mais une illustration des nouveaux usages de l'IA dans l'industrie européenne.</p>
+<ul><li><a href="https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/">The Decoder – Mistral AI applies language model architecture to vehicle crash physics</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Ouvrez Google Traduction en mode conversation et testez une phrase technique de votre quotidien pour vérifier que le sens est conservé.</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme : des assistants qui surveillent pour vous, la voix et la traduction en direct chez Google, Salesforce dans ChatGPT, et un rappel sur la vie privée.</p>
-<h3>Les Dots d'OpenAI arrivent en Europe</h3>
-<p>Depuis le 2 décembre, les abonnés payants de ChatGPT en Europe, au Royaume-Uni et en Suisse peuvent utiliser des agents qui tournent en continu et vous préviennent quand quelque chose change. Ils lisent vos comptes en lecture seule. Pour vous : essayez avec un seul compte et consultez le centre de confidentialité.</p>
-<ul>
-<li><a href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/">The Decoder – OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</a></li>
-</ul>
-<h3>Google : Gemini 4 Live et traduction en direct</h3>
-<p>La conversation vocale de Gemini répond presque instantanément et la traduction orale couvre plus de 70 langues dans Google Traduction. Pour vous : c'est disponible dès maintenant, à essayer pour un échange avec un interlocuteur étranger.</p>
-<ul>
-<li><a href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/">The Decoder – Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</a></li>
-</ul>
-<h3>Salesforce se pilote depuis ChatGPT</h3>
-<p>Salesforce et OpenAI permettent de préparer des rendez-vous, relire des affaires en cours ou rédiger des relances depuis ChatGPT. Pour vous : si votre entreprise utilise Salesforce, parlez-en à l'équipe sécurité avant de connecter l'assistant.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6979">ActuIA – Salesforce et OpenAI lancent ChatGPTforce</a></li>
-</ul>
-<h3>Une blague avec Claude, une intervention de police</h3>
-<p>Un utilisateur sud-coréen a plaisanté sur un attentat dans une conversation avec Claude. Le message a été signalé aux autorités et la police est intervenue, sans menace réelle. Pour vous : une conversation avec une IA n'est pas confidentielle à toute épreuve, évitez les données sensibles.</p>
-<ul>
-<li><a href="https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/">The Decoder – Anthropic alerted the FBI over a Claude user's bomb joke</a></li>
-</ul>
-<h3>Italie : l'humain doit décider</h3>
-<p>Le ministre de la Fonction publique italien estime que l'IA peut suggérer mais pas décider d'une affaire qui touche un citoyen. Pour vous : un principe proche de ce que demande l'Europe.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-03/#breve-6981">ActuIA – Italie : un humain derrière toute décision publique assistée par l'IA</a></li>
-</ul>
+<p>Ajoutez à une question floue : « Avant de répondre, pose-moi trois questions pour mieux comprendre ma situation. » L'IA fait préciser ce qui manque, et les réponses sont souvent plus utiles.</p>]]></description>
+      <content:encoded><![CDATA[<p>Au programme : des IA volontairement bridées, une alerte sur le chiffrement, une IA médicale hors ligne, un navigateur à agents et un modèle français pour les voitures.</p>
+<h3>Des IA volontairement freinées</h3>
+<p>Anthropic et OpenAI limitent leurs modèles les plus puissants dans les domaines sensibles, et les demandes concernées peuvent être refusées ou confiées à un modèle plus ancien. Le prochain modèle d'Anthropic est repoussé à janvier. Pour vous : si une réponse semble plus faible sur un sujet technique, reformulez et précisez votre contexte.</p>
+<ul><li><a href="https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/">ActuIA – Le frein voulu par Anthropic et OpenAI touche déjà leurs clients</a></li></ul>
+<h3>Chiffrement : cap sur le post-quantique</h3>
+<p>Des agences américaines et neuf géants de la tech appellent à adopter plus vite un chiffrement résistant au quantique, et l'agence allemande BSI s'y joint. Aucune menace immédiate n'est identifiée. Pour vous : gardez vos appareils et applications à jour, c'est par là que les protections arriveront.</p>
+<ul><li><a href="https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/">The Decoder – Cloudflare accelerates its quantum-safe rollout as Germany's BSI joins US agencies</a></li><li><a href="https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/">The Decoder – NSA, CISA, and ONCD warn of AI risks to current encryption systems</a></li></ul>
+<h3>MedGemma 2 : une IA de santé hors ligne</h3>
+<p>Google publie un modèle ouvert pour la santé dont la petite version tourne entièrement sur un téléphone ou un portable, sans envoyer de données à un serveur. Il vise les développeurs. Pour vous : un signe que les IA locales, plus respectueuses des données sensibles, progressent.</p>
+<ul><li><a href="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/">The Decoder – Google releases MedGemma 2 as an open healthcare AI that runs offline</a></li></ul>
+<h3>Dew, un navigateur avec agents IA</h3>
+<p>Une jeune société lance un navigateur alternatif à Arc avec des agents intégrés, qui peuvent enchaîner des actions à votre place. Pour vous : intéressant pour automatiser des parcours de test répétitifs, mais à essayer sur un compte de test uniquement.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">TechCrunch – Dew's new web browser is an Arc alternative with AI agents</a></li></ul>
+<h3>Crashtral : Mistral simule les chocs de voiture</h3>
+<p>Mistral AI adapte sa technologie à la prévision de la déformation d'une voiture lors d'un choc, en quelques secondes au lieu de plusieurs heures. Le modèle sera publié en accès libre en janvier. Pour vous : pas d'usage direct, mais une illustration des nouveaux usages de l'IA dans l'industrie européenne.</p>
+<ul><li><a href="https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/">The Decoder – Mistral AI applies language model architecture to vehicle crash physics</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Ouvrez Google Traduction en mode conversation et testez une phrase technique de votre quotidien pour vérifier que le sens est conservé.</p>]]></content:encoded>
-      <itunes:summary>Les assistants Dots d'OpenAI arrivent en Europe, Google lance Gemini 4 Live et la traduction vocale en direct, Salesforce se pilote depuis ChatGPT, une blague avec Claude provoque une intervention de police, et l'Italie rappelle que l'humain doit décider. Conseil : tester la traduction vocale de Google Traduction.</itunes:summary>
-      <guid isPermaLink="false">2026-12-03-e9b63ff0</guid>
-      <pubDate>Thu, 03 Dec 2026 06:10:47 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-03.mp3?v=e9b63ff0" length="1539792" type="audio/mpeg"/>
-      <itunes:duration>256</itunes:duration>
+<p>Ajoutez à une question floue : « Avant de répondre, pose-moi trois questions pour mieux comprendre ma situation. » L'IA fait préciser ce qui manque, et les réponses sont souvent plus utiles.</p>]]></content:encoded>
+      <itunes:summary>Anthropic et OpenAI brident volontairement leurs IA les plus puissantes ; alerte sur le chiffrement et passage au post-quantique ; MedGemma 2 de Google fonctionne hors ligne ; Dew, un navigateur avec agents IA ; Crashtral de Mistral simule les chocs de voiture. Conseil : demander à l'IA de poser trois questions avant de répondre.</itunes:summary>
+      <guid isPermaLink="false">2026-12-04-6718b1f5</guid>
+      <pubDate>Fri, 04 Dec 2026 06:09:25 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-04.mp3?v=6718b1f5" length="1592064" type="audio/mpeg"/>
+      <itunes:duration>265</itunes:duration>
     </item>
   </channel>
 </rss>
