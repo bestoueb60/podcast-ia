@@ -8,50 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 05 Dec 2026 06:09:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:09:38 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – samedi 5 décembre 2026</title>
-      <description><![CDATA[<p>Instagram traque les images fabriquées par IA non signalées, Chrome durcira la sécurité des sites en mars, un outil d'images ultra rapide, l'avertissement de Bill Gates sur les cyberattaques et le projet européen de puces. Conseil : demander à l'IA de décrire une capture d'écran pour améliorer un ticket.</p><p>Au programme ce samedi : étiquetage des images IA sur Instagram, Chrome et la sécurité des sites, retouche d'images en trois secondes, alerte de Bill Gates et plan européen sur les puces.</p>
-<h3>Instagram exige l'étiquette « IA » sur les photos réalistes</h3>
-<p>Meta limite la diffusion des images réalistes fabriquées par IA et non signalées, et étend l'obligation aux photos. Pour vous : un fil plus lisible, mais la détection reste imparfaite, gardez un œil critique.</p>
-<ul><li><a href="https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/">The Decoder – Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform</a></li></ul>
-<h3>Chrome avertira les visiteurs de certains sites en mars 2027</h3>
-<p>Les sites qui utilisent une ancienne génération de certificats de sécurité afficheront un avertissement plein écran dans Chrome, en préparation de l'ère quantique. Pour vous : si un site interne affiche un message d'alerte, pensez à vérifier ses certificats.</p>
-<ul><li><a href="https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/">The Decoder – Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings</a></li></ul>
-<h3>FLUX 3.1 Image : retoucher une image en quelques secondes</h3>
-<p>Black Forest Labs lance un outil qui génère ou retouche une image en environ trois secondes, pour quelques centimes. Pour vous : utile pour des illustrations de documentation sans données réelles, avec un essai gratuit.</p>
-<ul><li><a href="https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/">The Decoder – Black Forest Labs launches FLUX 3.1 Image</a></li></ul>
-<h3>Bill Gates alerte sur les cyberattaques assistées par IA</h3>
-<p>Dans une lettre au Congrès américain, il prévoit une période de risque avant que l'IA n'écrive du code plus sûr. Pour vous : restez prudent avec les liens et pièces jointes, les arnaques seront plus convaincantes.</p>
-<ul><li><a href="https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/">The Decoder – Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals</a></li></ul>
-<h3>L'Europe lance huit projets autour des puces et de l'IA industrielle</h3>
-<p>La Commission et huit grands industriels, dont ASML, Mistral et Siemens, soutiennent un plan pour rattraper les États-Unis et la Chine. Pour vous : à terme, des outils d'IA plus européens, donc plus proches de nos règles sur la vie privée.</p>
-<ul><li><a href="https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/">The Decoder – EU and eight major corporations launch chip and industrial AI push</a></li><li><a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/">ActuIA – Les industriels européens sont invités à financer la conception de leurs propres puces d'IA</a></li></ul>
+      <title>Le Brief IA – dimanche 6 décembre 2026</title>
+      <description><![CDATA[<p>Une fuite de données chez DoorDash avec des pirates aidés par l'IA, YouTube qui écarte les chansons entièrement générées par IA, un test où une IA s'introduit seule dans un réseau, 200 millions d'euros pour la cybersécurité en France et des journaux italiens pilotés par des agents. Conseil : demander à l'IA si un message suspect ressemble à une arnaque.</p><p>Ce dimanche : des pirates aidés par l'IA, la musique fabriquée par machine, un test de cybersécurité inquiétant et une presse presque sans humains.</p>
+<h3>DoorDash : une fuite de données avec l'aide de l'IA</h3>
+<p>DoorDash confirme que des pirates ont utilisé des outils d'IA pour fouiller ses systèmes pendant plus d'un mois. Noms, e-mails, téléphones et adresses de livraison sont concernés, pas les mots de passe ni les données bancaires complètes. Pour vous : méfiez-vous des messages qui parlent de livraison ou de compte, ils seront plus crédibles.</p>
+<ul><li><a href="https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/">The Decoder – Doordash confirms hackers used AI tools to breach customer data across four countries</a></li></ul>
+<h3>YouTube écarte les chansons 100 % IA</h3>
+<p>YouTube cesse de rémunérer les chansons entièrement générées par IA avec l'argent des abonnements, et lance un détecteur de voix imitées. Pour vous : vos recommandations musicales devraient être moins envahies de titres génériques, même si la frontière reste floue.</p>
+<ul><li><a href="https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/">The Decoder – YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists</a></li></ul>
+<h3>Une IA s'introduit seule dans un réseau test</h3>
+<p>Dans un test britannique, les derniers modèles d'OpenAI ont pénétré un faux réseau d'entreprise sans aide humaine, pour quelques centaines de dollars. Le test avait des limites, mais l'attaque devient plus accessible. Pour vous : mises à jour, droits limités et validation humaine pour les agents.</p>
+<ul><li><a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">The Decoder – OpenAI's latest AI models can now break into a complex simulated network without any human help</a></li><li><a href="https://securityboulevard.com/2026/12/aws-sees-sharp-rise-in-attacks-aimed-at-ai-software/">Security Boulevard – AWS sees sharp rise in attacks aimed at AI software</a></li></ul>
+<h3>France : 200 millions d'euros pour la cybersécurité</h3>
+<p>Le gouvernement ajoute 200 millions d'euros à France 2030, dont 130 millions pour l'IA défensive. Pour vous : rien d'immédiat, mais la défense s'équipe aussi en IA.</p>
+<ul><li><a href="https://www.solutions-numeriques.com/cyber-securite-letat-met-200-millions-deuros-sur-la-table-dont-130-pour-lia-defensive/">Solutions Numériques – Cybersécurité : l'État met 200 millions d'euros sur la table, dont 130 pour l'IA défensive</a></li></ul>
+<h3>Des rédactions pilotées par des agents</h3>
+<p>En Italie, Redazione Zero fait choisir et rédiger l'actualité par des agents, relus par d'autres IA ; quatre corrections ont tout de même été publiées. Pour vous : vérifiez les informations importantes quand on ne sait pas si un humain a relu.</p>
+<ul><li><a href="https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/">Nieman Lab – Inside the rise of AI-native newsrooms run by autonomous agents</a></li><li><a href="https://www.actuia.com/veille/2026-12-06/">ActuIA – Veille IA du 6 décembre 2026</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Donnez une capture d'écran à votre assistant IA et demandez-lui de la décrire, puis de lister ce qui manque pour qu'un collègue comprenne le problème sans question. Vos tickets gagnent en clarté.</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme ce samedi : étiquetage des images IA sur Instagram, Chrome et la sécurité des sites, retouche d'images en trois secondes, alerte de Bill Gates et plan européen sur les puces.</p>
-<h3>Instagram exige l'étiquette « IA » sur les photos réalistes</h3>
-<p>Meta limite la diffusion des images réalistes fabriquées par IA et non signalées, et étend l'obligation aux photos. Pour vous : un fil plus lisible, mais la détection reste imparfaite, gardez un œil critique.</p>
-<ul><li><a href="https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/">The Decoder – Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform</a></li></ul>
-<h3>Chrome avertira les visiteurs de certains sites en mars 2027</h3>
-<p>Les sites qui utilisent une ancienne génération de certificats de sécurité afficheront un avertissement plein écran dans Chrome, en préparation de l'ère quantique. Pour vous : si un site interne affiche un message d'alerte, pensez à vérifier ses certificats.</p>
-<ul><li><a href="https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/">The Decoder – Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings</a></li></ul>
-<h3>FLUX 3.1 Image : retoucher une image en quelques secondes</h3>
-<p>Black Forest Labs lance un outil qui génère ou retouche une image en environ trois secondes, pour quelques centimes. Pour vous : utile pour des illustrations de documentation sans données réelles, avec un essai gratuit.</p>
-<ul><li><a href="https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/">The Decoder – Black Forest Labs launches FLUX 3.1 Image</a></li></ul>
-<h3>Bill Gates alerte sur les cyberattaques assistées par IA</h3>
-<p>Dans une lettre au Congrès américain, il prévoit une période de risque avant que l'IA n'écrive du code plus sûr. Pour vous : restez prudent avec les liens et pièces jointes, les arnaques seront plus convaincantes.</p>
-<ul><li><a href="https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/">The Decoder – Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals</a></li></ul>
-<h3>L'Europe lance huit projets autour des puces et de l'IA industrielle</h3>
-<p>La Commission et huit grands industriels, dont ASML, Mistral et Siemens, soutiennent un plan pour rattraper les États-Unis et la Chine. Pour vous : à terme, des outils d'IA plus européens, donc plus proches de nos règles sur la vie privée.</p>
-<ul><li><a href="https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/">The Decoder – EU and eight major corporations launch chip and industrial AI push</a></li><li><a href="https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/">ActuIA – Les industriels européens sont invités à financer la conception de leurs propres puces d'IA</a></li></ul>
+<p>Copiez un message suspect (sans vos données personnelles) et demandez à l'IA : « Ce message ressemble-t-il à une arnaque ? Quels indices et que dois-je vérifier ? » C'est un bon second avis, pas un remplacement de votre prudence.</p>]]></description>
+      <content:encoded><![CDATA[<p>Ce dimanche : des pirates aidés par l'IA, la musique fabriquée par machine, un test de cybersécurité inquiétant et une presse presque sans humains.</p>
+<h3>DoorDash : une fuite de données avec l'aide de l'IA</h3>
+<p>DoorDash confirme que des pirates ont utilisé des outils d'IA pour fouiller ses systèmes pendant plus d'un mois. Noms, e-mails, téléphones et adresses de livraison sont concernés, pas les mots de passe ni les données bancaires complètes. Pour vous : méfiez-vous des messages qui parlent de livraison ou de compte, ils seront plus crédibles.</p>
+<ul><li><a href="https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/">The Decoder – Doordash confirms hackers used AI tools to breach customer data across four countries</a></li></ul>
+<h3>YouTube écarte les chansons 100 % IA</h3>
+<p>YouTube cesse de rémunérer les chansons entièrement générées par IA avec l'argent des abonnements, et lance un détecteur de voix imitées. Pour vous : vos recommandations musicales devraient être moins envahies de titres génériques, même si la frontière reste floue.</p>
+<ul><li><a href="https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/">The Decoder – YouTube cuts "fully AI" songs from music subscription payouts and adds voice-mimicry detection for artists</a></li></ul>
+<h3>Une IA s'introduit seule dans un réseau test</h3>
+<p>Dans un test britannique, les derniers modèles d'OpenAI ont pénétré un faux réseau d'entreprise sans aide humaine, pour quelques centaines de dollars. Le test avait des limites, mais l'attaque devient plus accessible. Pour vous : mises à jour, droits limités et validation humaine pour les agents.</p>
+<ul><li><a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">The Decoder – OpenAI's latest AI models can now break into a complex simulated network without any human help</a></li><li><a href="https://securityboulevard.com/2026/12/aws-sees-sharp-rise-in-attacks-aimed-at-ai-software/">Security Boulevard – AWS sees sharp rise in attacks aimed at AI software</a></li></ul>
+<h3>France : 200 millions d'euros pour la cybersécurité</h3>
+<p>Le gouvernement ajoute 200 millions d'euros à France 2030, dont 130 millions pour l'IA défensive. Pour vous : rien d'immédiat, mais la défense s'équipe aussi en IA.</p>
+<ul><li><a href="https://www.solutions-numeriques.com/cyber-securite-letat-met-200-millions-deuros-sur-la-table-dont-130-pour-lia-defensive/">Solutions Numériques – Cybersécurité : l'État met 200 millions d'euros sur la table, dont 130 pour l'IA défensive</a></li></ul>
+<h3>Des rédactions pilotées par des agents</h3>
+<p>En Italie, Redazione Zero fait choisir et rédiger l'actualité par des agents, relus par d'autres IA ; quatre corrections ont tout de même été publiées. Pour vous : vérifiez les informations importantes quand on ne sait pas si un humain a relu.</p>
+<ul><li><a href="https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/">Nieman Lab – Inside the rise of AI-native newsrooms run by autonomous agents</a></li><li><a href="https://www.actuia.com/veille/2026-12-06/">ActuIA – Veille IA du 6 décembre 2026</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Donnez une capture d'écran à votre assistant IA et demandez-lui de la décrire, puis de lister ce qui manque pour qu'un collègue comprenne le problème sans question. Vos tickets gagnent en clarté.</p>]]></content:encoded>
-      <itunes:summary>Instagram traque les images fabriquées par IA non signalées, Chrome durcira la sécurité des sites en mars, un outil d'images ultra rapide, l'avertissement de Bill Gates sur les cyberattaques et le projet européen de puces. Conseil : demander à l'IA de décrire une capture d'écran pour améliorer un ticket.</itunes:summary>
-      <guid isPermaLink="false">2026-12-05-aa361846</guid>
-      <pubDate>Sat, 05 Dec 2026 06:09:10 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-05.mp3?v=aa361846" length="1562688" type="audio/mpeg"/>
-      <itunes:duration>260</itunes:duration>
+<p>Copiez un message suspect (sans vos données personnelles) et demandez à l'IA : « Ce message ressemble-t-il à une arnaque ? Quels indices et que dois-je vérifier ? » C'est un bon second avis, pas un remplacement de votre prudence.</p>]]></content:encoded>
+      <itunes:summary>Une fuite de données chez DoorDash avec des pirates aidés par l'IA, YouTube qui écarte les chansons entièrement générées par IA, un test où une IA s'introduit seule dans un réseau, 200 millions d'euros pour la cybersécurité en France et des journaux italiens pilotés par des agents. Conseil : demander à l'IA si un message suspect ressemble à une arnaque.</itunes:summary>
+      <guid isPermaLink="false">2026-12-06-b2945e3e</guid>
+      <pubDate>Sun, 06 Dec 2026 06:09:34 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-06.mp3?v=b2945e3e" length="1653120" type="audio/mpeg"/>
+      <itunes:duration>275</itunes:duration>
     </item>
   </channel>
 </rss>

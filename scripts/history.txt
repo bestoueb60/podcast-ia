@@ -1,5 +1,3 @@
-2026-11-21 : Signal bloque les captures d'écran ; Apple et agents sur Mac ; Hermes dans Teams ; Character.AI données en vente ; Google barre latérale recherche IA ; conseil : faire relire un message délicat par le destinataire
-2026-11-22 : Bourse tech et doutes sur l'IA ; conseils OpenAI GPT-6.2 ; preuve mathématique Claude contestée ; Inkling 2 Mini modèle local ; Nvidia résumés plutôt que longs contextes ; conseil : résumer une longue conversation et repartir à neuf
 2026-11-23 : agents de code moins d'une tâche sur dix ; fournisseurs d'IA bon marché piratés ; assistants IA dans les messages ; Perplexity Monitor ; OpenAI limite commune de puissance ; conseil : demander les hypothèses faites par l'IA
 2026-11-24 : ChatGPT GPT-6.2 Sol ; Claude Ship relecture de code ; Google mode IA avec Drive et Wallet ; fuites chez hébergeurs zéro conservation OpenRouter ; avocate sanctionnée par la CEDH ; retour de Jensen Huang chez Nvidia ; conseil : faire vérifier les références citées par l'IA
 2026-11-25 : Artifacts Claude en applications de bureau ; MCP plus autonome ; Five9 rachète Level AI ; New York interdit les jouets à chatbot ; agents IA et sites marchands ; employés inquiets de modèles trop puissants ; conseil : faire créer un outil de checklist
@@ -13,3 +11,4 @@
 2026-12-03 : Dots d'OpenAI en Europe ; Gemini 4 Live et traduction ; Salesforce dans ChatGPT ; blague Claude et police ; Italie l'humain décide ; conseil : tester la traduction vocale
 2026-12-04 : IA bridées par Anthropic et OpenAI ; alerte chiffrement post-quantique ; MedGemma 2 hors ligne ; navigateur Dew à agents ; Crashtral de Mistral ; conseil : demander à l'IA de poser trois questions avant de répondre
 2026-12-05 : Instagram étiquette les images IA ; Chrome et certificats en mars ; FLUX 3.1 Image ; lettre de Bill Gates cyberattaques ; plan européen puces ; conseil : faire décrire une capture d'écran par l'IA
+2026-12-06 : fuite DoorDash avec IA ; YouTube et chansons 100 % IA ; IA qui s'introduit seule dans un réseau test ; 200 millions France cybersécurité ; rédaction italienne d'agents ; conseil : demander si un message suspect ressemble à une arnaque
