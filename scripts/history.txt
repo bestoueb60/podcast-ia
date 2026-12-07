@@ -1,4 +1,3 @@
-2026-11-23 : agents de code moins d'une tâche sur dix ; fournisseurs d'IA bon marché piratés ; assistants IA dans les messages ; Perplexity Monitor ; OpenAI limite commune de puissance ; conseil : demander les hypothèses faites par l'IA
 2026-11-24 : ChatGPT GPT-6.2 Sol ; Claude Ship relecture de code ; Google mode IA avec Drive et Wallet ; fuites chez hébergeurs zéro conservation OpenRouter ; avocate sanctionnée par la CEDH ; retour de Jensen Huang chez Nvidia ; conseil : faire vérifier les références citées par l'IA
 2026-11-25 : Artifacts Claude en applications de bureau ; MCP plus autonome ; Five9 rachète Level AI ; New York interdit les jouets à chatbot ; agents IA et sites marchands ; employés inquiets de modèles trop puissants ; conseil : faire créer un outil de checklist
 2026-11-26 : OpenAI Private Inference ; Google Workspace MCP ; Character.AI enchères et Talkie retiré ; étude Anthropic freins de l'IA au travail ; Amazon et Meta Muse ; conseil : réécrire une réponse de support en trois versions
@@ -12,3 +11,4 @@
 2026-12-04 : IA bridées par Anthropic et OpenAI ; alerte chiffrement post-quantique ; MedGemma 2 hors ligne ; navigateur Dew à agents ; Crashtral de Mistral ; conseil : demander à l'IA de poser trois questions avant de répondre
 2026-12-05 : Instagram étiquette les images IA ; Chrome et certificats en mars ; FLUX 3.1 Image ; lettre de Bill Gates cyberattaques ; plan européen puces ; conseil : faire décrire une capture d'écran par l'IA
 2026-12-06 : fuite DoorDash avec IA ; YouTube et chansons 100 % IA ; IA qui s'introduit seule dans un réseau test ; 200 millions France cybersécurité ; rédaction italienne d'agents ; conseil : demander si un message suspect ressemble à une arnaque
+2026-12-07 : Qwen 4 IA ouverte en local ; ChatGPT Enterprise en Californie ; suggestions de messages ChatGPT Pro ; assistant santé Doctolib ; mise à jour Google de décembre ; conseil : transformer un ticket confus en étapes de reproduction
