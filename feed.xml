@@ -8,74 +8,72 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 07 Dec 2026 06:09:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:09:05 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – lundi 7 décembre 2026</title>
-      <description><![CDATA[<p>Qwen quatre, une IA ouverte qui tourne sur un ordinateur portable ; la Californie s'équipe en ChatGPT Enterprise ; suggestions de messages dans ChatGPT Pro ; l'assistant santé de Doctolib ; la mise à jour de décembre de Google. Conseil du jour : transformer un ticket confus en étapes de reproduction.</p><p>Au programme : une IA que l'on peut faire tourner chez soi, ChatGPT dans les administrations californiennes, des suggestions de messages, l'assistant santé de Doctolib et un coup d'œil sur Google.</p>
-<h3>Qwen 4 : une IA ouverte pour votre ordinateur</h3>
-<p>Alibaba publie un modèle gratuit, utilisable librement, assez léger pour tourner en local et capable de lire texte, images et vidéos. Pour vous : vos données restent sur votre machine, mais l'installation demande un peu de bricolage et la qualité reste à vérifier.</p>
+      <title>Le Brief IA – mardi 8 décembre 2026</title>
+      <description><![CDATA[<p>Une dictée vocale ouverte plus fiable (Cohere), une police qui brouille les robots, l'intrusion chez SAP, les licenciements attribués à l'IA aux États-Unis et le bilan de l'assistant IA de l'État français. Conseil du jour : transformer des notes brouillonnes en actions claires.</p><p>Au menu ce mardi : dictée vocale, protection des textes contre les robots, piratage chez SAP, emploi et IA, et l'assistant de l'administration française.</p>
+<h3>Cohere améliore sa dictée vocale ouverte</h3>
+<p>Cohere publie Transcribe 2, un modèle gratuit qui transforme la parole en texte, avec détection automatique de la langue et une version légère pour ordinateur ordinaire. Pour vous : utile pour dicter des comptes rendus de test, en gardant les enregistrements chez vous si votre application de dictée le permet.</p>
 <ul>
-<li><a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops">VentureBeat – Qwen4-35B-A3B, un modèle ouvert qui tourne en local</a></li>
-<li><a href="https://www.nocode.mba/ai-release-tracker/2026/12">NoCode MBA – AI Models Released in December 2026</a></li>
+<li><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">TechCrunch – Cohere updates its open source transcription model, launches a nano version</a></li>
+<li><a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/">The Decoder – Cohere's Transcribe 2 tops open-weight speech recognition benchmarks</a></li>
 </ul>
-<h3>La Californie s'équipe en ChatGPT Enterprise</h3>
-<p>OpenAI signe un accord avec l'État pour proposer sa version professionnelle aux administrations, avec 50 % de réduction sur l'usage. Pour vous : l'IA devient un outil de travail banal, et les règles d'usage en entreprise devraient se clarifier.</p>
+<h3>Sans AI, la police qui brouille les robots</h3>
+<p>L'université RMIT propose une police gratuite qui reste lisible pour un humain mais devient du charabia quand un robot copie le texte. Elle ne résiste pas à une capture d'écran et gêne aussi la copie et la traduction. Pour vous : la protection des contenus face aux IA devient un vrai sujet, et l'extension Chrome se teste librement.</p>
 <ul>
-<li><a href="https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement">The Next Web – OpenAI follows Anthropic with a discounted ChatGPT deal for California</a></li>
+<li><a href="https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/">The Decoder – Sans AI font turns scraped web text into gibberish for AI bots</a></li>
 </ul>
-<h3>ChatGPT Pro suggère vos prochains messages</h3>
-<p>Les suggestions de messages après chaque réponse sortent de la phase de test pour les abonnés Pro. Pour vous : une aide quand on ne sait pas comment creuser un sujet.</p>
+<h3>Intrusion chez SAP</h3>
+<p>Des pirates auraient volé des clés d'accès de salariés de SAP pour copier et modifier du code sur GitHub, peut-être avec des agents d'IA. SAP ne trouve pas de trace d'accès aux données clients mais ne dit pas si du code modifié a été livré. Pour vous : suivez les consignes de votre équipe sécurité et méfiez-vous des messages qui se disent venir de SAP.</p>
 <ul>
-<li><a href="https://arrow-ai.us/blog/ai-news-december-2026/">Arrow AI – AI News December 2026</a></li>
+<li><a href="https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/">ActuIA – SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients</a></li>
 </ul>
-<h3>Doctolib prépare un assistant IA pour les patients</h3>
-<p>L'assistant aiderait à préparer un rendez-vous ou comprendre un traitement, avec des données hébergées en Europe et un accord séparé du patient. Pour vous : un coup de pouce pour poser les bonnes questions, jamais un remplaçant du médecin.</p>
+<h3>Des licenciements de plus en plus attribués à l'IA</h3>
+<p>Aux États-Unis, environ 21 000 suppressions de postes annoncées en novembre sont attribuées à l'IA, soit plus d'un quart du total, même si la conjoncture reste la première cause et que certains employeurs exagèrent le rôle de l'IA. Pour vous : l'IA pèse dans les discours des entreprises, mieux vaut apprendre à s'en servir dans son métier.</p>
 <ul>
-<li><a href="https://www.actuia.com/veille/2026-12-04/">ActuIA – Veille du 4 décembre 2026</a></li>
-<li><a href="https://www.lebigdata.fr/doctolib-prepare-un-assistant-ia-pour-repondre-a-vos-questions-de-sante-faut-il-ladopter">LeBigData – Doctolib prépare un assistant IA pour répondre à vos questions de santé</a></li>
+<li><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/">The Decoder – More US companies are blaming AI for layoffs, though economic conditions remain the top driver</a></li>
 </ul>
-<h3>Google : la mise à jour de décembre du moteur de recherche</h3>
-<p>Elle n'avait pas encore démarré ce week-end. Pour vous : si les résultats changent, c'est normal, le déploiement dure environ deux semaines.</p>
+<h3>L'assistant IA de l'État français fait son bilan</h3>
+<p>Le ministère de l'Action et des Comptes publics publie le bilan de six mois de son plan Notre IA : plus de 80 000 agents ont utilisé L'Assistant, selon le ministère. Pour vous : ces assistants deviennent des outils courants du travail, avec des règles d'usage de plus en plus claires.</p>
 <ul>
-<li><a href="https://arrow-ai.us/blog/ai-news-december-2026/">Arrow AI – AI News December 2026</a></li>
-</ul>
-<h3>Conseil du jour</h3>
-<p>Collez un ticket confus dans votre assistant (sans données personnelles) et demandez : « Transforme ce message en étapes pour reproduire le problème, puis liste les informations manquantes à demander à l'utilisateur. »</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme : une IA que l'on peut faire tourner chez soi, ChatGPT dans les administrations californiennes, des suggestions de messages, l'assistant santé de Doctolib et un coup d'œil sur Google.</p>
-<h3>Qwen 4 : une IA ouverte pour votre ordinateur</h3>
-<p>Alibaba publie un modèle gratuit, utilisable librement, assez léger pour tourner en local et capable de lire texte, images et vidéos. Pour vous : vos données restent sur votre machine, mais l'installation demande un peu de bricolage et la qualité reste à vérifier.</p>
-<ul>
-<li><a href="https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops">VentureBeat – Qwen4-35B-A3B, un modèle ouvert qui tourne en local</a></li>
-<li><a href="https://www.nocode.mba/ai-release-tracker/2026/12">NoCode MBA – AI Models Released in December 2026</a></li>
-</ul>
-<h3>La Californie s'équipe en ChatGPT Enterprise</h3>
-<p>OpenAI signe un accord avec l'État pour proposer sa version professionnelle aux administrations, avec 50 % de réduction sur l'usage. Pour vous : l'IA devient un outil de travail banal, et les règles d'usage en entreprise devraient se clarifier.</p>
-<ul>
-<li><a href="https://thenextweb.com/news/openai-california-chatgpt-enterprise-statewide-agreement">The Next Web – OpenAI follows Anthropic with a discounted ChatGPT deal for California</a></li>
-</ul>
-<h3>ChatGPT Pro suggère vos prochains messages</h3>
-<p>Les suggestions de messages après chaque réponse sortent de la phase de test pour les abonnés Pro. Pour vous : une aide quand on ne sait pas comment creuser un sujet.</p>
-<ul>
-<li><a href="https://arrow-ai.us/blog/ai-news-december-2026/">Arrow AI – AI News December 2026</a></li>
-</ul>
-<h3>Doctolib prépare un assistant IA pour les patients</h3>
-<p>L'assistant aiderait à préparer un rendez-vous ou comprendre un traitement, avec des données hébergées en Europe et un accord séparé du patient. Pour vous : un coup de pouce pour poser les bonnes questions, jamais un remplaçant du médecin.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-04/">ActuIA – Veille du 4 décembre 2026</a></li>
-<li><a href="https://www.lebigdata.fr/doctolib-prepare-un-assistant-ia-pour-repondre-a-vos-questions-de-sante-faut-il-ladopter">LeBigData – Doctolib prépare un assistant IA pour répondre à vos questions de santé</a></li>
-</ul>
-<h3>Google : la mise à jour de décembre du moteur de recherche</h3>
-<p>Elle n'avait pas encore démarré ce week-end. Pour vous : si les résultats changent, c'est normal, le déploiement dure environ deux semaines.</p>
-<ul>
-<li><a href="https://arrow-ai.us/blog/ai-news-december-2026/">Arrow AI – AI News December 2026</a></li>
+<li><a href="https://www.actuia.com/veille/2026-12-08/">ActuIA – La veille du 8 décembre 2026</a></li>
 </ul>
 <h3>Conseil du jour</h3>
-<p>Collez un ticket confus dans votre assistant (sans données personnelles) et demandez : « Transforme ce message en étapes pour reproduire le problème, puis liste les informations manquantes à demander à l'utilisateur. »</p>]]></content:encoded>
-      <itunes:summary>Qwen quatre, une IA ouverte qui tourne sur un ordinateur portable ; la Californie s'équipe en ChatGPT Enterprise ; suggestions de messages dans ChatGPT Pro ; l'assistant santé de Doctolib ; la mise à jour de décembre de Google. Conseil du jour : transformer un ticket confus en étapes de reproduction.</itunes:summary>
-      <guid isPermaLink="false">2026-12-07-1d0c2a21</guid>
-      <pubDate>Mon, 07 Dec 2026 06:09:43 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-07.mp3?v=1d0c2a21" length="1621872" type="audio/mpeg"/>
-      <itunes:duration>270</itunes:duration>
+<p>Collez des notes brouillonnes, sans données sensibles, dans votre assistant IA et demandez : « transforme ces notes en trois actions claires, avec un responsable et une date ». Relisez avant d'envoyer.</p>]]></description>
+      <content:encoded><![CDATA[<p>Au menu ce mardi : dictée vocale, protection des textes contre les robots, piratage chez SAP, emploi et IA, et l'assistant de l'administration française.</p>
+<h3>Cohere améliore sa dictée vocale ouverte</h3>
+<p>Cohere publie Transcribe 2, un modèle gratuit qui transforme la parole en texte, avec détection automatique de la langue et une version légère pour ordinateur ordinaire. Pour vous : utile pour dicter des comptes rendus de test, en gardant les enregistrements chez vous si votre application de dictée le permet.</p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">TechCrunch – Cohere updates its open source transcription model, launches a nano version</a></li>
+<li><a href="https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/">The Decoder – Cohere's Transcribe 2 tops open-weight speech recognition benchmarks</a></li>
+</ul>
+<h3>Sans AI, la police qui brouille les robots</h3>
+<p>L'université RMIT propose une police gratuite qui reste lisible pour un humain mais devient du charabia quand un robot copie le texte. Elle ne résiste pas à une capture d'écran et gêne aussi la copie et la traduction. Pour vous : la protection des contenus face aux IA devient un vrai sujet, et l'extension Chrome se teste librement.</p>
+<ul>
+<li><a href="https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/">The Decoder – Sans AI font turns scraped web text into gibberish for AI bots</a></li>
+</ul>
+<h3>Intrusion chez SAP</h3>
+<p>Des pirates auraient volé des clés d'accès de salariés de SAP pour copier et modifier du code sur GitHub, peut-être avec des agents d'IA. SAP ne trouve pas de trace d'accès aux données clients mais ne dit pas si du code modifié a été livré. Pour vous : suivez les consignes de votre équipe sécurité et méfiez-vous des messages qui se disent venir de SAP.</p>
+<ul>
+<li><a href="https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/">ActuIA – SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients</a></li>
+</ul>
+<h3>Des licenciements de plus en plus attribués à l'IA</h3>
+<p>Aux États-Unis, environ 21 000 suppressions de postes annoncées en novembre sont attribuées à l'IA, soit plus d'un quart du total, même si la conjoncture reste la première cause et que certains employeurs exagèrent le rôle de l'IA. Pour vous : l'IA pèse dans les discours des entreprises, mieux vaut apprendre à s'en servir dans son métier.</p>
+<ul>
+<li><a href="https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/">The Decoder – More US companies are blaming AI for layoffs, though economic conditions remain the top driver</a></li>
+</ul>
+<h3>L'assistant IA de l'État français fait son bilan</h3>
+<p>Le ministère de l'Action et des Comptes publics publie le bilan de six mois de son plan Notre IA : plus de 80 000 agents ont utilisé L'Assistant, selon le ministère. Pour vous : ces assistants deviennent des outils courants du travail, avec des règles d'usage de plus en plus claires.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-08/">ActuIA – La veille du 8 décembre 2026</a></li>
+</ul>
+<h3>Conseil du jour</h3>
+<p>Collez des notes brouillonnes, sans données sensibles, dans votre assistant IA et demandez : « transforme ces notes en trois actions claires, avec un responsable et une date ». Relisez avant d'envoyer.</p>]]></content:encoded>
+      <itunes:summary>Une dictée vocale ouverte plus fiable (Cohere), une police qui brouille les robots, l'intrusion chez SAP, les licenciements attribués à l'IA aux États-Unis et le bilan de l'assistant IA de l'État français. Conseil du jour : transformer des notes brouillonnes en actions claires.</itunes:summary>
+      <guid isPermaLink="false">2026-12-08-1e3e58de</guid>
+      <pubDate>Tue, 08 Dec 2026 06:09:01 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-08.mp3?v=1e3e58de" length="1605024" type="audio/mpeg"/>
+      <itunes:duration>267</itunes:duration>
     </item>
   </channel>
 </rss>
