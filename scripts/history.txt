@@ -12,3 +12,4 @@
 2026-12-07 : Qwen 4 IA ouverte en local ; ChatGPT Enterprise en Californie ; suggestions de messages ChatGPT Pro ; assistant santé Doctolib ; mise à jour Google de décembre ; conseil : transformer un ticket confus en étapes de reproduction
 2026-12-08 : Cohere Transcribe 2 dictée ouverte ; police Sans AI contre les robots ; intrusion chez SAP ; licenciements attribués à l'IA ; bilan assistant IA de l'État ; conseil : transformer des notes en trois actions
 2026-12-09 : Google Nano Banana 3 images en calques ; Meta Muse en Europe ; Anthropic interdit la recherche de failles de chiffrement ; Microsoft réclame des lois pour les IA puissantes ; Canva Cora ; conseil : demander si un simple script suffit
+2026-12-10 : Google Minis et agent ouvert à Claude ; filigrane texte ChatGPT peu fiable ; Claude page Explorer ; agent Meta sur sites français ; Deezer et musique IA ; sécurité correctifs lents ; conseil : générer des scénarios de test
