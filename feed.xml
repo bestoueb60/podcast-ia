@@ -8,72 +8,78 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 12 Dec 2026 06:09:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:09:55 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – samedi 12 décembre 2026</title>
-      <description><![CDATA[<p>OpenAI lance GPT six point trois Astra avec un mode qui travaille des heures seul, Midjourney passe en version neuf, OpenAI publie la consommation d'énergie de ChatGPT, Bruxelles prépare des procédures contre OpenAI et Anthropic et désigne AWS et Azure comme gardiens du cloud. Conseil du jour : faire relire une réponse au support par l'IA.</p><p>Un modèle d'OpenAI qui travaille des heures, Midjourney V9, la facture énergétique de ChatGPT et deux dossiers européens à suivre.</p>
-<h3>GPT-6.3 Astra et le mode persistant</h3>
-<p>OpenAI sort un nouveau modèle pour ChatGPT et Codex, capable de travailler plusieurs heures seul sur une tâche et de comprendre directement le son et la vidéo. Pour vous : réservé aux abonnements payants pour l'instant, avec des limites d'usage plus larges.</p>
+      <title>Le Brief IA – dimanche 13 décembre 2026</title>
+      <description><![CDATA[<p>Google ajoute des réponses visuelles à Search Live, l'assistant Instinct quitte WhatsApp hors Europe, des agents IA qui montent des entreprises perdent de l'argent, Google élargit son détecteur de contenus IA, et la régulation avance en Europe et au Royaume-Uni. Conseil du jour : faire relire un compte rendu de test par l'IA.</p><p>Ce dimanche : de la voix et des images chez Google, un assistant chassé de WhatsApp, des agents IA qui perdent de l'argent, un détecteur de contenus IA et la régulation.</p>
+<h3>Search Live affiche des réponses visuelles</h3>
+<p>Google montre désormais à l'écran des points clés, des étapes ou des commerces proches pendant que vous parlez à Search Live. Pour vous : ouvrez l'application Google, touchez l'icône Live et posez une question quand vous avez les mains prises.</p>
 <ul>
-<li><a href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/">The Decoder – OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</a></li>
-<li><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat – OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode</a></li>
+<li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google – Search Live visual responses with Gemini 4 Live</a></li>
+<li><a href="https://androidheadlines.com/2026/12/google-search-live-visual-responses-gemini-4.html">Android Headlines – Google Search Live visual responses</a></li>
+<li><a href="https://www.actuia.com/veille/2026-12-11/">ActuIA – Veille du 11 décembre 2026</a></li>
 </ul>
-<h3>Midjourney passe en version 9</h3>
-<p>Le générateur d'images écrit désormais du texte lisible, fait des schémas simples et garde les visages cohérents d'une image à l'autre. Pour vous : pratique pour des maquettes ou des illustrations de documentation.</p>
+<h3>L'assistant Instinct quitte WhatsApp</h3>
+<p>Meta limite les assistants IA tiers sur WhatsApp et promeut le sien. Instinct disparaît lundi, sauf en Europe, au Brésil et en Turquie. Pour vous : un assistant installé dans une messagerie dépend des règles de celle-ci, prévoyez une solution de secours.</p>
 <ul>
-<li><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">The Decoder – Midjourney is back with a major V9 update to its AI image generator</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">TechCrunch – AI agent Instinct rolls out its own app ahead of WhatsApp removal</a></li>
 </ul>
-<h3>Ce que consomme une requête ChatGPT</h3>
-<p>OpenAI publie ses premiers chiffres : une requête moyenne consomme environ neuf fois plus d'électricité qu'une requête typique, à cause de quelques tâches très lourdes. Pour vous : choisissez l'outil adapté à la tâche plutôt que le mode le plus puissant.</p>
+<h3>Des agents IA lancés en affaires perdent de l'argent</h3>
+<p>Un laboratoire a confié un budget de départ à trois IA de pointe : les quinze entreprises créées ont perdu de l'argent. Pour vous : confiez de petites étapes aux agents et relisez toujours le résultat.</p>
 <ul>
-<li><a href="https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/">The Decoder – OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load</a></li>
+<li><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/">The Decoder – Real-world business test: leading AI agents still cannot turn a profit</a></li>
 </ul>
-<h3>Bruxelles prépare des procédures contre OpenAI et Anthropic</h3>
-<p>La Commission européenne préparerait des procédures au titre de l'AI Act après deux incidents de cybersécurité survenus lors de tests internes. Pour vous : rien ne change aujourd'hui, mais mieux vaut prévoir un plan B si votre entreprise dépend de ces outils.</p>
+<h3>Un détecteur de contenus fabriqués par IA élargi</h3>
+<p>SynthID Detector vérifie maintenant aussi les étiquettes d'origine Content Credentials sur images, vidéos et sons, et l'API Verify AI est disponible pour les images. Pour vous : un indice utile face à un document suspect, mais pas une preuve d'authenticité.</p>
 <ul>
-<li><a href="https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/">ActuIA – L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google – New updates to SynthID Detector</a></li>
 </ul>
-<h3>AWS et Azure, gardiens du cloud en Europe</h3>
-<p>Les deux géants devront respecter des règles sur les données de leurs clients et faciliter le départ vers un autre fournisseur, avec fin des frais de changement à partir du 12 janvier 2027. Pour vous : changer d'hébergeur cloud devrait coûter moins cher à terme.</p>
+<h3>Régulation : licenciements par algorithme et règles de sécurité</h3>
+<p>Un projet européen qui a fuité interdirait qu'un algorithme licencie seul, un humain devant décider ; la Commission le présente lundi. Au Royaume-Uni, l'institut de sécurité de l'IA publie ses premières règles, encore en projet, pour les IA les plus puissantes. Pour vous : on demande de plus en plus de comptes aux fabricants et aux employeurs.</p>
 <ul>
-<li><a href="https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/">ActuIA – Le DMA impose à AWS et Azure des règles sur les données de leurs clients</a></li>
-</ul>
-<h3>Conseil du jour</h3>
-<p>Collez votre brouillon de réponse au support dans votre assistant et demandez-lui de le relire comme s'il était l'utilisateur, de signaler ce qui n'est pas clair, puis de proposer une version courte et polie en trois phrases.</p>]]></description>
-      <content:encoded><![CDATA[<p>Un modèle d'OpenAI qui travaille des heures, Midjourney V9, la facture énergétique de ChatGPT et deux dossiers européens à suivre.</p>
-<h3>GPT-6.3 Astra et le mode persistant</h3>
-<p>OpenAI sort un nouveau modèle pour ChatGPT et Codex, capable de travailler plusieurs heures seul sur une tâche et de comprendre directement le son et la vidéo. Pour vous : réservé aux abonnements payants pour l'instant, avec des limites d'usage plus larges.</p>
-<ul>
-<li><a href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/">The Decoder – OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</a></li>
-<li><a href="https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode">VentureBeat – OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode</a></li>
-</ul>
-<h3>Midjourney passe en version 9</h3>
-<p>Le générateur d'images écrit désormais du texte lisible, fait des schémas simples et garde les visages cohérents d'une image à l'autre. Pour vous : pratique pour des maquettes ou des illustrations de documentation.</p>
-<ul>
-<li><a href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/">The Decoder – Midjourney is back with a major V9 update to its AI image generator</a></li>
-</ul>
-<h3>Ce que consomme une requête ChatGPT</h3>
-<p>OpenAI publie ses premiers chiffres : une requête moyenne consomme environ neuf fois plus d'électricité qu'une requête typique, à cause de quelques tâches très lourdes. Pour vous : choisissez l'outil adapté à la tâche plutôt que le mode le plus puissant.</p>
-<ul>
-<li><a href="https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/">The Decoder – OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load</a></li>
-</ul>
-<h3>Bruxelles prépare des procédures contre OpenAI et Anthropic</h3>
-<p>La Commission européenne préparerait des procédures au titre de l'AI Act après deux incidents de cybersécurité survenus lors de tests internes. Pour vous : rien ne change aujourd'hui, mais mieux vaut prévoir un plan B si votre entreprise dépend de ces outils.</p>
-<ul>
-<li><a href="https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/">ActuIA – L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg</a></li>
-</ul>
-<h3>AWS et Azure, gardiens du cloud en Europe</h3>
-<p>Les deux géants devront respecter des règles sur les données de leurs clients et faciliter le départ vers un autre fournisseur, avec fin des frais de changement à partir du 12 janvier 2027. Pour vous : changer d'hébergeur cloud devrait coûter moins cher à terme.</p>
-<ul>
-<li><a href="https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/">ActuIA – Le DMA impose à AWS et Azure des règles sur les données de leurs clients</a></li>
+<li><a href="https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking">Euronews – You're fired: EU moves to ban algorithmic sacking</a></li>
+<li><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/">The Decoder – Britain's AI safety watchdog laid out its first playbook for frontier models</a></li>
+<li><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch – Ex-OpenAI and Anthropic safety insiders turn to lawmakers</a></li>
 </ul>
 <h3>Conseil du jour</h3>
-<p>Collez votre brouillon de réponse au support dans votre assistant et demandez-lui de le relire comme s'il était l'utilisateur, de signaler ce qui n'est pas clair, puis de proposer une version courte et polie en trois phrases.</p>]]></content:encoded>
-      <itunes:summary>OpenAI lance GPT six point trois Astra avec un mode qui travaille des heures seul, Midjourney passe en version neuf, OpenAI publie la consommation d'énergie de ChatGPT, Bruxelles prépare des procédures contre OpenAI et Anthropic et désigne AWS et Azure comme gardiens du cloud. Conseil du jour : faire relire une réponse au support par l'IA.</itunes:summary>
-      <guid isPermaLink="false">2026-12-12-46301a74</guid>
-      <pubDate>Sat, 12 Dec 2026 06:09:01 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-12.mp3?v=46301a74" length="1632528" type="audio/mpeg"/>
-      <itunes:duration>272</itunes:duration>
+<p>Collez votre compte rendu de test dans votre assistant IA et demandez : « Quelles questions un lecteur pressé pourrait-il se poser ? » Il repère les trous (version oubliée, étape floue), vous complétez.</p>]]></description>
+      <content:encoded><![CDATA[<p>Ce dimanche : de la voix et des images chez Google, un assistant chassé de WhatsApp, des agents IA qui perdent de l'argent, un détecteur de contenus IA et la régulation.</p>
+<h3>Search Live affiche des réponses visuelles</h3>
+<p>Google montre désormais à l'écran des points clés, des étapes ou des commerces proches pendant que vous parlez à Search Live. Pour vous : ouvrez l'application Google, touchez l'icône Live et posez une question quand vous avez les mains prises.</p>
+<ul>
+<li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google – Search Live visual responses with Gemini 4 Live</a></li>
+<li><a href="https://androidheadlines.com/2026/12/google-search-live-visual-responses-gemini-4.html">Android Headlines – Google Search Live visual responses</a></li>
+<li><a href="https://www.actuia.com/veille/2026-12-11/">ActuIA – Veille du 11 décembre 2026</a></li>
+</ul>
+<h3>L'assistant Instinct quitte WhatsApp</h3>
+<p>Meta limite les assistants IA tiers sur WhatsApp et promeut le sien. Instinct disparaît lundi, sauf en Europe, au Brésil et en Turquie. Pour vous : un assistant installé dans une messagerie dépend des règles de celle-ci, prévoyez une solution de secours.</p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">TechCrunch – AI agent Instinct rolls out its own app ahead of WhatsApp removal</a></li>
+</ul>
+<h3>Des agents IA lancés en affaires perdent de l'argent</h3>
+<p>Un laboratoire a confié un budget de départ à trois IA de pointe : les quinze entreprises créées ont perdu de l'argent. Pour vous : confiez de petites étapes aux agents et relisez toujours le résultat.</p>
+<ul>
+<li><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/">The Decoder – Real-world business test: leading AI agents still cannot turn a profit</a></li>
+</ul>
+<h3>Un détecteur de contenus fabriqués par IA élargi</h3>
+<p>SynthID Detector vérifie maintenant aussi les étiquettes d'origine Content Credentials sur images, vidéos et sons, et l'API Verify AI est disponible pour les images. Pour vous : un indice utile face à un document suspect, mais pas une preuve d'authenticité.</p>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google – New updates to SynthID Detector</a></li>
+</ul>
+<h3>Régulation : licenciements par algorithme et règles de sécurité</h3>
+<p>Un projet européen qui a fuité interdirait qu'un algorithme licencie seul, un humain devant décider ; la Commission le présente lundi. Au Royaume-Uni, l'institut de sécurité de l'IA publie ses premières règles, encore en projet, pour les IA les plus puissantes. Pour vous : on demande de plus en plus de comptes aux fabricants et aux employeurs.</p>
+<ul>
+<li><a href="https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking">Euronews – You're fired: EU moves to ban algorithmic sacking</a></li>
+<li><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/">The Decoder – Britain's AI safety watchdog laid out its first playbook for frontier models</a></li>
+<li><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch – Ex-OpenAI and Anthropic safety insiders turn to lawmakers</a></li>
+</ul>
+<h3>Conseil du jour</h3>
+<p>Collez votre compte rendu de test dans votre assistant IA et demandez : « Quelles questions un lecteur pressé pourrait-il se poser ? » Il repère les trous (version oubliée, étape floue), vous complétez.</p>]]></content:encoded>
+      <itunes:summary>Google ajoute des réponses visuelles à Search Live, l'assistant Instinct quitte WhatsApp hors Europe, des agents IA qui montent des entreprises perdent de l'argent, Google élargit son détecteur de contenus IA, et la régulation avance en Europe et au Royaume-Uni. Conseil du jour : faire relire un compte rendu de test par l'IA.</itunes:summary>
+      <guid isPermaLink="false">2026-12-13-4bf9a546</guid>
+      <pubDate>Sun, 13 Dec 2026 06:09:52 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-13.mp3?v=4bf9a546" length="1579968" type="audio/mpeg"/>
+      <itunes:duration>263</itunes:duration>
     </item>
   </channel>
 </rss>
