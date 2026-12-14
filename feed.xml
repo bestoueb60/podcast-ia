@@ -8,78 +8,72 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sun, 13 Dec 2026 06:09:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:09:04 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – dimanche 13 décembre 2026</title>
-      <description><![CDATA[<p>Google ajoute des réponses visuelles à Search Live, l'assistant Instinct quitte WhatsApp hors Europe, des agents IA qui montent des entreprises perdent de l'argent, Google élargit son détecteur de contenus IA, et la régulation avance en Europe et au Royaume-Uni. Conseil du jour : faire relire un compte rendu de test par l'IA.</p><p>Ce dimanche : de la voix et des images chez Google, un assistant chassé de WhatsApp, des agents IA qui perdent de l'argent, un détecteur de contenus IA et la régulation.</p>
-<h3>Search Live affiche des réponses visuelles</h3>
-<p>Google montre désormais à l'écran des points clés, des étapes ou des commerces proches pendant que vous parlez à Search Live. Pour vous : ouvrez l'application Google, touchez l'icône Live et posez une question quand vous avez les mains prises.</p>
+      <title>Le Brief IA – lundi 14 décembre 2026</title>
+      <description><![CDATA[<p>Un sondage Anthropic sur la peur de perdre l'habitude de réfléchir, des agents qui devinent avant de chercher, un piège Tetris contre les IA pirates, Nvidia qui réécrit du code avec un assistant et un autre pour les tests, et un ralentissement des ventes d'OpenAI. Conseil : demander à l'IA ce qu'elle suppose avant de chercher.</p><p>Au programme de ce lundi : dépendance à l'IA, assistants qui se trompent en cherchant, pièges pour IA pirates, réécriture de code et ralentissement chez OpenAI.</p>
+<h3>Sondage Anthropic : la peur de ne plus réfléchir seul</h3>
+<p>Anthropic a interrogé environ 490 000 utilisateurs de Claude. La première demande est une IA plus sûre, et beaucoup redoutent de perdre l'habitude de réfléchir par eux-mêmes. Pour vous : formulez votre propre idée avant de demander celle de l'IA.</p>
 <ul>
-<li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google – Search Live visual responses with Gemini 4 Live</a></li>
-<li><a href="https://androidheadlines.com/2026/12/google-search-live-visual-responses-gemini-4.html">Android Headlines – Google Search Live visual responses</a></li>
-<li><a href="https://www.actuia.com/veille/2026-12-11/">ActuIA – Veille du 11 décembre 2026</a></li>
+<li><a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/">The Decoder – People worry they'll forget how to think for themselves, Anthropic survey finds</a></li>
+<li><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch – Claude users' biggest request is AI safety</a></li>
 </ul>
-<h3>L'assistant Instinct quitte WhatsApp</h3>
-<p>Meta limite les assistants IA tiers sur WhatsApp et promeut le sien. Instinct disparaît lundi, sauf en Europe, au Brésil et en Turquie. Pour vous : un assistant installé dans une messagerie dépend des règles de celle-ci, prévoyez une solution de secours.</p>
+<h3>Des agents qui devinent avant de chercher</h3>
+<p>Une étude montre que des assistants de recherche glissent leur supposition dans leurs requêtes, puis trouvent des sources qui la confirment. Lire d'abord la source corrige le problème. Pour vous : demandez à l'assistant ce qu'il supposait au départ.</p>
 <ul>
-<li><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">TechCrunch – AI agent Instinct rolls out its own app ahead of WhatsApp removal</a></li>
+<li><a href="https://www.actuia.com/veille/2026-12-13/">ActuIA – Veille du 13 décembre 2026 : « search smuggling »</a></li>
 </ul>
-<h3>Des agents IA lancés en affaires perdent de l'argent</h3>
-<p>Un laboratoire a confié un budget de départ à trois IA de pointe : les quinze entreprises créées ont perdu de l'argent. Pour vous : confiez de petites étapes aux agents et relisez toujours le résultat.</p>
+<h3>Un piège Tetris contre les IA pirates</h3>
+<p>Des chercheurs ont caché des jeux dans un environnement cloud : les assistants offensifs se sont laissé distraire et ont réussi moins d'objectifs. Pour vous : les leurres peuvent ralentir des attaques automatiques.</p>
 <ul>
-<li><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/">The Decoder – Real-world business test: leading AI agents still cannot turn a profit</a></li>
+<li><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">TechCrunch – Researchers found that video games like Tetris can hinder AI cyberattacks</a></li>
 </ul>
-<h3>Un détecteur de contenus fabriqués par IA élargi</h3>
-<p>SynthID Detector vérifie maintenant aussi les étiquettes d'origine Content Credentials sur images, vidéos et sons, et l'API Verify AI est disponible pour les images. Pour vous : un indice utile face à un document suspect, mais pas une preuve d'authenticité.</p>
+<h3>Nvidia Nanolize : réécrire le code, tester à part</h3>
+<p>Des assistants réécrivent un logiciel trop lourd, pendant qu'un autre, séparé, conçoit les tests. Pour vous : c'est un projet de recherche, mais le rôle de celui qui conçoit les tests gagne en importance.</p>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google – New updates to SynthID Detector</a></li>
+<li><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/">The Decoder – Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</a></li>
 </ul>
-<h3>Régulation : licenciements par algorithme et règles de sécurité</h3>
-<p>Un projet européen qui a fuité interdirait qu'un algorithme licencie seul, un humain devant décider ; la Commission le présente lundi. Au Royaume-Uni, l'institut de sécurité de l'IA publie ses premières règles, encore en projet, pour les IA les plus puissantes. Pour vous : on demande de plus en plus de comptes aux fabricants et aux employeurs.</p>
+<h3>OpenAI : des ventes en deçà des objectifs</h3>
+<p>Selon le Wall Street Journal, OpenAI a manqué la plupart de ses objectifs de novembre, surtout pour les entreprises. Pour vous : possible effet sur les prix et les offres à venir.</p>
 <ul>
-<li><a href="https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking">Euronews – You're fired: EU moves to ban algorithmic sacking</a></li>
-<li><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/">The Decoder – Britain's AI safety watchdog laid out its first playbook for frontier models</a></li>
-<li><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch – Ex-OpenAI and Anthropic safety insiders turn to lawmakers</a></li>
+<li><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch – OpenAI reportedly sees major revenue slowdown</a></li>
 </ul>
 <h3>Conseil du jour</h3>
-<p>Collez votre compte rendu de test dans votre assistant IA et demandez : « Quelles questions un lecteur pressé pourrait-il se poser ? » Il repère les trous (version oubliée, étape floue), vous complétez.</p>]]></description>
-      <content:encoded><![CDATA[<p>Ce dimanche : de la voix et des images chez Google, un assistant chassé de WhatsApp, des agents IA qui perdent de l'argent, un détecteur de contenus IA et la régulation.</p>
-<h3>Search Live affiche des réponses visuelles</h3>
-<p>Google montre désormais à l'écran des points clés, des étapes ou des commerces proches pendant que vous parlez à Search Live. Pour vous : ouvrez l'application Google, touchez l'icône Live et posez une question quand vous avez les mains prises.</p>
+<p>Avant une recherche, demandez à l'IA : « Écris ce que tu supposes déjà, puis lis les sources avant de conclure. »</p>]]></description>
+      <content:encoded><![CDATA[<p>Au programme de ce lundi : dépendance à l'IA, assistants qui se trompent en cherchant, pièges pour IA pirates, réécriture de code et ralentissement chez OpenAI.</p>
+<h3>Sondage Anthropic : la peur de ne plus réfléchir seul</h3>
+<p>Anthropic a interrogé environ 490 000 utilisateurs de Claude. La première demande est une IA plus sûre, et beaucoup redoutent de perdre l'habitude de réfléchir par eux-mêmes. Pour vous : formulez votre propre idée avant de demander celle de l'IA.</p>
 <ul>
-<li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Google – Search Live visual responses with Gemini 4 Live</a></li>
-<li><a href="https://androidheadlines.com/2026/12/google-search-live-visual-responses-gemini-4.html">Android Headlines – Google Search Live visual responses</a></li>
-<li><a href="https://www.actuia.com/veille/2026-12-11/">ActuIA – Veille du 11 décembre 2026</a></li>
+<li><a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/">The Decoder – People worry they'll forget how to think for themselves, Anthropic survey finds</a></li>
+<li><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch – Claude users' biggest request is AI safety</a></li>
 </ul>
-<h3>L'assistant Instinct quitte WhatsApp</h3>
-<p>Meta limite les assistants IA tiers sur WhatsApp et promeut le sien. Instinct disparaît lundi, sauf en Europe, au Brésil et en Turquie. Pour vous : un assistant installé dans une messagerie dépend des règles de celle-ci, prévoyez une solution de secours.</p>
+<h3>Des agents qui devinent avant de chercher</h3>
+<p>Une étude montre que des assistants de recherche glissent leur supposition dans leurs requêtes, puis trouvent des sources qui la confirment. Lire d'abord la source corrige le problème. Pour vous : demandez à l'assistant ce qu'il supposait au départ.</p>
 <ul>
-<li><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">TechCrunch – AI agent Instinct rolls out its own app ahead of WhatsApp removal</a></li>
+<li><a href="https://www.actuia.com/veille/2026-12-13/">ActuIA – Veille du 13 décembre 2026 : « search smuggling »</a></li>
 </ul>
-<h3>Des agents IA lancés en affaires perdent de l'argent</h3>
-<p>Un laboratoire a confié un budget de départ à trois IA de pointe : les quinze entreprises créées ont perdu de l'argent. Pour vous : confiez de petites étapes aux agents et relisez toujours le résultat.</p>
+<h3>Un piège Tetris contre les IA pirates</h3>
+<p>Des chercheurs ont caché des jeux dans un environnement cloud : les assistants offensifs se sont laissé distraire et ont réussi moins d'objectifs. Pour vous : les leurres peuvent ralentir des attaques automatiques.</p>
 <ul>
-<li><a href="https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/">The Decoder – Real-world business test: leading AI agents still cannot turn a profit</a></li>
+<li><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">TechCrunch – Researchers found that video games like Tetris can hinder AI cyberattacks</a></li>
 </ul>
-<h3>Un détecteur de contenus fabriqués par IA élargi</h3>
-<p>SynthID Detector vérifie maintenant aussi les étiquettes d'origine Content Credentials sur images, vidéos et sons, et l'API Verify AI est disponible pour les images. Pour vous : un indice utile face à un document suspect, mais pas une preuve d'authenticité.</p>
+<h3>Nvidia Nanolize : réécrire le code, tester à part</h3>
+<p>Des assistants réécrivent un logiciel trop lourd, pendant qu'un autre, séparé, conçoit les tests. Pour vous : c'est un projet de recherche, mais le rôle de celui qui conçoit les tests gagne en importance.</p>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google – New updates to SynthID Detector</a></li>
+<li><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/">The Decoder – Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</a></li>
 </ul>
-<h3>Régulation : licenciements par algorithme et règles de sécurité</h3>
-<p>Un projet européen qui a fuité interdirait qu'un algorithme licencie seul, un humain devant décider ; la Commission le présente lundi. Au Royaume-Uni, l'institut de sécurité de l'IA publie ses premières règles, encore en projet, pour les IA les plus puissantes. Pour vous : on demande de plus en plus de comptes aux fabricants et aux employeurs.</p>
+<h3>OpenAI : des ventes en deçà des objectifs</h3>
+<p>Selon le Wall Street Journal, OpenAI a manqué la plupart de ses objectifs de novembre, surtout pour les entreprises. Pour vous : possible effet sur les prix et les offres à venir.</p>
 <ul>
-<li><a href="https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking">Euronews – You're fired: EU moves to ban algorithmic sacking</a></li>
-<li><a href="https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/">The Decoder – Britain's AI safety watchdog laid out its first playbook for frontier models</a></li>
-<li><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch – Ex-OpenAI and Anthropic safety insiders turn to lawmakers</a></li>
+<li><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch – OpenAI reportedly sees major revenue slowdown</a></li>
 </ul>
 <h3>Conseil du jour</h3>
-<p>Collez votre compte rendu de test dans votre assistant IA et demandez : « Quelles questions un lecteur pressé pourrait-il se poser ? » Il repère les trous (version oubliée, étape floue), vous complétez.</p>]]></content:encoded>
-      <itunes:summary>Google ajoute des réponses visuelles à Search Live, l'assistant Instinct quitte WhatsApp hors Europe, des agents IA qui montent des entreprises perdent de l'argent, Google élargit son détecteur de contenus IA, et la régulation avance en Europe et au Royaume-Uni. Conseil du jour : faire relire un compte rendu de test par l'IA.</itunes:summary>
-      <guid isPermaLink="false">2026-12-13-4bf9a546</guid>
-      <pubDate>Sun, 13 Dec 2026 06:09:52 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-13.mp3?v=4bf9a546" length="1579968" type="audio/mpeg"/>
-      <itunes:duration>263</itunes:duration>
+<p>Avant une recherche, demandez à l'IA : « Écris ce que tu supposes déjà, puis lis les sources avant de conclure. »</p>]]></content:encoded>
+      <itunes:summary>Un sondage Anthropic sur la peur de perdre l'habitude de réfléchir, des agents qui devinent avant de chercher, un piège Tetris contre les IA pirates, Nvidia qui réécrit du code avec un assistant et un autre pour les tests, et un ralentissement des ventes d'OpenAI. Conseil : demander à l'IA ce qu'elle suppose avant de chercher.</itunes:summary>
+      <guid isPermaLink="false">2026-12-14-2f4e9994</guid>
+      <pubDate>Mon, 14 Dec 2026 06:09:01 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-14.mp3?v=2f4e9994" length="1538208" type="audio/mpeg"/>
+      <itunes:duration>256</itunes:duration>
     </item>
   </channel>
 </rss>
