@@ -8,72 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 14 Dec 2026 06:09:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:09:15 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – lundi 14 décembre 2026</title>
-      <description><![CDATA[<p>Un sondage Anthropic sur la peur de perdre l'habitude de réfléchir, des agents qui devinent avant de chercher, un piège Tetris contre les IA pirates, Nvidia qui réécrit du code avec un assistant et un autre pour les tests, et un ralentissement des ventes d'OpenAI. Conseil : demander à l'IA ce qu'elle suppose avant de chercher.</p><p>Au programme de ce lundi : dépendance à l'IA, assistants qui se trompent en cherchant, pièges pour IA pirates, réécriture de code et ralentissement chez OpenAI.</p>
-<h3>Sondage Anthropic : la peur de ne plus réfléchir seul</h3>
-<p>Anthropic a interrogé environ 490 000 utilisateurs de Claude. La première demande est une IA plus sûre, et beaucoup redoutent de perdre l'habitude de réfléchir par eux-mêmes. Pour vous : formulez votre propre idée avant de demander celle de l'IA.</p>
-<ul>
-<li><a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/">The Decoder – People worry they'll forget how to think for themselves, Anthropic survey finds</a></li>
-<li><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch – Claude users' biggest request is AI safety</a></li>
-</ul>
-<h3>Des agents qui devinent avant de chercher</h3>
-<p>Une étude montre que des assistants de recherche glissent leur supposition dans leurs requêtes, puis trouvent des sources qui la confirment. Lire d'abord la source corrige le problème. Pour vous : demandez à l'assistant ce qu'il supposait au départ.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-13/">ActuIA – Veille du 13 décembre 2026 : « search smuggling »</a></li>
-</ul>
-<h3>Un piège Tetris contre les IA pirates</h3>
-<p>Des chercheurs ont caché des jeux dans un environnement cloud : les assistants offensifs se sont laissé distraire et ont réussi moins d'objectifs. Pour vous : les leurres peuvent ralentir des attaques automatiques.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">TechCrunch – Researchers found that video games like Tetris can hinder AI cyberattacks</a></li>
-</ul>
-<h3>Nvidia Nanolize : réécrire le code, tester à part</h3>
-<p>Des assistants réécrivent un logiciel trop lourd, pendant qu'un autre, séparé, conçoit les tests. Pour vous : c'est un projet de recherche, mais le rôle de celui qui conçoit les tests gagne en importance.</p>
-<ul>
-<li><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/">The Decoder – Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</a></li>
-</ul>
-<h3>OpenAI : des ventes en deçà des objectifs</h3>
-<p>Selon le Wall Street Journal, OpenAI a manqué la plupart de ses objectifs de novembre, surtout pour les entreprises. Pour vous : possible effet sur les prix et les offres à venir.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch – OpenAI reportedly sees major revenue slowdown</a></li>
-</ul>
+      <title>Le Brief IA – mardi 15 décembre 2026</title>
+      <description><![CDATA[<p>ChatGPT peut piloter votre ordinateur en direct avec Skydive, et ses onglets Chat et Work fusionnent. Google lance un agent Gemini, la Corée du Sud un assistant gratuit, et Meta est accusé d'avoir numérisé des millions de livres. Conseil : faire lister à l'IA ce qui manque dans un ticket confus.</p><p>Au menu : ChatGPT qui pilote votre ordinateur, un ChatGPT simplifié, l'agent de Google, un assistant public sud-coréen et les livres numérisés par Meta.</p>
+<h3>Skydive : ChatGPT prend la main sur l'ordinateur</h3>
+<p>OpenAI lance Skydive, qui permet à ChatGPT de suivre l'écran en direct, cliquer et taper à votre place, environ dix fois plus vite qu'avant. Disponible sur Mac, Windows à venir. Pour vous : à essayer sur Mac selon l'abonnement ; pas encore pour les abonnés Pro de l'Espace économique européen.</p>
+<ul><li><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder – OpenAI launches Skydive to let ChatGPT control computers via live video</a></li></ul>
+<h3>ChatGPT fusionne Chat et Work</h3>
+<p>Les fonctions d'agent passent dans la conversation normale, et ChatGPT choisit seul de réfléchir plus longtemps, ou le propose. Le quota est partagé avec Codex. Pour vous : moins de menus, mais surveillez votre quota ; le réglage se coupe dans les paramètres.</p>
+<ul><li><a href="https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/">The Decoder – OpenAI is folding ChatGPT's "Work" agent mode into regular chat</a></li></ul>
+<h3>Gemini : un agent et une conversation vocale améliorée</h3>
+<p>Google ajoute un onglet Agent qui prépare un point du matin et réalise des tâches en arrière-plan, avec confirmation pour les actions sensibles. Pour vous : l'agent n'est pas encore disponible en Europe, mais Gemini Live amélioré arrive partout.</p>
+<ul><li><a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">The Decoder – Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant</a></li></ul>
+<h3>La Corée du Sud lance un assistant public gratuit</h3>
+<p>AI for All fonctionne avec des modèles nationaux et sert aux démarches et réservations ; test public jusqu'au 30 décembre. Pour vous : rien à essayer, mais les États veulent leur propre IA ; la protection des données n'est pas précisée.</p>
+<ul><li><a href="https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/">The Decoder – South Korea launches free, government-backed AI service to rival ChatGPT</a></li></ul>
+<h3>Meta et les millions de livres numérisés</h3>
+<p>Des documents de justice montrent que Meta a voulu numériser jusqu'à vingt millions de livres pour entraîner ses IA. Pour vous : la question des droits des auteurs reste ouverte devant les tribunaux.</p>
+<ul><li><a href="https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/">The Decoder – How Meta's secret AI book project made scanners the next hardware casualty</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Avant une recherche, demandez à l'IA : « Écris ce que tu supposes déjà, puis lis les sources avant de conclure. »</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme de ce lundi : dépendance à l'IA, assistants qui se trompent en cherchant, pièges pour IA pirates, réécriture de code et ralentissement chez OpenAI.</p>
-<h3>Sondage Anthropic : la peur de ne plus réfléchir seul</h3>
-<p>Anthropic a interrogé environ 490 000 utilisateurs de Claude. La première demande est une IA plus sûre, et beaucoup redoutent de perdre l'habitude de réfléchir par eux-mêmes. Pour vous : formulez votre propre idée avant de demander celle de l'IA.</p>
-<ul>
-<li><a href="https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/">The Decoder – People worry they'll forget how to think for themselves, Anthropic survey finds</a></li>
-<li><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/">TechCrunch – Claude users' biggest request is AI safety</a></li>
-</ul>
-<h3>Des agents qui devinent avant de chercher</h3>
-<p>Une étude montre que des assistants de recherche glissent leur supposition dans leurs requêtes, puis trouvent des sources qui la confirment. Lire d'abord la source corrige le problème. Pour vous : demandez à l'assistant ce qu'il supposait au départ.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-13/">ActuIA – Veille du 13 décembre 2026 : « search smuggling »</a></li>
-</ul>
-<h3>Un piège Tetris contre les IA pirates</h3>
-<p>Des chercheurs ont caché des jeux dans un environnement cloud : les assistants offensifs se sont laissé distraire et ont réussi moins d'objectifs. Pour vous : les leurres peuvent ralentir des attaques automatiques.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/">TechCrunch – Researchers found that video games like Tetris can hinder AI cyberattacks</a></li>
-</ul>
-<h3>Nvidia Nanolize : réécrire le code, tester à part</h3>
-<p>Des assistants réécrivent un logiciel trop lourd, pendant qu'un autre, séparé, conçoit les tests. Pour vous : c'est un projet de recherche, mais le rôle de celui qui conçoit les tests gagne en importance.</p>
-<ul>
-<li><a href="https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/">The Decoder – Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch</a></li>
-</ul>
-<h3>OpenAI : des ventes en deçà des objectifs</h3>
-<p>Selon le Wall Street Journal, OpenAI a manqué la plupart de ses objectifs de novembre, surtout pour les entreprises. Pour vous : possible effet sur les prix et les offres à venir.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch – OpenAI reportedly sees major revenue slowdown</a></li>
-</ul>
+<p>Collez un ticket confus (sans données personnelles) dans votre assistant et demandez : « Liste ce qui manque, puis écris trois questions courtes à poser. »</p>]]></description>
+      <content:encoded><![CDATA[<p>Au menu : ChatGPT qui pilote votre ordinateur, un ChatGPT simplifié, l'agent de Google, un assistant public sud-coréen et les livres numérisés par Meta.</p>
+<h3>Skydive : ChatGPT prend la main sur l'ordinateur</h3>
+<p>OpenAI lance Skydive, qui permet à ChatGPT de suivre l'écran en direct, cliquer et taper à votre place, environ dix fois plus vite qu'avant. Disponible sur Mac, Windows à venir. Pour vous : à essayer sur Mac selon l'abonnement ; pas encore pour les abonnés Pro de l'Espace économique européen.</p>
+<ul><li><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder – OpenAI launches Skydive to let ChatGPT control computers via live video</a></li></ul>
+<h3>ChatGPT fusionne Chat et Work</h3>
+<p>Les fonctions d'agent passent dans la conversation normale, et ChatGPT choisit seul de réfléchir plus longtemps, ou le propose. Le quota est partagé avec Codex. Pour vous : moins de menus, mais surveillez votre quota ; le réglage se coupe dans les paramètres.</p>
+<ul><li><a href="https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/">The Decoder – OpenAI is folding ChatGPT's "Work" agent mode into regular chat</a></li></ul>
+<h3>Gemini : un agent et une conversation vocale améliorée</h3>
+<p>Google ajoute un onglet Agent qui prépare un point du matin et réalise des tâches en arrière-plan, avec confirmation pour les actions sensibles. Pour vous : l'agent n'est pas encore disponible en Europe, mais Gemini Live amélioré arrive partout.</p>
+<ul><li><a href="https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/">The Decoder – Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant</a></li></ul>
+<h3>La Corée du Sud lance un assistant public gratuit</h3>
+<p>AI for All fonctionne avec des modèles nationaux et sert aux démarches et réservations ; test public jusqu'au 30 décembre. Pour vous : rien à essayer, mais les États veulent leur propre IA ; la protection des données n'est pas précisée.</p>
+<ul><li><a href="https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/">The Decoder – South Korea launches free, government-backed AI service to rival ChatGPT</a></li></ul>
+<h3>Meta et les millions de livres numérisés</h3>
+<p>Des documents de justice montrent que Meta a voulu numériser jusqu'à vingt millions de livres pour entraîner ses IA. Pour vous : la question des droits des auteurs reste ouverte devant les tribunaux.</p>
+<ul><li><a href="https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/">The Decoder – How Meta's secret AI book project made scanners the next hardware casualty</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Avant une recherche, demandez à l'IA : « Écris ce que tu supposes déjà, puis lis les sources avant de conclure. »</p>]]></content:encoded>
-      <itunes:summary>Un sondage Anthropic sur la peur de perdre l'habitude de réfléchir, des agents qui devinent avant de chercher, un piège Tetris contre les IA pirates, Nvidia qui réécrit du code avec un assistant et un autre pour les tests, et un ralentissement des ventes d'OpenAI. Conseil : demander à l'IA ce qu'elle suppose avant de chercher.</itunes:summary>
-      <guid isPermaLink="false">2026-12-14-2f4e9994</guid>
-      <pubDate>Mon, 14 Dec 2026 06:09:01 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-14.mp3?v=2f4e9994" length="1538208" type="audio/mpeg"/>
-      <itunes:duration>256</itunes:duration>
+<p>Collez un ticket confus (sans données personnelles) dans votre assistant et demandez : « Liste ce qui manque, puis écris trois questions courtes à poser. »</p>]]></content:encoded>
+      <itunes:summary>ChatGPT peut piloter votre ordinateur en direct avec Skydive, et ses onglets Chat et Work fusionnent. Google lance un agent Gemini, la Corée du Sud un assistant gratuit, et Meta est accusé d'avoir numérisé des millions de livres. Conseil : faire lister à l'IA ce qui manque dans un ticket confus.</itunes:summary>
+      <guid isPermaLink="false">2026-12-15-da147d86</guid>
+      <pubDate>Tue, 15 Dec 2026 06:09:13 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-15.mp3?v=da147d86" length="1714320" type="audio/mpeg"/>
+      <itunes:duration>285</itunes:duration>
     </item>
   </channel>
 </rss>
