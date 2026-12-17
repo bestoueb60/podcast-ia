@@ -8,50 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Wed, 16 Dec 2026 06:09:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:09:12 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – mercredi 16 décembre 2026</title>
-      <description><![CDATA[<p>Gemini travaille en arrière-plan sur Mac, Claude fabrique des widgets pour téléphone et choisit son modèle en entreprise, OpenAI constate que les entreprises avancées creusent l'écart, et Anthropic refuse de livrer un rapport complet au Parlement britannique. Conseil : demander à l'IA de reformuler la demande et de dire ce qui lui manque.</p><p>Au programme : Gemini qui travaille en arrière-plan, widgets Claude, choix automatique du modèle, entreprises et IA, et transparence des laboratoires.</p>
-<h3>Gemini Computer Use gratuit sur Mac</h3>
-<p>Google ouvre aux utilisateurs gratuits de Mac une fonction qui remplit des formulaires ou compare des tarifs en arrière-plan, sans bloquer la souris. Pour l'instant en anglais et dans quelques pays hors Europe. Pour vous : surveillez l'arrivée en France, utile pour les tâches répétitives.</p>
-<ul><li><a href="https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/">The Decoder – Google opens background Computer Use to free Gemini Mac users</a></li></ul>
-<h3>Claude fabrique des widgets pour votre téléphone</h3>
-<p>Une simple phrase suffit pour créer une vignette d'écran d'accueil qui se met à jour seule. C'est une bêta réservée aux abonnés payants. Pour vous : essayez un mini tableau de bord personnel si vous avez un abonnement.</p>
-<ul><li><a href="https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/">The Decoder – Claude's new widgets hint at a future where you prompt your own phone OS</a></li></ul>
-<h3>Claude Enterprise choisit le bon modèle</h3>
-<p>L'option Auto, en bêta, choisit selon la question un modèle plus petit ou plus puissant. Pour vous : demandez à votre administrateur s'il compte l'activer.</p>
-<ul><li><a href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/">The Decoder – Claude Enterprise gets an automatic model router</a></li></ul>
-<h3>Les entreprises en avance creusent l'écart</h3>
-<p>Selon OpenAI, l'usage de l'IA a plus que doublé en entreprise, mais les meilleures prennent de l'avance. OpenAI a intérêt à ce message. Pour vous : l'habitude régulière compte plus que l'outil.</p>
-<ul><li><a href="https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/">The Decoder – Companies are using more AI, but the leaders are pulling further ahead, OpenAI says</a></li></ul>
-<h3>Anthropic refuse de livrer un rapport complet au Parlement britannique</h3>
-<p>L'entreprise craint d'aider ses concurrents et propose une réunion confidentielle. Pour vous : la transparence des laboratoires reste un sujet sensible, y compris pour les régulateurs européens.</p>
-<ul><li><a href="https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/">The Decoder – Anthropic rejects UK Parliament's second request for unredacted AI safety report</a></li></ul>
+      <title>Le Brief IA – jeudi 17 décembre 2026</title>
+      <description><![CDATA[<p>Les chatbots oublient mal ce qu'on leur demande d'oublier, Adobe ajoute un interrupteur pour couper l'IA générative, Google lance Titanium pour la cybersécurité, Meta Muse crée des vidéos, et Anthropic ne voit pas encore de pertes d'emplois liées à l'IA. Conseil du jour : demander à son assistant ce qu'il sait de vous.</p><p>Au programme : vie privée et chatbots, un interrupteur anti-IA chez Adobe, Titanium de Google, les vidéos de Meta et l'IA face à l'emploi.</p>
+<h3>Dire « oublie ça » à un chatbot ne suffit pas</h3>
+<p>Des chercheurs ont constaté que ChatGPT accepte d'oublier des informations personnelles mais les réutilise ensuite dans de nouvelles conversations. Pour vous : évitez de coller des données sensibles et videz régulièrement la mémoire de l'assistant.</p>
+<ul><li><a href="https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/">The Decoder – ChatGPT and Claude often keep using personal details after agreeing to forget them</a></li></ul>
+<h3>Adobe permet de couper l'IA générative</h3>
+<p>Photoshop et Lightroom proposent un réglage qui désactive toutes les fonctions d'IA générative, après des plaintes de photographes. Pour vous : un seul réglage suffit si votre entreprise préfère éviter ces outils.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">TechCrunch – Adobe will let Photoshop and Lightroom users turn off generative AI</a></li></ul>
+<h3>Google lance Titanium, une IA pour la cybersécurité</h3>
+<p>Ce modèle sert à trouver et corriger des failles, mais il est réservé à des partenaires choisis. Les attaquants automatisent aussi leurs attaques. Pour vous : installez vite les mises à jour de sécurité.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">TechCrunch – Google launches Titanium, its first dedicated frontier cyber model</a></li><li><a href="https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/">The Decoder – Google Deepmind bringt Gemini Titanium</a></li></ul>
+<h3>Meta Muse sait créer images et vidéos</h3>
+<p>L'assistant de Meta produit des vidéos jusqu'à trente secondes à partir d'une phrase. Disponibilité en Europe non précisée. Pour vous : méfiez-vous des vidéos virales pendant les fêtes.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">TechCrunch – Meta's Muse can now make images and videos</a></li></ul>
+<h3>Anthropic : pas de vagues de licenciements dues à l'IA, pour l'instant</h3>
+<p>Une étude américaine voit des gains de productivité dans les secteurs exposés, mais pas d'effet visible sur le chômage. Pour vous : déléguez les tâches répétitives à l'IA et gardez le jugement humain.</p>
+<ul><li><a href="https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/">The Decoder – AI isn't killing US jobs yet, Anthropic says</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Avant une tâche longue, demandez à l'IA : « Reformule ma demande en une phrase et dis-moi ce qui te manque pour bien la faire. »</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme : Gemini qui travaille en arrière-plan, widgets Claude, choix automatique du modèle, entreprises et IA, et transparence des laboratoires.</p>
-<h3>Gemini Computer Use gratuit sur Mac</h3>
-<p>Google ouvre aux utilisateurs gratuits de Mac une fonction qui remplit des formulaires ou compare des tarifs en arrière-plan, sans bloquer la souris. Pour l'instant en anglais et dans quelques pays hors Europe. Pour vous : surveillez l'arrivée en France, utile pour les tâches répétitives.</p>
-<ul><li><a href="https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/">The Decoder – Google opens background Computer Use to free Gemini Mac users</a></li></ul>
-<h3>Claude fabrique des widgets pour votre téléphone</h3>
-<p>Une simple phrase suffit pour créer une vignette d'écran d'accueil qui se met à jour seule. C'est une bêta réservée aux abonnés payants. Pour vous : essayez un mini tableau de bord personnel si vous avez un abonnement.</p>
-<ul><li><a href="https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/">The Decoder – Claude's new widgets hint at a future where you prompt your own phone OS</a></li></ul>
-<h3>Claude Enterprise choisit le bon modèle</h3>
-<p>L'option Auto, en bêta, choisit selon la question un modèle plus petit ou plus puissant. Pour vous : demandez à votre administrateur s'il compte l'activer.</p>
-<ul><li><a href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/">The Decoder – Claude Enterprise gets an automatic model router</a></li></ul>
-<h3>Les entreprises en avance creusent l'écart</h3>
-<p>Selon OpenAI, l'usage de l'IA a plus que doublé en entreprise, mais les meilleures prennent de l'avance. OpenAI a intérêt à ce message. Pour vous : l'habitude régulière compte plus que l'outil.</p>
-<ul><li><a href="https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/">The Decoder – Companies are using more AI, but the leaders are pulling further ahead, OpenAI says</a></li></ul>
-<h3>Anthropic refuse de livrer un rapport complet au Parlement britannique</h3>
-<p>L'entreprise craint d'aider ses concurrents et propose une réunion confidentielle. Pour vous : la transparence des laboratoires reste un sujet sensible, y compris pour les régulateurs européens.</p>
-<ul><li><a href="https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/">The Decoder – Anthropic rejects UK Parliament's second request for unredacted AI safety report</a></li></ul>
+<p>Demandez à votre assistant : « Qu'est-ce que tu sais sur moi d'après nos échanges ? », puis faites le ménage dans les réglages de mémoire.</p>]]></description>
+      <content:encoded><![CDATA[<p>Au programme : vie privée et chatbots, un interrupteur anti-IA chez Adobe, Titanium de Google, les vidéos de Meta et l'IA face à l'emploi.</p>
+<h3>Dire « oublie ça » à un chatbot ne suffit pas</h3>
+<p>Des chercheurs ont constaté que ChatGPT accepte d'oublier des informations personnelles mais les réutilise ensuite dans de nouvelles conversations. Pour vous : évitez de coller des données sensibles et videz régulièrement la mémoire de l'assistant.</p>
+<ul><li><a href="https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/">The Decoder – ChatGPT and Claude often keep using personal details after agreeing to forget them</a></li></ul>
+<h3>Adobe permet de couper l'IA générative</h3>
+<p>Photoshop et Lightroom proposent un réglage qui désactive toutes les fonctions d'IA générative, après des plaintes de photographes. Pour vous : un seul réglage suffit si votre entreprise préfère éviter ces outils.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">TechCrunch – Adobe will let Photoshop and Lightroom users turn off generative AI</a></li></ul>
+<h3>Google lance Titanium, une IA pour la cybersécurité</h3>
+<p>Ce modèle sert à trouver et corriger des failles, mais il est réservé à des partenaires choisis. Les attaquants automatisent aussi leurs attaques. Pour vous : installez vite les mises à jour de sécurité.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">TechCrunch – Google launches Titanium, its first dedicated frontier cyber model</a></li><li><a href="https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/">The Decoder – Google Deepmind bringt Gemini Titanium</a></li></ul>
+<h3>Meta Muse sait créer images et vidéos</h3>
+<p>L'assistant de Meta produit des vidéos jusqu'à trente secondes à partir d'une phrase. Disponibilité en Europe non précisée. Pour vous : méfiez-vous des vidéos virales pendant les fêtes.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">TechCrunch – Meta's Muse can now make images and videos</a></li></ul>
+<h3>Anthropic : pas de vagues de licenciements dues à l'IA, pour l'instant</h3>
+<p>Une étude américaine voit des gains de productivité dans les secteurs exposés, mais pas d'effet visible sur le chômage. Pour vous : déléguez les tâches répétitives à l'IA et gardez le jugement humain.</p>
+<ul><li><a href="https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/">The Decoder – AI isn't killing US jobs yet, Anthropic says</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Avant une tâche longue, demandez à l'IA : « Reformule ma demande en une phrase et dis-moi ce qui te manque pour bien la faire. »</p>]]></content:encoded>
-      <itunes:summary>Gemini travaille en arrière-plan sur Mac, Claude fabrique des widgets pour téléphone et choisit son modèle en entreprise, OpenAI constate que les entreprises avancées creusent l'écart, et Anthropic refuse de livrer un rapport complet au Parlement britannique. Conseil : demander à l'IA de reformuler la demande et de dire ce qui lui manque.</itunes:summary>
-      <guid isPermaLink="false">2026-12-16-3a3cf833</guid>
-      <pubDate>Wed, 16 Dec 2026 06:09:27 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-16.mp3?v=3a3cf833" length="1505664" type="audio/mpeg"/>
-      <itunes:duration>250</itunes:duration>
+<p>Demandez à votre assistant : « Qu'est-ce que tu sais sur moi d'après nos échanges ? », puis faites le ménage dans les réglages de mémoire.</p>]]></content:encoded>
+      <itunes:summary>Les chatbots oublient mal ce qu'on leur demande d'oublier, Adobe ajoute un interrupteur pour couper l'IA générative, Google lance Titanium pour la cybersécurité, Meta Muse crée des vidéos, et Anthropic ne voit pas encore de pertes d'emplois liées à l'IA. Conseil du jour : demander à son assistant ce qu'il sait de vous.</itunes:summary>
+      <guid isPermaLink="false">2026-12-17-6f8277bd</guid>
+      <pubDate>Thu, 17 Dec 2026 06:09:07 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-17.mp3?v=6f8277bd" length="1567728" type="audio/mpeg"/>
+      <itunes:duration>261</itunes:duration>
     </item>
   </channel>
 </rss>
