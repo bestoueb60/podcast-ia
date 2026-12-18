@@ -1,4 +1,3 @@
-2026-12-04 : IA bridées par Anthropic et OpenAI ; alerte chiffrement post-quantique ; MedGemma 2 hors ligne ; navigateur Dew à agents ; Crashtral de Mistral ; conseil : demander à l'IA de poser trois questions avant de répondre
 2026-12-05 : Instagram étiquette les images IA ; Chrome et certificats en mars ; FLUX 3.1 Image ; lettre de Bill Gates cyberattaques ; plan européen puces ; conseil : faire décrire une capture d'écran par l'IA
 2026-12-06 : fuite DoorDash avec IA ; YouTube et chansons 100 % IA ; IA qui s'introduit seule dans un réseau test ; 200 millions France cybersécurité ; rédaction italienne d'agents ; conseil : demander si un message suspect ressemble à une arnaque
 2026-12-07 : Qwen 4 IA ouverte en local ; ChatGPT Enterprise en Californie ; suggestions de messages ChatGPT Pro ; assistant santé Doctolib ; mise à jour Google de décembre ; conseil : transformer un ticket confus en étapes de reproduction
@@ -12,3 +11,4 @@
 2026-12-15 : Skydive ChatGPT pilote l'ordinateur ; fusion Chat et Work ; agent Gemini ; AI for All Corée du Sud ; livres numérisés par Meta ; conseil : faire lister ce qui manque dans un ticket confus
 2026-12-16 : Gemini Computer Use sur Mac ; widgets Claude ; Claude Enterprise Auto ; écart des entreprises selon OpenAI ; Anthropic et le Parlement britannique ; conseil : faire reformuler la demande avant une tâche longue
 2026-12-17 : oubli des données par les chatbots ; Adobe interrupteur IA générative ; Google Titanium cybersécurité ; Meta Muse images et vidéos ; Anthropic étude emploi ; conseil : demander à l'IA ce qu'elle sait de soi
+2026-12-18 : dictée Quick Write de Claude ; cyberattaques soupçonnées d'IA ; Mistral API prépayée ; Google Finance sur iPhone ; enceinte OpenAI retardée ; conseil : transformer un bug dicté en fiche d'anomalie
