@@ -8,50 +8,74 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 18 Dec 2026 06:09:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:09:10 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – vendredi 18 décembre 2026</title>
-      <description><![CDATA[<p>Claude lance la dictée Quick Write sur ordinateur, des cyberattaques sont soupçonnées d'être menées par des IA, Mistral passe son API au prépaiement dès le 4 janvier, Google Finance arrive sur iPhone avec un assistant IA, et l'enceinte d'OpenAI est retardée. Conseil : transformer un bug dicté en fiche d'anomalie.</p><p>Ce vendredi : Claude qui écrit sous votre dictée, des cyberattaques soupçonnées d'être pilotées par des IA, un changement de facturation chez Mistral, Google Finance sur iPhone et une enceinte d'OpenAI retardée.</p>
-<h3>Claude : la dictée Quick Write</h3>
-<p>Anthropic lance en bêta une dictée vocale pour l'application de bureau : un raccourci clavier, vous parlez, et le texte nettoyé s'écrit dans presque n'importe quelle application. Pour vous : utile pour les comptes rendus et réponses au support, sur les forfaits gratuit et individuels, mais pas sur les forfaits équipe et entreprise.</p>
-<ul><li><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">The Decoder – Claude's new Quick Write feature lets you dictate into almost any desktop app</a></li></ul>
-<h3>Cyberattaques soupçonnées d'être pilotées par l'IA</h3>
-<p>Allstate et le département d'État américain sont touchés, via une faille d'un serveur web Microsoft publiée début décembre. Le rôle de l'IA reste une hypothèse non confirmée. Pour vous : installez les mises à jour sans tarder et méfiez-vous des messages très bien écrits.</p>
-<ul><li><a href="https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/">The Decoder – Suspected AI-powered cyberattacks continue to hit the private sector and US government</a></li><li><a href="https://www.actuia.com/veille/2026-12-18/">ActuIA – Veille du 18 décembre 2026</a></li></ul>
-<h3>Mistral passe au prépaiement</h3>
-<p>À partir du 4 janvier 2027, l'API de Mistral se paie par crédits achetés à l'avance, sans changement de prix. À solde nul, les requêtes échouent. Pour vous : si vos outils de test appellent cette API, vérifiez le solde et activez la recharge automatique.</p>
-<ul><li><a href="https://www.actuia.com/veille/2026-12-18/">ActuIA – Veille du 18 décembre 2026</a></li></ul>
-<h3>Google Finance arrive sur iPhone</h3>
-<p>L'application propose cours en direct, actualités et un assistant IA qui répond sur votre portefeuille, dans le monde entier. Pour vous : à essayer si vous suivez la bourse, sans oublier qu'une IA peut se tromper.</p>
-<ul><li><a href="https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/">The Decoder – Google Finance lands on iPhone with AI answers about your portfolio</a></li></ul>
-<h3>L'enceinte d'OpenAI repoussée</h3>
-<p>Le premier appareil d'OpenAI, une enceinte sans écran, serait décalé de février à mars ou avril, d'après la presse spécialisée. Pour vous : rien à faire, les dates restent incertaines.</p>
-<ul><li><a href="https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/">The Decoder – OpenAI's donut-shaped AI speaker reportedly slips to March or April</a></li></ul>
+      <title>Le Brief IA – samedi 19 décembre 2026</title>
+      <description><![CDATA[<p>ChatGPT peut désormais voir par la caméra en direct, Google lance le modèle rapide Gemini Helium, l'EFF propose de masquer les résumés IA de la recherche, Microsoft avance son passage à un chiffrement plus solide, et Mistral publie un modèle ouvert. Conseil du jour : faire tester une réponse de support par une IA qui joue l'utilisateur pressé.</p><p>Ce samedi : ChatGPT qui voit par la caméra, Gemini Helium, masquer les résumés IA de la recherche, chiffrement et Mistral 5 Flash.</p>
+<h3>ChatGPT passe à la vidéo en direct</h3>
+<p>OpenAI ajoute au mode vocal de ChatGPT la caméra et le partage d'écran du téléphone : l'assistant voit, entend et répond en même temps. Pour vous : utile pour se faire guider sur une panne ou un écran d'erreur ; le déploiement européen n'est pas précisé.</p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch – OpenAI adds live video chat to ChatGPT</a></li>
+<li><a href="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/">The Decoder – GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time</a></li>
+</ul>
+<h3>Gemini Helium, le modèle rapide de Google</h3>
+<p>Google lance un modèle plus léger, pensé pour le travail courant, la programmation et les agents. Pour vous : des réponses plus rapides dans l'application Gemini et des automatisations moins coûteuses.</p>
+<ul>
+<li><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder – Google launches Gemini Helium</a></li>
+</ul>
+<h3>Désactiver les résumés IA de la recherche</h3>
+<p>L'EFF demande à Google de laisser chacun couper l'IA dans la recherche et publie l'extension gratuite Just the Links, qui la masque sur Google et Bing. Pour vous : un moyen simple de retrouver une liste de liens classique.</p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">TechCrunch – EFF calls on Google to let everyone turn off AI in Search</a></li>
+</ul>
+<h3>Chiffrement : Microsoft accélère</h3>
+<p>Microsoft avance à fin 2027 son passage à un chiffrement résistant aux futures attaques, en citant les progrès de l'IA. Pour vous : rien d'immédiat, mais des mises à jour de certificats à prévoir en entreprise, Chrome durcissant ses règles dès mars 2027.</p>
+<ul>
+<li><a href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/">The Decoder – Microsoft moves up its quantum-safe encryption deadline</a></li>
+</ul>
+<h3>Mistral 5 Flash, un modèle ouvert français</h3>
+<p>Mistral publie un modèle aux fichiers téléchargeables, présenté comme le meilleur modèle ouvert conçu hors de Chine, mais encore derrière les meilleurs modèles fermés. Pour vous : plus de choix européens, surtout pour les entreprises voulant garder leurs données chez elles.</p>
+<ul>
+<li><a href="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/">The Decoder – Mistral 5 Flash scores 40 on the Intelligence Index</a></li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch – Mistral takes aim at China's open AI dominance with two new models</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Dictez ou racontez un bug à voix haute, collez le texte brut dans votre assistant IA et demandez-lui une fiche d'anomalie : contexte, étapes pour reproduire, résultat attendu, résultat obtenu.</p>]]></description>
-      <content:encoded><![CDATA[<p>Ce vendredi : Claude qui écrit sous votre dictée, des cyberattaques soupçonnées d'être pilotées par des IA, un changement de facturation chez Mistral, Google Finance sur iPhone et une enceinte d'OpenAI retardée.</p>
-<h3>Claude : la dictée Quick Write</h3>
-<p>Anthropic lance en bêta une dictée vocale pour l'application de bureau : un raccourci clavier, vous parlez, et le texte nettoyé s'écrit dans presque n'importe quelle application. Pour vous : utile pour les comptes rendus et réponses au support, sur les forfaits gratuit et individuels, mais pas sur les forfaits équipe et entreprise.</p>
-<ul><li><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">The Decoder – Claude's new Quick Write feature lets you dictate into almost any desktop app</a></li></ul>
-<h3>Cyberattaques soupçonnées d'être pilotées par l'IA</h3>
-<p>Allstate et le département d'État américain sont touchés, via une faille d'un serveur web Microsoft publiée début décembre. Le rôle de l'IA reste une hypothèse non confirmée. Pour vous : installez les mises à jour sans tarder et méfiez-vous des messages très bien écrits.</p>
-<ul><li><a href="https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/">The Decoder – Suspected AI-powered cyberattacks continue to hit the private sector and US government</a></li><li><a href="https://www.actuia.com/veille/2026-12-18/">ActuIA – Veille du 18 décembre 2026</a></li></ul>
-<h3>Mistral passe au prépaiement</h3>
-<p>À partir du 4 janvier 2027, l'API de Mistral se paie par crédits achetés à l'avance, sans changement de prix. À solde nul, les requêtes échouent. Pour vous : si vos outils de test appellent cette API, vérifiez le solde et activez la recharge automatique.</p>
-<ul><li><a href="https://www.actuia.com/veille/2026-12-18/">ActuIA – Veille du 18 décembre 2026</a></li></ul>
-<h3>Google Finance arrive sur iPhone</h3>
-<p>L'application propose cours en direct, actualités et un assistant IA qui répond sur votre portefeuille, dans le monde entier. Pour vous : à essayer si vous suivez la bourse, sans oublier qu'une IA peut se tromper.</p>
-<ul><li><a href="https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/">The Decoder – Google Finance lands on iPhone with AI answers about your portfolio</a></li></ul>
-<h3>L'enceinte d'OpenAI repoussée</h3>
-<p>Le premier appareil d'OpenAI, une enceinte sans écran, serait décalé de février à mars ou avril, d'après la presse spécialisée. Pour vous : rien à faire, les dates restent incertaines.</p>
-<ul><li><a href="https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/">The Decoder – OpenAI's donut-shaped AI speaker reportedly slips to March or April</a></li></ul>
+<p>Collez votre réponse de support dans votre assistant et demandez-lui de jouer un utilisateur pressé qui n'y connaît rien, puis de signaler ce qui n'est pas clair : jargon et étapes oubliées apparaissent en deux minutes.</p>]]></description>
+      <content:encoded><![CDATA[<p>Ce samedi : ChatGPT qui voit par la caméra, Gemini Helium, masquer les résumés IA de la recherche, chiffrement et Mistral 5 Flash.</p>
+<h3>ChatGPT passe à la vidéo en direct</h3>
+<p>OpenAI ajoute au mode vocal de ChatGPT la caméra et le partage d'écran du téléphone : l'assistant voit, entend et répond en même temps. Pour vous : utile pour se faire guider sur une panne ou un écran d'erreur ; le déploiement européen n'est pas précisé.</p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch – OpenAI adds live video chat to ChatGPT</a></li>
+<li><a href="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/">The Decoder – GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time</a></li>
+</ul>
+<h3>Gemini Helium, le modèle rapide de Google</h3>
+<p>Google lance un modèle plus léger, pensé pour le travail courant, la programmation et les agents. Pour vous : des réponses plus rapides dans l'application Gemini et des automatisations moins coûteuses.</p>
+<ul>
+<li><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder – Google launches Gemini Helium</a></li>
+</ul>
+<h3>Désactiver les résumés IA de la recherche</h3>
+<p>L'EFF demande à Google de laisser chacun couper l'IA dans la recherche et publie l'extension gratuite Just the Links, qui la masque sur Google et Bing. Pour vous : un moyen simple de retrouver une liste de liens classique.</p>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">TechCrunch – EFF calls on Google to let everyone turn off AI in Search</a></li>
+</ul>
+<h3>Chiffrement : Microsoft accélère</h3>
+<p>Microsoft avance à fin 2027 son passage à un chiffrement résistant aux futures attaques, en citant les progrès de l'IA. Pour vous : rien d'immédiat, mais des mises à jour de certificats à prévoir en entreprise, Chrome durcissant ses règles dès mars 2027.</p>
+<ul>
+<li><a href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/">The Decoder – Microsoft moves up its quantum-safe encryption deadline</a></li>
+</ul>
+<h3>Mistral 5 Flash, un modèle ouvert français</h3>
+<p>Mistral publie un modèle aux fichiers téléchargeables, présenté comme le meilleur modèle ouvert conçu hors de Chine, mais encore derrière les meilleurs modèles fermés. Pour vous : plus de choix européens, surtout pour les entreprises voulant garder leurs données chez elles.</p>
+<ul>
+<li><a href="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/">The Decoder – Mistral 5 Flash scores 40 on the Intelligence Index</a></li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch – Mistral takes aim at China's open AI dominance with two new models</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Dictez ou racontez un bug à voix haute, collez le texte brut dans votre assistant IA et demandez-lui une fiche d'anomalie : contexte, étapes pour reproduire, résultat attendu, résultat obtenu.</p>]]></content:encoded>
-      <itunes:summary>Claude lance la dictée Quick Write sur ordinateur, des cyberattaques sont soupçonnées d'être menées par des IA, Mistral passe son API au prépaiement dès le 4 janvier, Google Finance arrive sur iPhone avec un assistant IA, et l'enceinte d'OpenAI est retardée. Conseil : transformer un bug dicté en fiche d'anomalie.</itunes:summary>
-      <guid isPermaLink="false">2026-12-18-cb56d75d</guid>
-      <pubDate>Fri, 18 Dec 2026 06:09:28 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-18.mp3?v=cb56d75d" length="1641744" type="audio/mpeg"/>
-      <itunes:duration>273</itunes:duration>
+<p>Collez votre réponse de support dans votre assistant et demandez-lui de jouer un utilisateur pressé qui n'y connaît rien, puis de signaler ce qui n'est pas clair : jargon et étapes oubliées apparaissent en deux minutes.</p>]]></content:encoded>
+      <itunes:summary>ChatGPT peut désormais voir par la caméra en direct, Google lance le modèle rapide Gemini Helium, l'EFF propose de masquer les résumés IA de la recherche, Microsoft avance son passage à un chiffrement plus solide, et Mistral publie un modèle ouvert. Conseil du jour : faire tester une réponse de support par une IA qui joue l'utilisateur pressé.</itunes:summary>
+      <guid isPermaLink="false">2026-12-19-c815e046</guid>
+      <pubDate>Sat, 19 Dec 2026 06:09:07 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-19.mp3?v=c815e046" length="1535616" type="audio/mpeg"/>
+      <itunes:duration>255</itunes:duration>
     </item>
   </channel>
 </rss>

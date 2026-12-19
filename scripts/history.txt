@@ -12,3 +12,4 @@
 2026-12-16 : Gemini Computer Use sur Mac ; widgets Claude ; Claude Enterprise Auto ; écart des entreprises selon OpenAI ; Anthropic et le Parlement britannique ; conseil : faire reformuler la demande avant une tâche longue
 2026-12-17 : oubli des données par les chatbots ; Adobe interrupteur IA générative ; Google Titanium cybersécurité ; Meta Muse images et vidéos ; Anthropic étude emploi ; conseil : demander à l'IA ce qu'elle sait de soi
 2026-12-18 : dictée Quick Write de Claude ; cyberattaques soupçonnées d'IA ; Mistral API prépayée ; Google Finance sur iPhone ; enceinte OpenAI retardée ; conseil : transformer un bug dicté en fiche d'anomalie
+2026-12-19 : ChatGPT vidéo en direct ; Gemini Helium ; extension Just the Links contre les résumés IA ; Microsoft avance le chiffrement résistant ; Mistral 5 Flash ; conseil : faire jouer un utilisateur pressé pour tester une réponse de support
