@@ -8,74 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 19 Dec 2026 06:09:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:09:59 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – samedi 19 décembre 2026</title>
-      <description><![CDATA[<p>ChatGPT peut désormais voir par la caméra en direct, Google lance le modèle rapide Gemini Helium, l'EFF propose de masquer les résumés IA de la recherche, Microsoft avance son passage à un chiffrement plus solide, et Mistral publie un modèle ouvert. Conseil du jour : faire tester une réponse de support par une IA qui joue l'utilisateur pressé.</p><p>Ce samedi : ChatGPT qui voit par la caméra, Gemini Helium, masquer les résumés IA de la recherche, chiffrement et Mistral 5 Flash.</p>
-<h3>ChatGPT passe à la vidéo en direct</h3>
-<p>OpenAI ajoute au mode vocal de ChatGPT la caméra et le partage d'écran du téléphone : l'assistant voit, entend et répond en même temps. Pour vous : utile pour se faire guider sur une panne ou un écran d'erreur ; le déploiement européen n'est pas précisé.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch – OpenAI adds live video chat to ChatGPT</a></li>
-<li><a href="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/">The Decoder – GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time</a></li>
-</ul>
-<h3>Gemini Helium, le modèle rapide de Google</h3>
-<p>Google lance un modèle plus léger, pensé pour le travail courant, la programmation et les agents. Pour vous : des réponses plus rapides dans l'application Gemini et des automatisations moins coûteuses.</p>
-<ul>
-<li><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder – Google launches Gemini Helium</a></li>
-</ul>
-<h3>Désactiver les résumés IA de la recherche</h3>
-<p>L'EFF demande à Google de laisser chacun couper l'IA dans la recherche et publie l'extension gratuite Just the Links, qui la masque sur Google et Bing. Pour vous : un moyen simple de retrouver une liste de liens classique.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">TechCrunch – EFF calls on Google to let everyone turn off AI in Search</a></li>
-</ul>
-<h3>Chiffrement : Microsoft accélère</h3>
-<p>Microsoft avance à fin 2027 son passage à un chiffrement résistant aux futures attaques, en citant les progrès de l'IA. Pour vous : rien d'immédiat, mais des mises à jour de certificats à prévoir en entreprise, Chrome durcissant ses règles dès mars 2027.</p>
-<ul>
-<li><a href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/">The Decoder – Microsoft moves up its quantum-safe encryption deadline</a></li>
-</ul>
-<h3>Mistral 5 Flash, un modèle ouvert français</h3>
-<p>Mistral publie un modèle aux fichiers téléchargeables, présenté comme le meilleur modèle ouvert conçu hors de Chine, mais encore derrière les meilleurs modèles fermés. Pour vous : plus de choix européens, surtout pour les entreprises voulant garder leurs données chez elles.</p>
-<ul>
-<li><a href="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/">The Decoder – Mistral 5 Flash scores 40 on the Intelligence Index</a></li>
-<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch – Mistral takes aim at China's open AI dominance with two new models</a></li>
-</ul>
+      <title>Le Brief IA – dimanche 20 décembre 2026</title>
+      <description><![CDATA[<p>ChatGPT peut piloter votre ordinateur en direct avec Skydive, mais l'accès européen reste limité. Microsoft recule sur son calendrier d'automatisation du travail de bureau, Meta publie un modèle gratuit qui tourne en local, un contrôleur aérien alerte sur un déploiement d'IA trop rapide, et un chercheur de Google DeepMind démissionne pour alerter sur la sécurité. Conseil du jour : demander à l'IA un exercice d'avant-échec.</p><p>Ce dimanche : ChatGPT prend la main sur votre ordinateur, Microsoft rallonge ses délais, un modèle de Meta tourne chez vous, et une leçon venue du contrôle aérien.</p>
+<h3>Skydive : ChatGPT pilote votre ordinateur en direct</h3>
+<p>OpenAI lance Skydive, qui permet à ChatGPT de voir l'écran en continu, de cliquer et de taper à votre place, à la voix ou à l'écrit. Disponible sur Mac, Windows arrive bientôt ; en Europe, l'accès complet est pour l'instant limité aux offres Business, avec un essai gratuit pour Plus et Business Standard jusqu'au 2 janvier. Pour vous : essayez-le sur une tâche simple et relisez bien les actions sensibles, l'outil s'arrête quelques secondes avant d'envoyer ou de supprimer.</p>
+<ul><li><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder – OpenAI launches Skydive to let ChatGPT control computers via live video</a></li></ul>
+<h3>Microsoft recule sur l'automatisation du travail de bureau</h3>
+<p>Mustafa Suleyman, patron de l'IA chez Microsoft, repousse à fin 2027, voire 2028, sa prévision d'une IA qui dépasse les humains sur la plupart des tâches numériques. Pour vous : les outils vont continuer à vous assister plutôt qu'à vous remplacer d'un coup ; méfiez-vous des promesses de grand soir.</p>
+<ul><li><a href="https://linformatique.org/microsoft-ai-mustafa-suleyman-parite-humaine-bureau-2027-2028">Linformatique.org – Microsoft AI révise sa prévision IA sur le travail de bureau</a></li></ul>
+<h3>Meta Muse Glimmer 1.5 : une IA gratuite qui tourne en local</h3>
+<p>Meta publie un modèle libre, bon en programmation, qui fonctionne sur un seul ordinateur muni d'une grosse carte graphique, sans passer par le cloud. Pour vous : pas pour un poste de bureau classique, mais un signe que les IA 100 % locales, plus respectueuses des données, progressent.</p>
+<ul><li><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/">The Decoder – Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory</a></li></ul>
+<h3>Un outil d'IA déployé trop vite chez les contrôleurs aériens américains</h3>
+<p>Un contrôleur aérien alerte le Congrès : un outil d'IA, mis en service à la hâte, contredit parfois les experts de terrain et sème la confusion. Pour vous : un bon outil mal introduit, sans formation ni règle de décision, crée plus de travail qu'il n'en retire ; écoutez les équipes de test et de support.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch – FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'</a></li></ul>
+<h3>Un chercheur de DeepMind démissionne et alerte sur la sécurité</h3>
+<p>Neel Nanda, qui dirigeait une équipe de recherche sur la sécurité chez Google DeepMind, quitte son poste en demandant de ralentir le développement de l'IA. Pour vous : rien ne change dans vos outils, mais ce débat nourrit les règles en préparation, notamment en Europe.</p>
+<ul><li><a href="https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/">The Decoder – Google Deepmind safety researcher steps down, warns we could lose control of AI</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Collez votre réponse de support dans votre assistant et demandez-lui de jouer un utilisateur pressé qui n'y connaît rien, puis de signaler ce qui n'est pas clair : jargon et étapes oubliées apparaissent en deux minutes.</p>]]></description>
-      <content:encoded><![CDATA[<p>Ce samedi : ChatGPT qui voit par la caméra, Gemini Helium, masquer les résumés IA de la recherche, chiffrement et Mistral 5 Flash.</p>
-<h3>ChatGPT passe à la vidéo en direct</h3>
-<p>OpenAI ajoute au mode vocal de ChatGPT la caméra et le partage d'écran du téléphone : l'assistant voit, entend et répond en même temps. Pour vous : utile pour se faire guider sur une panne ou un écran d'erreur ; le déploiement européen n'est pas précisé.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch – OpenAI adds live video chat to ChatGPT</a></li>
-<li><a href="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/">The Decoder – GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time</a></li>
-</ul>
-<h3>Gemini Helium, le modèle rapide de Google</h3>
-<p>Google lance un modèle plus léger, pensé pour le travail courant, la programmation et les agents. Pour vous : des réponses plus rapides dans l'application Gemini et des automatisations moins coûteuses.</p>
-<ul>
-<li><a href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/">The Decoder – Google launches Gemini Helium</a></li>
-</ul>
-<h3>Désactiver les résumés IA de la recherche</h3>
-<p>L'EFF demande à Google de laisser chacun couper l'IA dans la recherche et publie l'extension gratuite Just the Links, qui la masque sur Google et Bing. Pour vous : un moyen simple de retrouver une liste de liens classique.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/">TechCrunch – EFF calls on Google to let everyone turn off AI in Search</a></li>
-</ul>
-<h3>Chiffrement : Microsoft accélère</h3>
-<p>Microsoft avance à fin 2027 son passage à un chiffrement résistant aux futures attaques, en citant les progrès de l'IA. Pour vous : rien d'immédiat, mais des mises à jour de certificats à prévoir en entreprise, Chrome durcissant ses règles dès mars 2027.</p>
-<ul>
-<li><a href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/">The Decoder – Microsoft moves up its quantum-safe encryption deadline</a></li>
-</ul>
-<h3>Mistral 5 Flash, un modèle ouvert français</h3>
-<p>Mistral publie un modèle aux fichiers téléchargeables, présenté comme le meilleur modèle ouvert conçu hors de Chine, mais encore derrière les meilleurs modèles fermés. Pour vous : plus de choix européens, surtout pour les entreprises voulant garder leurs données chez elles.</p>
-<ul>
-<li><a href="https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/">The Decoder – Mistral 5 Flash scores 40 on the Intelligence Index</a></li>
-<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch – Mistral takes aim at China's open AI dominance with two new models</a></li>
-</ul>
+<p>Avant un changement ou un nouvel outil, demandez à l'IA : « Imagine que ce changement a mal tourné dans un mois. Donne-moi dix raisons possibles, de la plus probable à la moins probable. » Deux minutes pour une liste de risques à vérifier.</p>]]></description>
+      <content:encoded><![CDATA[<p>Ce dimanche : ChatGPT prend la main sur votre ordinateur, Microsoft rallonge ses délais, un modèle de Meta tourne chez vous, et une leçon venue du contrôle aérien.</p>
+<h3>Skydive : ChatGPT pilote votre ordinateur en direct</h3>
+<p>OpenAI lance Skydive, qui permet à ChatGPT de voir l'écran en continu, de cliquer et de taper à votre place, à la voix ou à l'écrit. Disponible sur Mac, Windows arrive bientôt ; en Europe, l'accès complet est pour l'instant limité aux offres Business, avec un essai gratuit pour Plus et Business Standard jusqu'au 2 janvier. Pour vous : essayez-le sur une tâche simple et relisez bien les actions sensibles, l'outil s'arrête quelques secondes avant d'envoyer ou de supprimer.</p>
+<ul><li><a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder – OpenAI launches Skydive to let ChatGPT control computers via live video</a></li></ul>
+<h3>Microsoft recule sur l'automatisation du travail de bureau</h3>
+<p>Mustafa Suleyman, patron de l'IA chez Microsoft, repousse à fin 2027, voire 2028, sa prévision d'une IA qui dépasse les humains sur la plupart des tâches numériques. Pour vous : les outils vont continuer à vous assister plutôt qu'à vous remplacer d'un coup ; méfiez-vous des promesses de grand soir.</p>
+<ul><li><a href="https://linformatique.org/microsoft-ai-mustafa-suleyman-parite-humaine-bureau-2027-2028">Linformatique.org – Microsoft AI révise sa prévision IA sur le travail de bureau</a></li></ul>
+<h3>Meta Muse Glimmer 1.5 : une IA gratuite qui tourne en local</h3>
+<p>Meta publie un modèle libre, bon en programmation, qui fonctionne sur un seul ordinateur muni d'une grosse carte graphique, sans passer par le cloud. Pour vous : pas pour un poste de bureau classique, mais un signe que les IA 100 % locales, plus respectueuses des données, progressent.</p>
+<ul><li><a href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/">The Decoder – Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory</a></li></ul>
+<h3>Un outil d'IA déployé trop vite chez les contrôleurs aériens américains</h3>
+<p>Un contrôleur aérien alerte le Congrès : un outil d'IA, mis en service à la hâte, contredit parfois les experts de terrain et sème la confusion. Pour vous : un bon outil mal introduit, sans formation ni règle de décision, crée plus de travail qu'il n'en retire ; écoutez les équipes de test et de support.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch – FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'</a></li></ul>
+<h3>Un chercheur de DeepMind démissionne et alerte sur la sécurité</h3>
+<p>Neel Nanda, qui dirigeait une équipe de recherche sur la sécurité chez Google DeepMind, quitte son poste en demandant de ralentir le développement de l'IA. Pour vous : rien ne change dans vos outils, mais ce débat nourrit les règles en préparation, notamment en Europe.</p>
+<ul><li><a href="https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/">The Decoder – Google Deepmind safety researcher steps down, warns we could lose control of AI</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Collez votre réponse de support dans votre assistant et demandez-lui de jouer un utilisateur pressé qui n'y connaît rien, puis de signaler ce qui n'est pas clair : jargon et étapes oubliées apparaissent en deux minutes.</p>]]></content:encoded>
-      <itunes:summary>ChatGPT peut désormais voir par la caméra en direct, Google lance le modèle rapide Gemini Helium, l'EFF propose de masquer les résumés IA de la recherche, Microsoft avance son passage à un chiffrement plus solide, et Mistral publie un modèle ouvert. Conseil du jour : faire tester une réponse de support par une IA qui joue l'utilisateur pressé.</itunes:summary>
-      <guid isPermaLink="false">2026-12-19-c815e046</guid>
-      <pubDate>Sat, 19 Dec 2026 06:09:07 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-19.mp3?v=c815e046" length="1535616" type="audio/mpeg"/>
-      <itunes:duration>255</itunes:duration>
+<p>Avant un changement ou un nouvel outil, demandez à l'IA : « Imagine que ce changement a mal tourné dans un mois. Donne-moi dix raisons possibles, de la plus probable à la moins probable. » Deux minutes pour une liste de risques à vérifier.</p>]]></content:encoded>
+      <itunes:summary>ChatGPT peut piloter votre ordinateur en direct avec Skydive, mais l'accès européen reste limité. Microsoft recule sur son calendrier d'automatisation du travail de bureau, Meta publie un modèle gratuit qui tourne en local, un contrôleur aérien alerte sur un déploiement d'IA trop rapide, et un chercheur de Google DeepMind démissionne pour alerter sur la sécurité. Conseil du jour : demander à l'IA un exercice d'avant-échec.</itunes:summary>
+      <guid isPermaLink="false">2026-12-20-fa3c3213</guid>
+      <pubDate>Sun, 20 Dec 2026 06:09:52 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-20.mp3?v=fa3c3213" length="1687392" type="audio/mpeg"/>
+      <itunes:duration>281</itunes:duration>
     </item>
   </channel>
 </rss>
