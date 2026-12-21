@@ -1,4 +1,3 @@
-2026-12-07 : Qwen 4 IA ouverte en local ; ChatGPT Enterprise en Californie ; suggestions de messages ChatGPT Pro ; assistant santé Doctolib ; mise à jour Google de décembre ; conseil : transformer un ticket confus en étapes de reproduction
 2026-12-08 : Cohere Transcribe 2 dictée ouverte ; police Sans AI contre les robots ; intrusion chez SAP ; licenciements attribués à l'IA ; bilan assistant IA de l'État ; conseil : transformer des notes en trois actions
 2026-12-09 : Google Nano Banana 3 images en calques ; Meta Muse en Europe ; Anthropic interdit la recherche de failles de chiffrement ; Microsoft réclame des lois pour les IA puissantes ; Canva Cora ; conseil : demander si un simple script suffit
 2026-12-10 : Google Minis et agent ouvert à Claude ; filigrane texte ChatGPT peu fiable ; Claude page Explorer ; agent Meta sur sites français ; Deezer et musique IA ; sécurité correctifs lents ; conseil : générer des scénarios de test
@@ -12,3 +11,4 @@
 2026-12-18 : dictée Quick Write de Claude ; cyberattaques soupçonnées d'IA ; Mistral API prépayée ; Google Finance sur iPhone ; enceinte OpenAI retardée ; conseil : transformer un bug dicté en fiche d'anomalie
 2026-12-19 : ChatGPT vidéo en direct ; Gemini Helium ; extension Just the Links contre les résumés IA ; Microsoft avance le chiffrement résistant ; Mistral 5 Flash ; conseil : faire jouer un utilisateur pressé pour tester une réponse de support
 2026-12-20 : Skydive ChatGPT disponibilité Europe ; Microsoft recule sur l'automatisation du bureau ; Meta Muse Glimmer 1.5 en local ; IA déployée trop vite chez les contrôleurs aériens ; démission d'un chercheur de DeepMind ; conseil : demander à l'IA un exercice d'avant-échec
+2026-12-21 : Meta Muse Interests et publicités ; agents IA chasseurs de bugs de logique ; coût des agents selon Bain ; Nadella et cyberattaques ; faille Gemini corrigée ; Lovable applications mobiles ; conseil : demander les règles toujours vraies d'une fonctionnalité
