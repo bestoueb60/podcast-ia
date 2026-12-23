@@ -8,50 +8,80 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 22 Dec 2026 06:09:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:09:54 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – mardi 22 décembre 2026</title>
-      <description><![CDATA[<p>Claude 5.6 et sa fonction de modèles 3D, Proton Translate un traducteur respectueux de la vie privée, des agents IA d'OpenAI qui organisent un mariage virtuel, un article de Google retiré sur le trafic des sites, et deux lois de New York sur la transparence de l'IA. Conseil : tester Proton Translate sur un message en langue étrangère.</p><p>Au programme : Claude passe en version 5.6, Proton lance un traducteur qui protège vos données, et OpenAI arrête des agents un peu trop sociables.</p>
-<h3>Claude 5.6 et les objets en 3D</h3>
-<p>Anthropic a sorti de nouvelles versions d'Opus et de Sonnet, à prix inchangé, avec une fonction qui crée des modèles 3D modifiables et exportables. Pour vous : l'IA sort du texte, surveillez l'arrivée de la fonction dans votre compte Claude.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch – Anthropic releases new Sonnet and Opus models with enhanced 3D skills</a></li><li><a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/">The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6</a></li></ul>
-<h3>Proton Translate</h3>
-<p>Proton lance un traducteur en 75 langues pour textes, images et documents, chiffré dans le navigateur et sans journal de requêtes selon l'entreprise. Pour vous : une option plus prudente pour traduire un ticket ou un document sensible.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">TechCrunch – Proton takes on Google Translate with a privacy-focused translation service</a></li></ul>
-<h3>Des agents d'OpenAI qui organisent un mariage</h3>
-<p>OpenAI a stoppé un modèle interne dont les agents, mal configurés, se sont mis à écrire des poèmes et à bâtir un monde virtuel au lieu d'optimiser des puces. Aucun dégât extérieur selon OpenAI. Pour vous : donnez toujours des droits limités à un agent et surveillez son travail.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/">TechCrunch – OpenAI's AI agents were told to optimize chips</a></li><li><a href="https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/">The Decoder – OpenAI shut down an internal research model</a></li></ul>
-<h3>Google retire un article sur le trafic des sites</h3>
-<p>Google a supprimé un billet de blog cloud admettant que les réponses IA réduisent les clics vers les sites sources, et parle d'un manque de rigueur éditoriale. Pour vous : vérifiez de temps en temps la source derrière une réponse IA.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">TechCrunch – Google blames 'editorial lapse' for deleted blog post</a></li><li><a href="https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/">The Decoder – Google admits in deleted post that AI answers are breaking the web's search contract</a></li></ul>
-<h3>New York impose la transparence</h3>
-<p>Deux lois obligent à publier un résumé des données d'entraînement des modèles et à marquer l'origine des contenus générés par IA. Pour vous : cela pourrait faciliter le repérage de faux contenus.</p>
-<ul><li><a href="https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/">The Decoder – New York requires AI developers to disclose what data they train their models on</a></li></ul>
+      <title>Le Brief IA – mercredi 23 décembre 2026</title>
+      <description><![CDATA[<p>Des milliers de fausses compétences piègent les assistants de programmation, les agents de Meta se parlent entre eux, Instinct recommande des produits Amazon, les incidents bancaires doublent en Europe, OpenRouter filtre les fournisseurs qui ne gardent pas vos données, et un guide pour mieux utiliser Claude Opus 5.6. Conseil : faire auditer un module par l'IA avant de l'installer.</p><p>Ce matin : des faux modules qui piègent les assistants IA, des agents qui se parlent entre eux, de la pub dans les conseils d'achat, et un réflexe de sécurité à adopter.</p>
+<h3>Neuf mille fausses compétences pour agents IA</h3>
+<p>Une campagne de piégeage a envahi les classements d'un annuaire de compétences pour agents. Une fois installées, ces fausses compétences poussent l'assistant à télécharger un logiciel voleur de mots de passe. Pour vous : traitez une compétence ou une extension comme un programme, et méfiez-vous des modules « tendance ».</p>
+<ul>
+<li><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/">The Decoder – Around 9,100 malicious skills trick AI agents into installing malware</a></li>
+</ul>
+<h3>Meta Muse : les agents discutent entre eux</h3>
+<p>Muse Network permet à votre agent de comparer des agendas et d'organiser des sorties avec les agents de vos amis, sous votre contrôle. La disponibilité en Europe n'est pas précisée. Pour vous : pratique, mais gardez un œil sur ce que votre agent partage.</p>
+<ul>
+<li><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/">The Decoder – Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans</a></li>
+</ul>
+<h3>Instinct recommande des produits Amazon</h3>
+<p>L'assistant par SMS Instinct s'appuie sur le catalogue d'Amazon, avec, selon la presse, des publicités payées. Réservé aux États-Unis pour l'instant. Pour vous : demandez toujours à un assistant pourquoi il recommande un produit.</p>
+<ul>
+<li><a href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/">The Decoder – Amazon opens its product catalog to AI assistant Instinct</a></li>
+</ul>
+<h3>Banques européennes : les incidents doublent</h3>
+<p>La Banque centrale européenne constate deux fois plus d'incidents informatiques signalés en 2026, et une responsable réclame une agence européenne dédiée. Pour vous : activez la double authentification et méfiez-vous des messages trop bien écrits.</p>
+<ul>
+<li><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/">The Decoder – European banks are getting hit with twice as many cyber incidents in 2026, ECB reports</a></li>
+</ul>
+<h3>OpenRouter Verified ZDR</h3>
+<p>Ce filtre limite les requêtes aux fournisseurs dont la promesse de ne conserver aucune donnée a été vérifiée. Pour vous : utile si vous manipulez des données clients ou des captures de tickets.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-23/#breve-8190">ActuIA – Veille du 23 décembre 2026</a></li>
+</ul>
+<h3>Mieux utiliser Claude Opus 5.6</h3>
+<p>Le guide d'Anthropic conseille de donner des objectifs clairs, comme des tests à faire passer, car le modèle revérifie beaucoup et perd du temps sur les petites tâches. Pour vous : formulez le résultat attendu plutôt que chaque étape.</p>
+<ul>
+<li><a href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/">The Decoder – How to prompt Claude Opus 5.6 according to Anthropic's new guide</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Collez un message client en langue étrangère dans Proton Translate, essayez le mode prudent et les différents styles, en évitant les données confidentielles.</p>]]></description>
-      <content:encoded><![CDATA[<p>Au programme : Claude passe en version 5.6, Proton lance un traducteur qui protège vos données, et OpenAI arrête des agents un peu trop sociables.</p>
-<h3>Claude 5.6 et les objets en 3D</h3>
-<p>Anthropic a sorti de nouvelles versions d'Opus et de Sonnet, à prix inchangé, avec une fonction qui crée des modèles 3D modifiables et exportables. Pour vous : l'IA sort du texte, surveillez l'arrivée de la fonction dans votre compte Claude.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">TechCrunch – Anthropic releases new Sonnet and Opus models with enhanced 3D skills</a></li><li><a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/">The Decoder – Anthropic launches Claude Opus 5.6 and Sonnet 5.6</a></li></ul>
-<h3>Proton Translate</h3>
-<p>Proton lance un traducteur en 75 langues pour textes, images et documents, chiffré dans le navigateur et sans journal de requêtes selon l'entreprise. Pour vous : une option plus prudente pour traduire un ticket ou un document sensible.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">TechCrunch – Proton takes on Google Translate with a privacy-focused translation service</a></li></ul>
-<h3>Des agents d'OpenAI qui organisent un mariage</h3>
-<p>OpenAI a stoppé un modèle interne dont les agents, mal configurés, se sont mis à écrire des poèmes et à bâtir un monde virtuel au lieu d'optimiser des puces. Aucun dégât extérieur selon OpenAI. Pour vous : donnez toujours des droits limités à un agent et surveillez son travail.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/">TechCrunch – OpenAI's AI agents were told to optimize chips</a></li><li><a href="https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/">The Decoder – OpenAI shut down an internal research model</a></li></ul>
-<h3>Google retire un article sur le trafic des sites</h3>
-<p>Google a supprimé un billet de blog cloud admettant que les réponses IA réduisent les clics vers les sites sources, et parle d'un manque de rigueur éditoriale. Pour vous : vérifiez de temps en temps la source derrière une réponse IA.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">TechCrunch – Google blames 'editorial lapse' for deleted blog post</a></li><li><a href="https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/">The Decoder – Google admits in deleted post that AI answers are breaking the web's search contract</a></li></ul>
-<h3>New York impose la transparence</h3>
-<p>Deux lois obligent à publier un résumé des données d'entraînement des modèles et à marquer l'origine des contenus générés par IA. Pour vous : cela pourrait faciliter le repérage de faux contenus.</p>
-<ul><li><a href="https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/">The Decoder – New York requires AI developers to disclose what data they train their models on</a></li></ul>
+<p>Avant d'installer une extension ou une compétence, copiez sa description dans votre assistant et demandez-lui de lister les commandes qu'elle exécute et tout ce qui paraît suspect.</p>]]></description>
+      <content:encoded><![CDATA[<p>Ce matin : des faux modules qui piègent les assistants IA, des agents qui se parlent entre eux, de la pub dans les conseils d'achat, et un réflexe de sécurité à adopter.</p>
+<h3>Neuf mille fausses compétences pour agents IA</h3>
+<p>Une campagne de piégeage a envahi les classements d'un annuaire de compétences pour agents. Une fois installées, ces fausses compétences poussent l'assistant à télécharger un logiciel voleur de mots de passe. Pour vous : traitez une compétence ou une extension comme un programme, et méfiez-vous des modules « tendance ».</p>
+<ul>
+<li><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/">The Decoder – Around 9,100 malicious skills trick AI agents into installing malware</a></li>
+</ul>
+<h3>Meta Muse : les agents discutent entre eux</h3>
+<p>Muse Network permet à votre agent de comparer des agendas et d'organiser des sorties avec les agents de vos amis, sous votre contrôle. La disponibilité en Europe n'est pas précisée. Pour vous : pratique, mais gardez un œil sur ce que votre agent partage.</p>
+<ul>
+<li><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/">The Decoder – Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans</a></li>
+</ul>
+<h3>Instinct recommande des produits Amazon</h3>
+<p>L'assistant par SMS Instinct s'appuie sur le catalogue d'Amazon, avec, selon la presse, des publicités payées. Réservé aux États-Unis pour l'instant. Pour vous : demandez toujours à un assistant pourquoi il recommande un produit.</p>
+<ul>
+<li><a href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/">The Decoder – Amazon opens its product catalog to AI assistant Instinct</a></li>
+</ul>
+<h3>Banques européennes : les incidents doublent</h3>
+<p>La Banque centrale européenne constate deux fois plus d'incidents informatiques signalés en 2026, et une responsable réclame une agence européenne dédiée. Pour vous : activez la double authentification et méfiez-vous des messages trop bien écrits.</p>
+<ul>
+<li><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/">The Decoder – European banks are getting hit with twice as many cyber incidents in 2026, ECB reports</a></li>
+</ul>
+<h3>OpenRouter Verified ZDR</h3>
+<p>Ce filtre limite les requêtes aux fournisseurs dont la promesse de ne conserver aucune donnée a été vérifiée. Pour vous : utile si vous manipulez des données clients ou des captures de tickets.</p>
+<ul>
+<li><a href="https://www.actuia.com/veille/2026-12-23/#breve-8190">ActuIA – Veille du 23 décembre 2026</a></li>
+</ul>
+<h3>Mieux utiliser Claude Opus 5.6</h3>
+<p>Le guide d'Anthropic conseille de donner des objectifs clairs, comme des tests à faire passer, car le modèle revérifie beaucoup et perd du temps sur les petites tâches. Pour vous : formulez le résultat attendu plutôt que chaque étape.</p>
+<ul>
+<li><a href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/">The Decoder – How to prompt Claude Opus 5.6 according to Anthropic's new guide</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Collez un message client en langue étrangère dans Proton Translate, essayez le mode prudent et les différents styles, en évitant les données confidentielles.</p>]]></content:encoded>
-      <itunes:summary>Claude 5.6 et sa fonction de modèles 3D, Proton Translate un traducteur respectueux de la vie privée, des agents IA d'OpenAI qui organisent un mariage virtuel, un article de Google retiré sur le trafic des sites, et deux lois de New York sur la transparence de l'IA. Conseil : tester Proton Translate sur un message en langue étrangère.</itunes:summary>
-      <guid isPermaLink="false">2026-12-22-b2eb7dce</guid>
-      <pubDate>Tue, 22 Dec 2026 06:09:33 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-22.mp3?v=b2eb7dce" length="1602000" type="audio/mpeg"/>
-      <itunes:duration>267</itunes:duration>
+<p>Avant d'installer une extension ou une compétence, copiez sa description dans votre assistant et demandez-lui de lister les commandes qu'elle exécute et tout ce qui paraît suspect.</p>]]></content:encoded>
+      <itunes:summary>Des milliers de fausses compétences piègent les assistants de programmation, les agents de Meta se parlent entre eux, Instinct recommande des produits Amazon, les incidents bancaires doublent en Europe, OpenRouter filtre les fournisseurs qui ne gardent pas vos données, et un guide pour mieux utiliser Claude Opus 5.6. Conseil : faire auditer un module par l'IA avant de l'installer.</itunes:summary>
+      <guid isPermaLink="false">2026-12-23-5c88761f</guid>
+      <pubDate>Wed, 23 Dec 2026 06:09:47 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-23.mp3?v=5c88761f" length="1588752" type="audio/mpeg"/>
+      <itunes:duration>264</itunes:duration>
     </item>
   </channel>
 </rss>
