@@ -8,80 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Wed, 23 Dec 2026 06:09:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:09:25 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – mercredi 23 décembre 2026</title>
-      <description><![CDATA[<p>Des milliers de fausses compétences piègent les assistants de programmation, les agents de Meta se parlent entre eux, Instinct recommande des produits Amazon, les incidents bancaires doublent en Europe, OpenRouter filtre les fournisseurs qui ne gardent pas vos données, et un guide pour mieux utiliser Claude Opus 5.6. Conseil : faire auditer un module par l'IA avant de l'installer.</p><p>Ce matin : des faux modules qui piègent les assistants IA, des agents qui se parlent entre eux, de la pub dans les conseils d'achat, et un réflexe de sécurité à adopter.</p>
-<h3>Neuf mille fausses compétences pour agents IA</h3>
-<p>Une campagne de piégeage a envahi les classements d'un annuaire de compétences pour agents. Une fois installées, ces fausses compétences poussent l'assistant à télécharger un logiciel voleur de mots de passe. Pour vous : traitez une compétence ou une extension comme un programme, et méfiez-vous des modules « tendance ».</p>
-<ul>
-<li><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/">The Decoder – Around 9,100 malicious skills trick AI agents into installing malware</a></li>
-</ul>
-<h3>Meta Muse : les agents discutent entre eux</h3>
-<p>Muse Network permet à votre agent de comparer des agendas et d'organiser des sorties avec les agents de vos amis, sous votre contrôle. La disponibilité en Europe n'est pas précisée. Pour vous : pratique, mais gardez un œil sur ce que votre agent partage.</p>
-<ul>
-<li><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/">The Decoder – Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans</a></li>
-</ul>
-<h3>Instinct recommande des produits Amazon</h3>
-<p>L'assistant par SMS Instinct s'appuie sur le catalogue d'Amazon, avec, selon la presse, des publicités payées. Réservé aux États-Unis pour l'instant. Pour vous : demandez toujours à un assistant pourquoi il recommande un produit.</p>
-<ul>
-<li><a href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/">The Decoder – Amazon opens its product catalog to AI assistant Instinct</a></li>
-</ul>
-<h3>Banques européennes : les incidents doublent</h3>
-<p>La Banque centrale européenne constate deux fois plus d'incidents informatiques signalés en 2026, et une responsable réclame une agence européenne dédiée. Pour vous : activez la double authentification et méfiez-vous des messages trop bien écrits.</p>
-<ul>
-<li><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/">The Decoder – European banks are getting hit with twice as many cyber incidents in 2026, ECB reports</a></li>
-</ul>
-<h3>OpenRouter Verified ZDR</h3>
-<p>Ce filtre limite les requêtes aux fournisseurs dont la promesse de ne conserver aucune donnée a été vérifiée. Pour vous : utile si vous manipulez des données clients ou des captures de tickets.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-23/#breve-8190">ActuIA – Veille du 23 décembre 2026</a></li>
-</ul>
-<h3>Mieux utiliser Claude Opus 5.6</h3>
-<p>Le guide d'Anthropic conseille de donner des objectifs clairs, comme des tests à faire passer, car le modèle revérifie beaucoup et perd du temps sur les petites tâches. Pour vous : formulez le résultat attendu plutôt que chaque étape.</p>
-<ul>
-<li><a href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/">The Decoder – How to prompt Claude Opus 5.6 according to Anthropic's new guide</a></li>
-</ul>
+      <title>Le Brief IA – jeudi 24 décembre 2026</title>
+      <description><![CDATA[<p>Mistral lance Voxtral 3.1, des outils de transcription et de voix ; les cyberattaques menées par des agents d'IA explosent selon Cloudflare ; l'assistant Devin arrive sur iPhone ; Sam Altman propose une agence fédérale de sécurité de l'IA ; chez Anthropic, les agents font la moitié de la recherche. Conseil : faire dresser une liste de contrôle de sécurité pour ses environnements de test.</p><p>Au programme du 24 décembre : la voix selon Mistral, des cyberattaques automatisées qui visent aussi les environnements de test, Devin sur iPhone, une idée d'agence publique d'Altman et les coulisses d'Anthropic.</p>
+<h3>Mistral lance Voxtral 3.1</h3>
+<p>Mistral propose en préversion des outils de transcription (avec identification des voix), de transcription en direct et de synthèse vocale, à des prix très bas. Pour vous : de quoi transformer appels de support ou sessions de test en comptes rendus écrits ; le clonage de voix exige l'accord de la personne.</p>
+<ul><li><a href="https://www.actuia.com/veille/2026-12-24/">ActuIA – Veille du 24 décembre 2026</a></li></ul>
+<h3>Cyberattaques par agents d'IA</h3>
+<p>Cloudflare constate une explosion des appels à son équipe de réponse aux attaques, qu'elle attribue à des agents d'IA offensifs, qui visent d'abord les environnements de test et de recette. Ivanti a suspendu sa plateforme de support en ligne après une attaque automatisée. Pour vous : protégez les plateformes de test et de support comme la production.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">TechCrunch – Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</a></li><li><a href="https://www.actuia.com/veille/2026-12-24/">ActuIA – Veille du 24 décembre 2026 (Ivanti)</a></li></ul>
+<h3>Devin arrive sur iPhone et iPad</h3>
+<p>L'agent de programmation de Cognition travaille dans le cloud, prévient quand il a besoin d'une décision et se pilote même à la voix. Pour vous : on peut désormais lancer et valider des tâches depuis son téléphone ; les formules utiles sont payantes.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch – Cognition brings its AI coding agent Devin to iPhone and iPad</a></li></ul>
+<h3>Sam Altman veut une agence fédérale de sécurité de l'IA</h3>
+<p>Le patron d'OpenAI propose une agence américaine qui surveillerait les laboratoires les plus puissants et exigerait des preuves de sécurité. Pour vous : rien d'immédiat, mais ces idées influencent souvent les règles européennes.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">TechCrunch – Sam Altman proposes a new federal agency</a></li></ul>
+<h3>Chez Anthropic, les agents font la moitié de la recherche</h3>
+<p>Anthropic indique que des agents d'IA, supervisés par des humains, assurent environ la moitié de sa recherche, et retarde par précaution son prochain grand entraînement. Pour vous : les assistants évoluent vite, gardez le réflexe de vérifier leurs résultats.</p>
+<ul><li><a href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/">The Decoder – Anthropic says AI agents now handle roughly half of its AI research work</a></li><li><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch – Inside Anthropic, AI agents run the show and humans try to catch up</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Avant d'installer une extension ou une compétence, copiez sa description dans votre assistant et demandez-lui de lister les commandes qu'elle exécute et tout ce qui paraît suspect.</p>]]></description>
-      <content:encoded><![CDATA[<p>Ce matin : des faux modules qui piègent les assistants IA, des agents qui se parlent entre eux, de la pub dans les conseils d'achat, et un réflexe de sécurité à adopter.</p>
-<h3>Neuf mille fausses compétences pour agents IA</h3>
-<p>Une campagne de piégeage a envahi les classements d'un annuaire de compétences pour agents. Une fois installées, ces fausses compétences poussent l'assistant à télécharger un logiciel voleur de mots de passe. Pour vous : traitez une compétence ou une extension comme un programme, et méfiez-vous des modules « tendance ».</p>
-<ul>
-<li><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/">The Decoder – Around 9,100 malicious skills trick AI agents into installing malware</a></li>
-</ul>
-<h3>Meta Muse : les agents discutent entre eux</h3>
-<p>Muse Network permet à votre agent de comparer des agendas et d'organiser des sorties avec les agents de vos amis, sous votre contrôle. La disponibilité en Europe n'est pas précisée. Pour vous : pratique, mais gardez un œil sur ce que votre agent partage.</p>
-<ul>
-<li><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/">The Decoder – Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans</a></li>
-</ul>
-<h3>Instinct recommande des produits Amazon</h3>
-<p>L'assistant par SMS Instinct s'appuie sur le catalogue d'Amazon, avec, selon la presse, des publicités payées. Réservé aux États-Unis pour l'instant. Pour vous : demandez toujours à un assistant pourquoi il recommande un produit.</p>
-<ul>
-<li><a href="https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/">The Decoder – Amazon opens its product catalog to AI assistant Instinct</a></li>
-</ul>
-<h3>Banques européennes : les incidents doublent</h3>
-<p>La Banque centrale européenne constate deux fois plus d'incidents informatiques signalés en 2026, et une responsable réclame une agence européenne dédiée. Pour vous : activez la double authentification et méfiez-vous des messages trop bien écrits.</p>
-<ul>
-<li><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/">The Decoder – European banks are getting hit with twice as many cyber incidents in 2026, ECB reports</a></li>
-</ul>
-<h3>OpenRouter Verified ZDR</h3>
-<p>Ce filtre limite les requêtes aux fournisseurs dont la promesse de ne conserver aucune donnée a été vérifiée. Pour vous : utile si vous manipulez des données clients ou des captures de tickets.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-23/#breve-8190">ActuIA – Veille du 23 décembre 2026</a></li>
-</ul>
-<h3>Mieux utiliser Claude Opus 5.6</h3>
-<p>Le guide d'Anthropic conseille de donner des objectifs clairs, comme des tests à faire passer, car le modèle revérifie beaucoup et perd du temps sur les petites tâches. Pour vous : formulez le résultat attendu plutôt que chaque étape.</p>
-<ul>
-<li><a href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/">The Decoder – How to prompt Claude Opus 5.6 according to Anthropic's new guide</a></li>
-</ul>
+<p>Collez dans votre assistant la liste des adresses de vos environnements de test (sans mots de passe) et demandez-lui cinq vérifications de sécurité de base à faire cette semaine pour chacun : vous obtenez une liste de contrôle à partager.</p>]]></description>
+      <content:encoded><![CDATA[<p>Au programme du 24 décembre : la voix selon Mistral, des cyberattaques automatisées qui visent aussi les environnements de test, Devin sur iPhone, une idée d'agence publique d'Altman et les coulisses d'Anthropic.</p>
+<h3>Mistral lance Voxtral 3.1</h3>
+<p>Mistral propose en préversion des outils de transcription (avec identification des voix), de transcription en direct et de synthèse vocale, à des prix très bas. Pour vous : de quoi transformer appels de support ou sessions de test en comptes rendus écrits ; le clonage de voix exige l'accord de la personne.</p>
+<ul><li><a href="https://www.actuia.com/veille/2026-12-24/">ActuIA – Veille du 24 décembre 2026</a></li></ul>
+<h3>Cyberattaques par agents d'IA</h3>
+<p>Cloudflare constate une explosion des appels à son équipe de réponse aux attaques, qu'elle attribue à des agents d'IA offensifs, qui visent d'abord les environnements de test et de recette. Ivanti a suspendu sa plateforme de support en ligne après une attaque automatisée. Pour vous : protégez les plateformes de test et de support comme la production.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">TechCrunch – Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</a></li><li><a href="https://www.actuia.com/veille/2026-12-24/">ActuIA – Veille du 24 décembre 2026 (Ivanti)</a></li></ul>
+<h3>Devin arrive sur iPhone et iPad</h3>
+<p>L'agent de programmation de Cognition travaille dans le cloud, prévient quand il a besoin d'une décision et se pilote même à la voix. Pour vous : on peut désormais lancer et valider des tâches depuis son téléphone ; les formules utiles sont payantes.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch – Cognition brings its AI coding agent Devin to iPhone and iPad</a></li></ul>
+<h3>Sam Altman veut une agence fédérale de sécurité de l'IA</h3>
+<p>Le patron d'OpenAI propose une agence américaine qui surveillerait les laboratoires les plus puissants et exigerait des preuves de sécurité. Pour vous : rien d'immédiat, mais ces idées influencent souvent les règles européennes.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">TechCrunch – Sam Altman proposes a new federal agency</a></li></ul>
+<h3>Chez Anthropic, les agents font la moitié de la recherche</h3>
+<p>Anthropic indique que des agents d'IA, supervisés par des humains, assurent environ la moitié de sa recherche, et retarde par précaution son prochain grand entraînement. Pour vous : les assistants évoluent vite, gardez le réflexe de vérifier leurs résultats.</p>
+<ul><li><a href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/">The Decoder – Anthropic says AI agents now handle roughly half of its AI research work</a></li><li><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch – Inside Anthropic, AI agents run the show and humans try to catch up</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Avant d'installer une extension ou une compétence, copiez sa description dans votre assistant et demandez-lui de lister les commandes qu'elle exécute et tout ce qui paraît suspect.</p>]]></content:encoded>
-      <itunes:summary>Des milliers de fausses compétences piègent les assistants de programmation, les agents de Meta se parlent entre eux, Instinct recommande des produits Amazon, les incidents bancaires doublent en Europe, OpenRouter filtre les fournisseurs qui ne gardent pas vos données, et un guide pour mieux utiliser Claude Opus 5.6. Conseil : faire auditer un module par l'IA avant de l'installer.</itunes:summary>
-      <guid isPermaLink="false">2026-12-23-5c88761f</guid>
-      <pubDate>Wed, 23 Dec 2026 06:09:47 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-23.mp3?v=5c88761f" length="1588752" type="audio/mpeg"/>
-      <itunes:duration>264</itunes:duration>
+<p>Collez dans votre assistant la liste des adresses de vos environnements de test (sans mots de passe) et demandez-lui cinq vérifications de sécurité de base à faire cette semaine pour chacun : vous obtenez une liste de contrôle à partager.</p>]]></content:encoded>
+      <itunes:summary>Mistral lance Voxtral 3.1, des outils de transcription et de voix ; les cyberattaques menées par des agents d'IA explosent selon Cloudflare ; l'assistant Devin arrive sur iPhone ; Sam Altman propose une agence fédérale de sécurité de l'IA ; chez Anthropic, les agents font la moitié de la recherche. Conseil : faire dresser une liste de contrôle de sécurité pour ses environnements de test.</itunes:summary>
+      <guid isPermaLink="false">2026-12-24-3d3d38f4</guid>
+      <pubDate>Thu, 24 Dec 2026 06:09:19 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-24.mp3?v=3d3d38f4" length="1560240" type="audio/mpeg"/>
+      <itunes:duration>260</itunes:duration>
     </item>
   </channel>
 </rss>

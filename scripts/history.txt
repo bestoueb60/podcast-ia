@@ -12,3 +12,4 @@
 2026-12-21 : Meta Muse Interests et publicités ; agents IA chasseurs de bugs de logique ; coût des agents selon Bain ; Nadella et cyberattaques ; faille Gemini corrigée ; Lovable applications mobiles ; conseil : demander les règles toujours vraies d'une fonctionnalité
 2026-12-22 : Claude 5.6 et modèles 3D ; Proton Translate ; agents OpenAI et mariage virtuel ; Google retire un article sur le trafic ; lois de New York sur la transparence ; conseil : tester Proton Translate
 2026-12-23 : fausses compétences pour agents IA ; Meta Muse Network ; Instinct et Amazon ; incidents bancaires BCE ; OpenRouter Verified ZDR ; guide Claude Opus 5.6 ; conseil : faire auditer un module par l'IA avant installation
+2026-12-24 : Mistral Voxtral 3.1 voix ; cyberattaques par agents d'IA selon Cloudflare et Ivanti ; Devin sur iPhone ; Altman et agence fédérale ; agents d'Anthropic font la moitié de la recherche ; conseil : liste de contrôle sécurité des environnements de test
