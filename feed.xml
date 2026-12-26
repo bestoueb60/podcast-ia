@@ -8,56 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Fri, 25 Dec 2026 06:10:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:09:14 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – vendredi 25 décembre 2026</title>
-      <description><![CDATA[<p>ChatGPT et Codex fabriquent des bandes sonores à partir de texte, l'application Things se branche sur ChatGPT et Claude, Gemini pourra lire vos SMS sur Android, Google lance un Gemini pour les défenseurs en cybersécurité, Anthropic demande aux chercheurs candidats de renoncer à certaines réclamations, et Thales ouvre un cloud souverain en Allemagne. Conseil du jour : faire repérer par l'IA les phrases floues d'un compte rendu.</p><p>Joyeux Noël ! Au programme : du son généré par ChatGPT, une appli de tâches qui parle à l'IA, Gemini dans vos SMS, de la cybersécurité, une clause à lire et un cloud souverain.</p>
-<h3>ChatGPT et Codex créent des bandes sonores</h3>
-<p>On décrit des sons et leur moment d'apparition, et l'outil assemble des pistes stéréo : bruitages, ambiances, musique instrumentale, voix de synthèse. Pas de chansons ni d'imitation d'artistes. Pour vous : de quoi sonoriser une démo ou une vidéo de formation (formules payantes de ChatGPT).</p>
-<ul><li><a href="https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/">The Decoder – ChatGPT and Codex now turn text prompts into layered stereo audio tracks</a></li></ul>
-<h3>Things se branche sur ChatGPT et Claude</h3>
-<p>L'application de tâches Things accepte désormais les assistants IA via le standard MCP, en test public. La version en ligne ne peut qu'ajouter des tâches, la version locale sur Mac a un accès complet. Pour vous : transformer une réunion en liste d'actions d'une phrase.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch – Popular to-do app Things now works with ChatGPT and Claude</a></li></ul>
-<h3>Gemini pourra lire vos SMS sur Android</h3>
-<p>Google teste l'accès de Gemini à l'historique de Google Messages, avec la promesse que les données restent privées. Pour l'instant, aux États-Unis seulement. Pour vous : rien d'immédiat en France, mais pensez à décider jusqu'où vous donnez accès à vos messages.</p>
-<ul><li><a href="https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/">9to5Google – Gemini integration in Google Messages</a></li><li><a href="https://www.actuia.com/veille/2026-12-25/">ActuIA – La veille du jour</a></li></ul>
-<h3>Un Gemini pour les défenseurs en cybersécurité</h3>
-<p>Gemini Helium for cyber aide à repérer des failles et proposer des correctifs, mais seulement pour des équipes approuvées, avec journalisation. Pour vous : pas d'accès direct, mais les défenseurs gagnent des outils plus rapides.</p>
-<ul><li><a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/">The Decoder – Gemini Helium for cyber</a></li></ul>
-<h3>Anthropic : une clause à lire dans son programme de bourses</h3>
-<p>Les candidats reconnaissent qu'Anthropic peut mener des travaux similaires et renoncent aux réclamations. Pour vous : lisez toujours ce qu'un service d'IA peut faire de vos idées avant de les partager.</p>
-<ul><li><a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/">The Decoder – Anthropic requires Claude grant applicants to waive claims</a></li></ul>
-<h3>Thales ouvre un cloud souverain en Allemagne</h3>
-<p>Via S3NS, avec la technologie de Google Cloud, pour héberger des données sous contrôle européen. Pour vous : un frein de moins pour les entreprises inquiètes de confidentialité.</p>
-<ul><li><a href="https://www.actuia.com/veille/2026-12-25/">ActuIA – La veille du jour (25 décembre 2026)</a></li></ul>
+      <title>Le Brief IA – samedi 26 décembre 2026</title>
+      <description><![CDATA[<p>Un tribunal néerlandais stoppe la vente des lunettes IA de Meta, OpenAI explique comment ChatGPT personnalise ses recherches, les assistants IA ratent encore près d'une tâche sur trois, des outils réécrivent les textes d'IA pour tromper les détecteurs, et un assistant libre pilote l'ordinateur. Conseil du jour : comparer une recherche ChatGPT personnalisée et non personnalisée.</p><p>Un samedi après Noël plus calme, mais avec des sujets qui touchent la vie privée et l'usage des assistants IA au quotidien.</p>
+<h3>Lunettes IA de Meta : un tribunal néerlandais dit stop</h3>
+<p>Un tribunal d'Amsterdam ordonne à Meta d'arrêter de vendre ses lunettes IA aux Pays-Bas, jugeant le voyant d'enregistrement trop discret et le traitement des données contraire au RGPD. Meta fait appel. Pour vous : en Europe, filmer des gens à leur insu avec un gadget connecté pose un vrai problème légal.</p>
+<ul><li><a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">The Decoder – Dutch court orders Meta to stop selling its AI smart glasses immediately</a></li></ul>
+<h3>Comment ChatGPT personnalise ses recherches</h3>
+<p>OpenAI détaille comment votre message, votre position approximative et la mémoire influencent les recherches de ChatGPT. La mémoire est désactivée par défaut dans l'Espace économique européen. Pour vous : une conversation temporaire non personnalisée donne une réponse plus neutre.</p>
+<ul><li><a href="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/">The Decoder – OpenAI explains how your personal data shapes what ChatGPT finds on the web</a></li></ul>
+<h3>Les agents IA ratent encore près d'une tâche sur trois</h3>
+<p>Google DeepMind a testé des assistants dans des copies de services comme la messagerie ; même le meilleur échoue souvent, notamment en devinant au lieu de poser une question. Pour vous : relisez ce que fait un agent et demandez-lui de vous interroger quand une information manque.</p>
+<ul><li><a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/">The Decoder – Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</a></li></ul>
+<h3>Des outils pour tromper les détecteurs de texte IA</h3>
+<p>Deux sociétés lancent des modèles qui réécrivent un texte d'IA pour qu'il passe pour humain. Les détecteurs sont fiables sur du texte brut, beaucoup moins sur du texte retravaillé ou mélangé. Pour vous : ne vous fiez pas à un pourcentage de détecteur pour juger quelqu'un.</p>
+<ul><li><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/">The Decoder – New text models aim to fool AI detectors into thinking a human wrote the text</a></li></ul>
+<h3>FlashCUA : un assistant libre qui pilote l'ordinateur</h3>
+<p>Des chercheurs de Carnegie Mellon publient un système gratuit qui permet à une IA de manier souris et clavier, plus vite que l'agent d'OpenAI mais moins fiable. Pour vous : rien à installer, mais ces agents pourraient un jour automatiser des tests d'interface.</p>
+<ul><li><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">The Decoder – FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Collez un compte rendu de test ou un ticket dans votre assistant et demandez quelles phrases un lecteur pressé pourrait mal comprendre. Retirez d'abord les données sensibles.</p>]]></description>
-      <content:encoded><![CDATA[<p>Joyeux Noël ! Au programme : du son généré par ChatGPT, une appli de tâches qui parle à l'IA, Gemini dans vos SMS, de la cybersécurité, une clause à lire et un cloud souverain.</p>
-<h3>ChatGPT et Codex créent des bandes sonores</h3>
-<p>On décrit des sons et leur moment d'apparition, et l'outil assemble des pistes stéréo : bruitages, ambiances, musique instrumentale, voix de synthèse. Pas de chansons ni d'imitation d'artistes. Pour vous : de quoi sonoriser une démo ou une vidéo de formation (formules payantes de ChatGPT).</p>
-<ul><li><a href="https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/">The Decoder – ChatGPT and Codex now turn text prompts into layered stereo audio tracks</a></li></ul>
-<h3>Things se branche sur ChatGPT et Claude</h3>
-<p>L'application de tâches Things accepte désormais les assistants IA via le standard MCP, en test public. La version en ligne ne peut qu'ajouter des tâches, la version locale sur Mac a un accès complet. Pour vous : transformer une réunion en liste d'actions d'une phrase.</p>
-<ul><li><a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch – Popular to-do app Things now works with ChatGPT and Claude</a></li></ul>
-<h3>Gemini pourra lire vos SMS sur Android</h3>
-<p>Google teste l'accès de Gemini à l'historique de Google Messages, avec la promesse que les données restent privées. Pour l'instant, aux États-Unis seulement. Pour vous : rien d'immédiat en France, mais pensez à décider jusqu'où vous donnez accès à vos messages.</p>
-<ul><li><a href="https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/">9to5Google – Gemini integration in Google Messages</a></li><li><a href="https://www.actuia.com/veille/2026-12-25/">ActuIA – La veille du jour</a></li></ul>
-<h3>Un Gemini pour les défenseurs en cybersécurité</h3>
-<p>Gemini Helium for cyber aide à repérer des failles et proposer des correctifs, mais seulement pour des équipes approuvées, avec journalisation. Pour vous : pas d'accès direct, mais les défenseurs gagnent des outils plus rapides.</p>
-<ul><li><a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/">The Decoder – Gemini Helium for cyber</a></li></ul>
-<h3>Anthropic : une clause à lire dans son programme de bourses</h3>
-<p>Les candidats reconnaissent qu'Anthropic peut mener des travaux similaires et renoncent aux réclamations. Pour vous : lisez toujours ce qu'un service d'IA peut faire de vos idées avant de les partager.</p>
-<ul><li><a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/">The Decoder – Anthropic requires Claude grant applicants to waive claims</a></li></ul>
-<h3>Thales ouvre un cloud souverain en Allemagne</h3>
-<p>Via S3NS, avec la technologie de Google Cloud, pour héberger des données sous contrôle européen. Pour vous : un frein de moins pour les entreprises inquiètes de confidentialité.</p>
-<ul><li><a href="https://www.actuia.com/veille/2026-12-25/">ActuIA – La veille du jour (25 décembre 2026)</a></li></ul>
+<p>Dans ChatGPT, lancez une conversation temporaire sans personnalisation, posez une question qui dépend du lieu, puis refaites-la en conversation normale et comparez.</p>]]></description>
+      <content:encoded><![CDATA[<p>Un samedi après Noël plus calme, mais avec des sujets qui touchent la vie privée et l'usage des assistants IA au quotidien.</p>
+<h3>Lunettes IA de Meta : un tribunal néerlandais dit stop</h3>
+<p>Un tribunal d'Amsterdam ordonne à Meta d'arrêter de vendre ses lunettes IA aux Pays-Bas, jugeant le voyant d'enregistrement trop discret et le traitement des données contraire au RGPD. Meta fait appel. Pour vous : en Europe, filmer des gens à leur insu avec un gadget connecté pose un vrai problème légal.</p>
+<ul><li><a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">The Decoder – Dutch court orders Meta to stop selling its AI smart glasses immediately</a></li></ul>
+<h3>Comment ChatGPT personnalise ses recherches</h3>
+<p>OpenAI détaille comment votre message, votre position approximative et la mémoire influencent les recherches de ChatGPT. La mémoire est désactivée par défaut dans l'Espace économique européen. Pour vous : une conversation temporaire non personnalisée donne une réponse plus neutre.</p>
+<ul><li><a href="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/">The Decoder – OpenAI explains how your personal data shapes what ChatGPT finds on the web</a></li></ul>
+<h3>Les agents IA ratent encore près d'une tâche sur trois</h3>
+<p>Google DeepMind a testé des assistants dans des copies de services comme la messagerie ; même le meilleur échoue souvent, notamment en devinant au lieu de poser une question. Pour vous : relisez ce que fait un agent et demandez-lui de vous interroger quand une information manque.</p>
+<ul><li><a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/">The Decoder – Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</a></li></ul>
+<h3>Des outils pour tromper les détecteurs de texte IA</h3>
+<p>Deux sociétés lancent des modèles qui réécrivent un texte d'IA pour qu'il passe pour humain. Les détecteurs sont fiables sur du texte brut, beaucoup moins sur du texte retravaillé ou mélangé. Pour vous : ne vous fiez pas à un pourcentage de détecteur pour juger quelqu'un.</p>
+<ul><li><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/">The Decoder – New text models aim to fool AI detectors into thinking a human wrote the text</a></li></ul>
+<h3>FlashCUA : un assistant libre qui pilote l'ordinateur</h3>
+<p>Des chercheurs de Carnegie Mellon publient un système gratuit qui permet à une IA de manier souris et clavier, plus vite que l'agent d'OpenAI mais moins fiable. Pour vous : rien à installer, mais ces agents pourraient un jour automatiser des tests d'interface.</p>
+<ul><li><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">The Decoder – FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Collez un compte rendu de test ou un ticket dans votre assistant et demandez quelles phrases un lecteur pressé pourrait mal comprendre. Retirez d'abord les données sensibles.</p>]]></content:encoded>
-      <itunes:summary>ChatGPT et Codex fabriquent des bandes sonores à partir de texte, l'application Things se branche sur ChatGPT et Claude, Gemini pourra lire vos SMS sur Android, Google lance un Gemini pour les défenseurs en cybersécurité, Anthropic demande aux chercheurs candidats de renoncer à certaines réclamations, et Thales ouvre un cloud souverain en Allemagne. Conseil du jour : faire repérer par l'IA les phrases floues d'un compte rendu.</itunes:summary>
-      <guid isPermaLink="false">2026-12-25-d769591e</guid>
-      <pubDate>Fri, 25 Dec 2026 06:10:12 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-25.mp3?v=d769591e" length="1618848" type="audio/mpeg"/>
-      <itunes:duration>269</itunes:duration>
+<p>Dans ChatGPT, lancez une conversation temporaire sans personnalisation, posez une question qui dépend du lieu, puis refaites-la en conversation normale et comparez.</p>]]></content:encoded>
+      <itunes:summary>Un tribunal néerlandais stoppe la vente des lunettes IA de Meta, OpenAI explique comment ChatGPT personnalise ses recherches, les assistants IA ratent encore près d'une tâche sur trois, des outils réécrivent les textes d'IA pour tromper les détecteurs, et un assistant libre pilote l'ordinateur. Conseil du jour : comparer une recherche ChatGPT personnalisée et non personnalisée.</itunes:summary>
+      <guid isPermaLink="false">2026-12-26-63006d7d</guid>
+      <pubDate>Sat, 26 Dec 2026 06:09:09 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-26.mp3?v=63006d7d" length="1556064" type="audio/mpeg"/>
+      <itunes:duration>259</itunes:duration>
     </item>
   </channel>
 </rss>

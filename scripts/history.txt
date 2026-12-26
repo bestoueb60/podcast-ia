@@ -1,4 +1,3 @@
-2026-12-12 : GPT-6.3 Astra et mode persistant ; Midjourney V9 ; consommation d'énergie de ChatGPT ; procédures AI Act contre OpenAI et Anthropic ; AWS et Azure gardiens du cloud ; conseil : faire relire une réponse au support par l'IA
 2026-12-13 : Search Live réponses visuelles ; Instinct chassé de WhatsApp ; agents IA entrepreneurs perdent de l'argent ; détecteur SynthID élargi ; Quality Jobs Act et règles AISI britannique ; conseil : faire relire un compte rendu de test par l'IA
 2026-12-14 : sondage Anthropic sur la dépendance ; agents qui devinent avant de chercher ; piège Tetris contre IA pirates ; Nvidia Nanolize ; ralentissement des ventes d'OpenAI ; conseil : demander à l'IA ce qu'elle suppose avant de chercher
 2026-12-15 : Skydive ChatGPT pilote l'ordinateur ; fusion Chat et Work ; agent Gemini ; AI for All Corée du Sud ; livres numérisés par Meta ; conseil : faire lister ce qui manque dans un ticket confus
@@ -12,3 +11,4 @@
 2026-12-23 : fausses compétences pour agents IA ; Meta Muse Network ; Instinct et Amazon ; incidents bancaires BCE ; OpenRouter Verified ZDR ; guide Claude Opus 5.6 ; conseil : faire auditer un module par l'IA avant installation
 2026-12-24 : Mistral Voxtral 3.1 voix ; cyberattaques par agents d'IA selon Cloudflare et Ivanti ; Devin sur iPhone ; Altman et agence fédérale ; agents d'Anthropic font la moitié de la recherche ; conseil : liste de contrôle sécurité des environnements de test
 2026-12-25 : ChatGPT et Codex pistes audio ; Things avec ChatGPT et Claude ; Gemini lit les SMS Android ; Gemini Helium for cyber ; clause bourses Anthropic ; cloud souverain Thales S3NS ; conseil : faire repérer les phrases floues d'un compte rendu
+2026-12-26 : lunettes IA de Meta stoppées aux Pays-Bas ; personnalisation des recherches ChatGPT ; agents ratent un tiers des tâches (DeepMind) ; outils contre détecteurs de texte IA ; FlashCUA agent libre ; conseil : comparer recherche ChatGPT personnalisée et non personnalisée
