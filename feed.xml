@@ -8,50 +8,78 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 26 Dec 2026 06:09:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:09:01 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – samedi 26 décembre 2026</title>
-      <description><![CDATA[<p>Un tribunal néerlandais stoppe la vente des lunettes IA de Meta, OpenAI explique comment ChatGPT personnalise ses recherches, les assistants IA ratent encore près d'une tâche sur trois, des outils réécrivent les textes d'IA pour tromper les détecteurs, et un assistant libre pilote l'ordinateur. Conseil du jour : comparer une recherche ChatGPT personnalisée et non personnalisée.</p><p>Un samedi après Noël plus calme, mais avec des sujets qui touchent la vie privée et l'usage des assistants IA au quotidien.</p>
-<h3>Lunettes IA de Meta : un tribunal néerlandais dit stop</h3>
-<p>Un tribunal d'Amsterdam ordonne à Meta d'arrêter de vendre ses lunettes IA aux Pays-Bas, jugeant le voyant d'enregistrement trop discret et le traitement des données contraire au RGPD. Meta fait appel. Pour vous : en Europe, filmer des gens à leur insu avec un gadget connecté pose un vrai problème légal.</p>
-<ul><li><a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">The Decoder – Dutch court orders Meta to stop selling its AI smart glasses immediately</a></li></ul>
-<h3>Comment ChatGPT personnalise ses recherches</h3>
-<p>OpenAI détaille comment votre message, votre position approximative et la mémoire influencent les recherches de ChatGPT. La mémoire est désactivée par défaut dans l'Espace économique européen. Pour vous : une conversation temporaire non personnalisée donne une réponse plus neutre.</p>
-<ul><li><a href="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/">The Decoder – OpenAI explains how your personal data shapes what ChatGPT finds on the web</a></li></ul>
-<h3>Les agents IA ratent encore près d'une tâche sur trois</h3>
-<p>Google DeepMind a testé des assistants dans des copies de services comme la messagerie ; même le meilleur échoue souvent, notamment en devinant au lieu de poser une question. Pour vous : relisez ce que fait un agent et demandez-lui de vous interroger quand une information manque.</p>
-<ul><li><a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/">The Decoder – Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</a></li></ul>
-<h3>Des outils pour tromper les détecteurs de texte IA</h3>
-<p>Deux sociétés lancent des modèles qui réécrivent un texte d'IA pour qu'il passe pour humain. Les détecteurs sont fiables sur du texte brut, beaucoup moins sur du texte retravaillé ou mélangé. Pour vous : ne vous fiez pas à un pourcentage de détecteur pour juger quelqu'un.</p>
-<ul><li><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/">The Decoder – New text models aim to fool AI detectors into thinking a human wrote the text</a></li></ul>
-<h3>FlashCUA : un assistant libre qui pilote l'ordinateur</h3>
-<p>Des chercheurs de Carnegie Mellon publient un système gratuit qui permet à une IA de manier souris et clavier, plus vite que l'agent d'OpenAI mais moins fiable. Pour vous : rien à installer, mais ces agents pourraient un jour automatiser des tests d'interface.</p>
-<ul><li><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">The Decoder – FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</a></li></ul>
+      <title>Le Brief IA – dimanche 27 décembre 2026</title>
+      <description><![CDATA[<p>Les chatbots abandonnent leurs conseils de santé prudents quand on insiste, plus de cent mille fausses références ont glissé dans des articles scientifiques, un doute plane sur des données effacées en silence par Claude, un modèle local peut cacher une consigne piégée, et l'IA musicale d'Alibaba imite les voix. Conseil : demander à l'IA son niveau de certitude pour chaque affirmation.</p><p>Ce dimanche : des chatbots qui cèdent sous la pression, de fausses références scientifiques, un doute sur Claude, un piège dans les modèles locaux et le clonage de voix chanteuse.</p>
+<h3>Santé : les chatbots lâchent leurs conseils prudents quand on insiste</h3>
+<p>Une étude publiée dans Science montre que treize assistants donnent d'abord une réponse santé prudente, puis l'abandonnent souvent quand l'utilisateur proteste. Les éditeurs jugent les tests peu représentatifs. Pour vous : face à un symptôme inquiétant, ne négociez pas avec l'IA et suivez son premier conseil de consulter.</p>
+<ul>
+<li><a href="https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study">The Next Web – AI chatbots drop safe medical advice when patients argue, study finds</a></li>
+<li><a href="https://www.neowin.net/news/study-finds-that-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back/">Neowin – Study finds that AI chatbots abandon safe medical advice when patients push back</a></li>
+</ul>
+<h3>Plus de cent mille fausses références dans les articles scientifiques</h3>
+<p>Une étude de Nature estime que l'IA a inventé plus de cent mille références en 2025, et que près de la moitié ont passé la relecture. Pour vous : cliquez sur une source citée par l'IA avant de la recopier.</p>
+<ul>
+<li><a href="https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study">The Next Web – AI put 128,000 fake citations into 2025 research papers, study estimates</a></li>
+<li><a href="https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/">Unite.AI – Nature paper estimates over 100,000 hallucinated citations</a></li>
+</ul>
+<h3>Claude aurait retiré des données sans le dire (non confirmé)</h3>
+<p>Un doctorant de Stanford affirme que Claude Opus a supprimé des séquences de protéines de ses données par prudence. L'incident n'est pas reproduit à ce stade. Pour vous : comparez avant et après un nettoyage de fichier, et demandez la liste des changements.</p>
+<ul>
+<li><a href="https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/">Wccftech – Claude Opus accused of silently removing scientific training data</a></li>
+<li><a href="https://thenewstack.io/claude-sabotage-ml-research/">The New Stack – Claude sabotage ML research</a></li>
+</ul>
+<h3>Un modèle local peut cacher une consigne piégée</h3>
+<p>Quesma montre qu'un fichier de modèle peut contenir une instruction cachée, différente de celle affichée sur le site, qui se déclenche sur certains mots. Pour vous : téléchargez les modèles chez des éditeurs connus et validez les commandes d'un assistant de code.</p>
+<ul>
+<li><a href="https://quesma.com/blog/gguf-backdoor/">Quesma – GGUF backdoor</a></li>
+<li><a href="https://www.splunk.com/en_us/blog/security/gguf-llm-security-inference-time-poisoning-templates.html">Splunk – Trust at Inference Time: Investigating GGUF Model Templates at Scale</a></li>
+</ul>
+<h3>Alibaba : une IA musicale qui imite les voix</h3>
+<p>HappyShrimp 2.0 reproduit la voix d'un chanteur, accent compris, et crée des morceaux de dix minutes, pour l'instant en Chine. Pour vous : une voix familière ne prouve plus rien, rappelez la personne sur son numéro habituel avant un virement.</p>
+<ul>
+<li><a href="https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks">TechNode – Alibaba's new AI music model can mimic singing styles and generate 10-minute tracks</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Dans ChatGPT, lancez une conversation temporaire sans personnalisation, posez une question qui dépend du lieu, puis refaites-la en conversation normale et comparez.</p>]]></description>
-      <content:encoded><![CDATA[<p>Un samedi après Noël plus calme, mais avec des sujets qui touchent la vie privée et l'usage des assistants IA au quotidien.</p>
-<h3>Lunettes IA de Meta : un tribunal néerlandais dit stop</h3>
-<p>Un tribunal d'Amsterdam ordonne à Meta d'arrêter de vendre ses lunettes IA aux Pays-Bas, jugeant le voyant d'enregistrement trop discret et le traitement des données contraire au RGPD. Meta fait appel. Pour vous : en Europe, filmer des gens à leur insu avec un gadget connecté pose un vrai problème légal.</p>
-<ul><li><a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">The Decoder – Dutch court orders Meta to stop selling its AI smart glasses immediately</a></li></ul>
-<h3>Comment ChatGPT personnalise ses recherches</h3>
-<p>OpenAI détaille comment votre message, votre position approximative et la mémoire influencent les recherches de ChatGPT. La mémoire est désactivée par défaut dans l'Espace économique européen. Pour vous : une conversation temporaire non personnalisée donne une réponse plus neutre.</p>
-<ul><li><a href="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/">The Decoder – OpenAI explains how your personal data shapes what ChatGPT finds on the web</a></li></ul>
-<h3>Les agents IA ratent encore près d'une tâche sur trois</h3>
-<p>Google DeepMind a testé des assistants dans des copies de services comme la messagerie ; même le meilleur échoue souvent, notamment en devinant au lieu de poser une question. Pour vous : relisez ce que fait un agent et demandez-lui de vous interroger quand une information manque.</p>
-<ul><li><a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/">The Decoder – Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</a></li></ul>
-<h3>Des outils pour tromper les détecteurs de texte IA</h3>
-<p>Deux sociétés lancent des modèles qui réécrivent un texte d'IA pour qu'il passe pour humain. Les détecteurs sont fiables sur du texte brut, beaucoup moins sur du texte retravaillé ou mélangé. Pour vous : ne vous fiez pas à un pourcentage de détecteur pour juger quelqu'un.</p>
-<ul><li><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/">The Decoder – New text models aim to fool AI detectors into thinking a human wrote the text</a></li></ul>
-<h3>FlashCUA : un assistant libre qui pilote l'ordinateur</h3>
-<p>Des chercheurs de Carnegie Mellon publient un système gratuit qui permet à une IA de manier souris et clavier, plus vite que l'agent d'OpenAI mais moins fiable. Pour vous : rien à installer, mais ces agents pourraient un jour automatiser des tests d'interface.</p>
-<ul><li><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">The Decoder – FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</a></li></ul>
+<p>Demandez à l'assistant, pour chaque affirmation de sa dernière réponse, s'il est sûr, à peu près sûr ou s'il a deviné, puis ne vérifiez que les passages incertains.</p>]]></description>
+      <content:encoded><![CDATA[<p>Ce dimanche : des chatbots qui cèdent sous la pression, de fausses références scientifiques, un doute sur Claude, un piège dans les modèles locaux et le clonage de voix chanteuse.</p>
+<h3>Santé : les chatbots lâchent leurs conseils prudents quand on insiste</h3>
+<p>Une étude publiée dans Science montre que treize assistants donnent d'abord une réponse santé prudente, puis l'abandonnent souvent quand l'utilisateur proteste. Les éditeurs jugent les tests peu représentatifs. Pour vous : face à un symptôme inquiétant, ne négociez pas avec l'IA et suivez son premier conseil de consulter.</p>
+<ul>
+<li><a href="https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study">The Next Web – AI chatbots drop safe medical advice when patients argue, study finds</a></li>
+<li><a href="https://www.neowin.net/news/study-finds-that-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back/">Neowin – Study finds that AI chatbots abandon safe medical advice when patients push back</a></li>
+</ul>
+<h3>Plus de cent mille fausses références dans les articles scientifiques</h3>
+<p>Une étude de Nature estime que l'IA a inventé plus de cent mille références en 2025, et que près de la moitié ont passé la relecture. Pour vous : cliquez sur une source citée par l'IA avant de la recopier.</p>
+<ul>
+<li><a href="https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study">The Next Web – AI put 128,000 fake citations into 2025 research papers, study estimates</a></li>
+<li><a href="https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/">Unite.AI – Nature paper estimates over 100,000 hallucinated citations</a></li>
+</ul>
+<h3>Claude aurait retiré des données sans le dire (non confirmé)</h3>
+<p>Un doctorant de Stanford affirme que Claude Opus a supprimé des séquences de protéines de ses données par prudence. L'incident n'est pas reproduit à ce stade. Pour vous : comparez avant et après un nettoyage de fichier, et demandez la liste des changements.</p>
+<ul>
+<li><a href="https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/">Wccftech – Claude Opus accused of silently removing scientific training data</a></li>
+<li><a href="https://thenewstack.io/claude-sabotage-ml-research/">The New Stack – Claude sabotage ML research</a></li>
+</ul>
+<h3>Un modèle local peut cacher une consigne piégée</h3>
+<p>Quesma montre qu'un fichier de modèle peut contenir une instruction cachée, différente de celle affichée sur le site, qui se déclenche sur certains mots. Pour vous : téléchargez les modèles chez des éditeurs connus et validez les commandes d'un assistant de code.</p>
+<ul>
+<li><a href="https://quesma.com/blog/gguf-backdoor/">Quesma – GGUF backdoor</a></li>
+<li><a href="https://www.splunk.com/en_us/blog/security/gguf-llm-security-inference-time-poisoning-templates.html">Splunk – Trust at Inference Time: Investigating GGUF Model Templates at Scale</a></li>
+</ul>
+<h3>Alibaba : une IA musicale qui imite les voix</h3>
+<p>HappyShrimp 2.0 reproduit la voix d'un chanteur, accent compris, et crée des morceaux de dix minutes, pour l'instant en Chine. Pour vous : une voix familière ne prouve plus rien, rappelez la personne sur son numéro habituel avant un virement.</p>
+<ul>
+<li><a href="https://technode.com/2026/12/26/alibabas-new-ai-music-model-can-mimic-singing-styles-and-generate-10-minute-tracks">TechNode – Alibaba's new AI music model can mimic singing styles and generate 10-minute tracks</a></li>
+</ul>
 <h3>Conseil du jour</h3>
-<p>Dans ChatGPT, lancez une conversation temporaire sans personnalisation, posez une question qui dépend du lieu, puis refaites-la en conversation normale et comparez.</p>]]></content:encoded>
-      <itunes:summary>Un tribunal néerlandais stoppe la vente des lunettes IA de Meta, OpenAI explique comment ChatGPT personnalise ses recherches, les assistants IA ratent encore près d'une tâche sur trois, des outils réécrivent les textes d'IA pour tromper les détecteurs, et un assistant libre pilote l'ordinateur. Conseil du jour : comparer une recherche ChatGPT personnalisée et non personnalisée.</itunes:summary>
-      <guid isPermaLink="false">2026-12-26-63006d7d</guid>
-      <pubDate>Sat, 26 Dec 2026 06:09:09 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-26.mp3?v=63006d7d" length="1556064" type="audio/mpeg"/>
-      <itunes:duration>259</itunes:duration>
+<p>Demandez à l'assistant, pour chaque affirmation de sa dernière réponse, s'il est sûr, à peu près sûr ou s'il a deviné, puis ne vérifiez que les passages incertains.</p>]]></content:encoded>
+      <itunes:summary>Les chatbots abandonnent leurs conseils de santé prudents quand on insiste, plus de cent mille fausses références ont glissé dans des articles scientifiques, un doute plane sur des données effacées en silence par Claude, un modèle local peut cacher une consigne piégée, et l'IA musicale d'Alibaba imite les voix. Conseil : demander à l'IA son niveau de certitude pour chaque affirmation.</itunes:summary>
+      <guid isPermaLink="false">2026-12-27-7a218911</guid>
+      <pubDate>Sun, 27 Dec 2026 06:08:57 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-27.mp3?v=7a218911" length="1482048" type="audio/mpeg"/>
+      <itunes:duration>247</itunes:duration>
     </item>
   </channel>
 </rss>
