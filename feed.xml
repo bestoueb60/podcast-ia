@@ -8,78 +8,50 @@
     <itunes:author>Le Brief IA</itunes:author>
     <itunes:image href="https://bestoueb60.github.io/podcast-ia/cover.png"/>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Mon, 28 Dec 2026 06:10:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:09:51 +0000</lastBuildDate>
     <item>
-      <title>Le Brief IA – lundi 28 décembre 2026</title>
-      <description><![CDATA[<p>Des pirates nord-coréens utilisent l'IA pour voler des cryptomonnaies, Google ajoute des garde-fous de chiffrement à Gemini, les détecteurs de texte IA se révèlent peu fiables, des chercheurs quittent les grands laboratoires, et Picsart lance un générateur de vidéos avec son. Conseil : faire analyser un message suspect par l'IA.</p><p>Lundi 28 décembre : l'IA au service des pirates, de nouvelles barrières chez Google, des détecteurs de texte pas si fiables, et un conseil pour mieux repérer les arnaques.</p>
-<h3>Des pirates nord-coréens utilisent l'IA à presque chaque étape</h3>
-<p>Selon le Wall Street Journal, des pirates se servent d'outils d'IA pour préparer leurs vols de cryptomonnaies, tout en gardant des ruses très humaines comme un faux appel vidéo piégé. Pour vous : les messages d'arnaque sont mieux écrits, donc vérifiez toute demande inhabituelle par un second canal.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">TechCrunch – North Korean crypto hacks are reportedly powered by AI and social engineering</a></li>
-<li><a href="https://www.actuia.com/veille/2026-12-28/">ActuIA – La veille du jour, 28 décembre</a></li>
-</ul>
-<h3>Google ajoute des garde-fous de chiffrement à Gemini</h3>
-<p>Les derniers modèles Gemini ne devraient plus aider à casser les systèmes de chiffrement très répandus. Google admet que quelques refus pourront être injustifiés. Pour vous : un refus lié au chiffrement vient probablement de cette règle, l'usage courant n'est pas touché.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch – Google says it's adding guardrails to prevent Gemini from weakening cryptography</a></li>
-<li><a href="https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/">The Decoder – Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption</a></li>
-</ul>
-<h3>Les détecteurs de texte IA se trompent dans les deux sens</h3>
-<p>Un test montre que le détecteur Pangram a jugé humain un texte de ChatGPT et artificiel un mémo dicté à la voix. Pour vous : un résultat de détecteur est un indice, jamais une preuve.</p>
-<ul>
-<li><a href="https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/">The Decoder – Pangram's AI detector isn't nearly as trustworthy as some people think</a></li>
-<li><a href="https://www.actuia.com/veille/2026-12-28/">ActuIA – La veille du jour, 28 décembre</a></li>
-</ul>
-<h3>Des chercheurs quittent les grands laboratoires d'IA</h3>
-<p>Au moins seize départs depuis février, par inquiétude sur la vitesse de l'IA. Un modèle interne d'Anthropic, non public, saurait aussi raisonner sans montrer ses étapes, ce qui compliquerait sa surveillance. Pour vous : pas de changement immédiat, mais davantage de débats et de règles à prévoir.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">TechCrunch – 2026 was the year AI pace-quitting became a thing</a></li>
-<li><a href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/">The Decoder – Anthropic's internal "Model 7" can solve complex problems without showing its work</a></li>
-</ul>
-<h3>Picsart lance Firegoat, un générateur de vidéos avec son</h3>
-<p>Il crée des clips de 5 à 15 secondes, son compris. Pour vous : pratique pour une courte vidéo d'illustration, à vérifier avant usage.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-28/">ActuIA – La veille du jour, 28 décembre</a></li>
-</ul>
+      <title>Le Brief IA – mardi 29 décembre 2026</title>
+      <description><![CDATA[<p>Une fonction cachée de l'application Claude sur Windows désactivée après des critiques sur la collecte de données ; des consignes floues font échouer les assistants de code ; l'IA fait exploser le nombre de failles à corriger ; Google exige une autorisation pour les agents sur Ad Manager ; qui est responsable des erreurs d'un agent. Conseil : préparer un message en trois parties pour demander de l'aide sur un bug.</p><p>Au menu : données collectées par une application d'IA, consignes floues, vague de failles, nouvelles règles pour les agents et responsabilité.</p>
+<h3>Claude Desktop : une fonction de vérification d'appareil désactivée</h3>
+<p>Anthropic a coupé une fonction cachée de Claude sur Windows après qu'un utilisateur a affirmé qu'elle relevait beaucoup d'informations sur sa machine. L'entreprise explique qu'elle servait à repérer des revendeurs illégaux d'accès et ne lisait pas les conversations. Pour vous : vérifiez les réglages de confidentialité de vos applications d'IA de bureau.</p>
+<ul><li><a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">The Decoder – Anthropic faces criticism over hidden data collection in Claude apps</a></li></ul>
+<h3>Des consignes floues font échouer les assistants de code</h3>
+<p>Une étude montre que les demandes vagues font surtout échouer les agents de programmation, et que des précisions améliorent le fonctionnement mais pas forcément la propreté du code. Pour vous : décrivez le problème avec précision et relisez toujours le résultat.</p>
+<ul><li><a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">The Decoder – Vague prompts are holding your AI coding agent back, new benchmark shows</a></li></ul>
+<h3>L'IA multiplie les failles à corriger</h3>
+<p>Le nombre de failles repérées grâce à l'IA explose, et les équipes doivent choisir quoi corriger en premier. Pour vous : plus de mises à jour en perspective, et le tri des urgences devient une compétence clé.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">TechCrunch – AI's gift to workers in 2027 could be more security holes to patch</a></li></ul>
+<h3>Google encadre les agents d'IA sur Ad Manager</h3>
+<p>Dès janvier, les agents et navigateurs autonomes devront avoir l'autorisation de Google pour utiliser Ad Manager. Google Ads n'est pas concerné par une interdiction générale. Pour vous : lisez les conditions d'un service avant d'y brancher un agent.</p>
+<ul><li><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">The Decoder – Google will ban AI agents from accessing its ad platforms starting in January 2027</a></li></ul>
+<h3>Qui est responsable quand un agent se trompe ?</h3>
+<p>Des chercheurs estiment que l'utilisateur d'un agent pourrait rester responsable de ses erreurs, même avec peu de contrôle. Ce n'est pas un avis juridique. Pour vous : limitez les droits de l'agent et gardez une validation humaine.</p>
+<ul><li><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/">The Decoder – Users could be liable for what AI agents do, even when they have little control over them</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Copiez un message suspect (sans données sensibles) dans votre assistant et demandez : « Quels sont les signaux d'alerte, et comment vérifier s'il est légitime ? » Puis confirmez par un appel à un numéro connu.</p>]]></description>
-      <content:encoded><![CDATA[<p>Lundi 28 décembre : l'IA au service des pirates, de nouvelles barrières chez Google, des détecteurs de texte pas si fiables, et un conseil pour mieux repérer les arnaques.</p>
-<h3>Des pirates nord-coréens utilisent l'IA à presque chaque étape</h3>
-<p>Selon le Wall Street Journal, des pirates se servent d'outils d'IA pour préparer leurs vols de cryptomonnaies, tout en gardant des ruses très humaines comme un faux appel vidéo piégé. Pour vous : les messages d'arnaque sont mieux écrits, donc vérifiez toute demande inhabituelle par un second canal.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">TechCrunch – North Korean crypto hacks are reportedly powered by AI and social engineering</a></li>
-<li><a href="https://www.actuia.com/veille/2026-12-28/">ActuIA – La veille du jour, 28 décembre</a></li>
-</ul>
-<h3>Google ajoute des garde-fous de chiffrement à Gemini</h3>
-<p>Les derniers modèles Gemini ne devraient plus aider à casser les systèmes de chiffrement très répandus. Google admet que quelques refus pourront être injustifiés. Pour vous : un refus lié au chiffrement vient probablement de cette règle, l'usage courant n'est pas touché.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch – Google says it's adding guardrails to prevent Gemini from weakening cryptography</a></li>
-<li><a href="https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/">The Decoder – Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption</a></li>
-</ul>
-<h3>Les détecteurs de texte IA se trompent dans les deux sens</h3>
-<p>Un test montre que le détecteur Pangram a jugé humain un texte de ChatGPT et artificiel un mémo dicté à la voix. Pour vous : un résultat de détecteur est un indice, jamais une preuve.</p>
-<ul>
-<li><a href="https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/">The Decoder – Pangram's AI detector isn't nearly as trustworthy as some people think</a></li>
-<li><a href="https://www.actuia.com/veille/2026-12-28/">ActuIA – La veille du jour, 28 décembre</a></li>
-</ul>
-<h3>Des chercheurs quittent les grands laboratoires d'IA</h3>
-<p>Au moins seize départs depuis février, par inquiétude sur la vitesse de l'IA. Un modèle interne d'Anthropic, non public, saurait aussi raisonner sans montrer ses étapes, ce qui compliquerait sa surveillance. Pour vous : pas de changement immédiat, mais davantage de débats et de règles à prévoir.</p>
-<ul>
-<li><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">TechCrunch – 2026 was the year AI pace-quitting became a thing</a></li>
-<li><a href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/">The Decoder – Anthropic's internal "Model 7" can solve complex problems without showing its work</a></li>
-</ul>
-<h3>Picsart lance Firegoat, un générateur de vidéos avec son</h3>
-<p>Il crée des clips de 5 à 15 secondes, son compris. Pour vous : pratique pour une courte vidéo d'illustration, à vérifier avant usage.</p>
-<ul>
-<li><a href="https://www.actuia.com/veille/2026-12-28/">ActuIA – La veille du jour, 28 décembre</a></li>
-</ul>
+<p>Pour un bug, écrivez trois parties : ce que vous voyez (message d'erreur exact), où vous soupçonnez le problème, et les règles de la maison. Ajoutez : « Avant de proposer une solution, dis-moi ce qui te manque. »</p>]]></description>
+      <content:encoded><![CDATA[<p>Au menu : données collectées par une application d'IA, consignes floues, vague de failles, nouvelles règles pour les agents et responsabilité.</p>
+<h3>Claude Desktop : une fonction de vérification d'appareil désactivée</h3>
+<p>Anthropic a coupé une fonction cachée de Claude sur Windows après qu'un utilisateur a affirmé qu'elle relevait beaucoup d'informations sur sa machine. L'entreprise explique qu'elle servait à repérer des revendeurs illégaux d'accès et ne lisait pas les conversations. Pour vous : vérifiez les réglages de confidentialité de vos applications d'IA de bureau.</p>
+<ul><li><a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">The Decoder – Anthropic faces criticism over hidden data collection in Claude apps</a></li></ul>
+<h3>Des consignes floues font échouer les assistants de code</h3>
+<p>Une étude montre que les demandes vagues font surtout échouer les agents de programmation, et que des précisions améliorent le fonctionnement mais pas forcément la propreté du code. Pour vous : décrivez le problème avec précision et relisez toujours le résultat.</p>
+<ul><li><a href="https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/">The Decoder – Vague prompts are holding your AI coding agent back, new benchmark shows</a></li></ul>
+<h3>L'IA multiplie les failles à corriger</h3>
+<p>Le nombre de failles repérées grâce à l'IA explose, et les équipes doivent choisir quoi corriger en premier. Pour vous : plus de mises à jour en perspective, et le tri des urgences devient une compétence clé.</p>
+<ul><li><a href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/">TechCrunch – AI's gift to workers in 2027 could be more security holes to patch</a></li></ul>
+<h3>Google encadre les agents d'IA sur Ad Manager</h3>
+<p>Dès janvier, les agents et navigateurs autonomes devront avoir l'autorisation de Google pour utiliser Ad Manager. Google Ads n'est pas concerné par une interdiction générale. Pour vous : lisez les conditions d'un service avant d'y brancher un agent.</p>
+<ul><li><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">The Decoder – Google will ban AI agents from accessing its ad platforms starting in January 2027</a></li></ul>
+<h3>Qui est responsable quand un agent se trompe ?</h3>
+<p>Des chercheurs estiment que l'utilisateur d'un agent pourrait rester responsable de ses erreurs, même avec peu de contrôle. Ce n'est pas un avis juridique. Pour vous : limitez les droits de l'agent et gardez une validation humaine.</p>
+<ul><li><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/">The Decoder – Users could be liable for what AI agents do, even when they have little control over them</a></li></ul>
 <h3>Conseil du jour</h3>
-<p>Copiez un message suspect (sans données sensibles) dans votre assistant et demandez : « Quels sont les signaux d'alerte, et comment vérifier s'il est légitime ? » Puis confirmez par un appel à un numéro connu.</p>]]></content:encoded>
-      <itunes:summary>Des pirates nord-coréens utilisent l'IA pour voler des cryptomonnaies, Google ajoute des garde-fous de chiffrement à Gemini, les détecteurs de texte IA se révèlent peu fiables, des chercheurs quittent les grands laboratoires, et Picsart lance un générateur de vidéos avec son. Conseil : faire analyser un message suspect par l'IA.</itunes:summary>
-      <guid isPermaLink="false">2026-12-28-ee748ad5</guid>
-      <pubDate>Mon, 28 Dec 2026 06:10:29 +0000</pubDate>
-      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-28.mp3?v=ee748ad5" length="1599984" type="audio/mpeg"/>
-      <itunes:duration>266</itunes:duration>
+<p>Pour un bug, écrivez trois parties : ce que vous voyez (message d'erreur exact), où vous soupçonnez le problème, et les règles de la maison. Ajoutez : « Avant de proposer une solution, dis-moi ce qui te manque. »</p>]]></content:encoded>
+      <itunes:summary>Une fonction cachée de l'application Claude sur Windows désactivée après des critiques sur la collecte de données ; des consignes floues font échouer les assistants de code ; l'IA fait exploser le nombre de failles à corriger ; Google exige une autorisation pour les agents sur Ad Manager ; qui est responsable des erreurs d'un agent. Conseil : préparer un message en trois parties pour demander de l'aide sur un bug.</itunes:summary>
+      <guid isPermaLink="false">2026-12-29-fa2ed123</guid>
+      <pubDate>Tue, 29 Dec 2026 06:09:39 +0000</pubDate>
+      <enclosure url="https://bestoueb60.github.io/podcast-ia/episodes/2026-12-29.mp3?v=fa2ed123" length="1647792" type="audio/mpeg"/>
+      <itunes:duration>274</itunes:duration>
     </item>
   </channel>
 </rss>
